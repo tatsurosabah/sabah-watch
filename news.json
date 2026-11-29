@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:00:12Z",
+ "updated": "2026-11-29T04:03:34Z",
  "count": 345,
  "tags": {
   "入管・摘発": 233,
@@ -107,12 +107,29 @@
    "query": "Sabah refugee",
    "id": "fb9b513855b6",
    "tags": [
-    "政策・政治",
-    "難民"
+    "難民",
+    "政策・政治"
    ],
    "title_ja": "難民カード保持者、サバ州、サラワク州、ラブアンへの入国を禁止 — 内務省",
    "summary_ja": "",
    "first_seen": "2026-11-20T23:25:37Z"
+  },
+  {
+   "title": "Refugee cardholders face entry ban to S’wak, Sabah and Labuan",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGVTWHgtMGFieFZnT1JXSjdFZERkeE5WYUJ5UEM0Y0czYVVxR0NjX3dwdkFtUHBldWg0QkZvN0xXNHpBNVU2dW1GRjI3Z0pjaGY3VS1GeVg3eUtxOEVOZ0hyanlxMnFhVk0yZEthSlNxTFJqN1EzS05oMnRleEY4d0xGNWF0YS02U0FR?oc=5",
+   "source": "DayakDaily",
+   "date": "2026-11-20T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah refugee",
+   "id": "e0f35f368484",
+   "tags": [
+    "難民"
+   ],
+   "title_ja": "難民カード保有者はスワック、サバ、ラブアンへの入国禁止に直面する",
+   "summary_ja": "",
+   "first_seen": "2026-11-20T14:26:38Z"
   },
   {
    "title": "Refugee card holders barred from Sabah, Sarawak, Labuan – KDN",
@@ -130,23 +147,6 @@
    "title_ja": "難民カード保持者、サバ州、サラワク州、ラブアンへの入国を禁止 - KDN",
    "summary_ja": "",
    "first_seen": "2026-11-28T14:36:16Z"
-  },
-  {
-   "title": "Refugee cardholders face entry ban to S’wak, Sabah and Labuan",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGVTWHgtMGFieFZnT1JXSjdFZERkeE5WYUJ5UEM0Y0czYVVxR0NjX3dwdkFtUHBldWg0QkZvN0xXNHpBNVU2dW1GRjI3Z0pjaGY3VS1GeVg3eUtxOEVOZ0hyanlxMnFhVk0yZEthSlNxTFJqN1EzS05oMnRleEY4d0xGNWF0YS02U0FR?oc=5",
-   "source": "DayakDaily",
-   "date": "2026-11-20T05:59:37Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah refugee",
-   "id": "e0f35f368484",
-   "tags": [
-    "難民"
-   ],
-   "title_ja": "難民カード保有者はスワック、サバ、ラブアンへの入国禁止に直面する",
-   "summary_ja": "",
-   "first_seen": "2026-11-20T14:26:38Z"
   },
   {
    "title": "Refugee card holders barred from Sabah, Sarawak and Labuan, says Home Ministry - Parliament | Dewan Rakyat News",
@@ -2429,7 +2429,7 @@
    "date": "2026-07-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah citizenship children",
    "id": "daa6dcacda33",
    "tags": [
     "市民権"
@@ -3402,7 +3402,7 @@
    "date": "2026-06-18T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah refugee",
    "id": "1b830e9c6293",
    "tags": [
     "ロヒンギャ"
@@ -3625,7 +3625,7 @@
    "date": "2026-06-09T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "pelarian Sabah",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "f9b143804ae2",
    "tags": [
     "市民権"
@@ -3683,9 +3683,9 @@
    "query": "Sabah stateless",
    "id": "c6a783112977",
    "tags": [
+    "無国籍",
     "子ども",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "サバ州の無国籍の子供たちにスポットライトを当てる議会シンポジウム",
    "summary_ja": "",
@@ -3749,11 +3749,11 @@
    "date": "2026-05-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah refugee",
    "id": "235eef1ff0e0",
    "tags": [
-    "入管・摘発",
-    "難民"
+    "難民",
+    "入管・摘発"
    ],
    "title_ja": "「難民と不法移民を混同しないでください」―サバ州には感情的な単純化ではなく、正直な議論が必要です",
    "summary_ja": "",
@@ -3943,7 +3943,7 @@
    "date": "2026-05-22T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "05daa62078e8",
    "tags": [
     "市民権"
@@ -3978,11 +3978,11 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "3bc557de9775",
    "tags": [
-    "市民権",
-    "無国籍"
+    "無国籍",
+    "市民権"
    ],
    "title_ja": "無国籍サバ州人に対するMyKaの規則を緩和、MHOが政府に指示",
    "summary_ja": "",
@@ -3996,7 +3996,7 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "3425ed469cea",
    "tags": [
     "市民権",
@@ -4293,7 +4293,7 @@
    "date": "2026-04-30T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "f49d6c29eb15",
    "tags": [
     "市民権"
@@ -4690,12 +4690,12 @@
    "date": "2026-04-06T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "\"Bajau Laut\"",
    "id": "2a750d42659b",
    "tags": [
-    "バジャウ",
+    "無国籍",
     "子ども",
-    "無国籍"
+    "バジャウ"
    ],
    "title_ja": "バジャウ族の無国籍少年、サバ州生まれを証明し保釈認められた",
    "summary_ja": "",
