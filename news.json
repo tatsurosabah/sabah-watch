@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T04:37:37Z",
- "count": 345,
+ "updated": "2026-11-30T17:30:45Z",
+ "count": 346,
  "tags": {
   "入管・摘発": 233,
-  "市民権": 41,
+  "市民権": 42,
   "無国籍": 33,
   "難民": 24,
   "子ども": 22,
@@ -70,6 +70,7 @@
   "sabahkini2.org": 1,
   "Facebook": 1,
   "YouTube": 1,
+  "Change.org": 1,
   "South China Morning Post": 1,
   "Options, The Edge": 1,
   "negrosnowdaily.com": 1,
@@ -132,6 +133,41 @@
    "first_seen": "2026-11-20T14:26:38Z"
   },
   {
+   "title": "Refugee card holders barred from Sabah, Sarawak and Labuan, says Home Ministry",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWdnZDFjcVAwcmJiWGR6N2ZNbXRMRmNpWHI5eWFjeW1vQ1QzRWZwNDZmUlhsdi1DN3p4X0dGbUx6enB1VEtIZ0EtaFl3dXEyZWRiTWxocDZUdVlNX0l3NGYxd2F6c3dnXzUzOXZDOHZtTXZIaUp4aG4xSU9LTjdGS29qNFplV0x5MFUxRjRpVDBGSzBBaElKT2lsR3dsTVZiZkc2T1BPdHp5Sk1VMFBnRTdONHo4SjkwZF9JMF9KUlFsU3Bl?oc=5",
+   "source": "The Star",
+   "date": "2026-11-20T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah refugee",
+   "id": "370b51439690",
+   "tags": [
+    "難民",
+    "政策・政治"
+   ],
+   "title_ja": "難民カード保持者はサバ州、サラワク州、ラブアン島への入国を禁止されると内務省が発表",
+   "summary_ja": "",
+   "first_seen": "2026-11-20T14:26:38Z"
+  },
+  {
+   "title": "755 PATI Filipina diusir pulang melalui Sandakan",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44TUlJZ2lGYXRIUzFVQ2huS1BEV3BkNWZJVWNZcExha2Y5TXE2ZmNtZG9CS05ZY0RtWnRycGFqbE5mYTYzX1Y0eG9FbC1EdmU2T1Y0SjVKcGxObmRRTkpkSVFTS1VRSV96dDlTaUNSWTFfRXZWanJENkxNZmdqQQ?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-11-20T08:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "a490f4662450",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サンダカン経由でフィリピン国籍755人が国外追放された",
+   "summary_ja": "",
+   "first_seen": "2026-11-20T04:44:12Z"
+  },
+  {
    "title": "Refugee card holders barred from Sabah, Sarawak, Labuan – KDN",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ib1dQdkZOQy16MVJhRC0taFNKS0MzV1E2b2ZxWlM1LVM4bW14c2pIcWpmQ0VkdGQ1dTBNdThCZ050TTNRc1FYTVdQald5bXQyR3p1Wm1rSDljenkyaHdMM29QLTEyYUxDS0pGcWhjVjgzSml4RndzMjJSVGU?oc=5",
@@ -167,24 +203,6 @@
    "first_seen": "2026-11-24T03:29:30Z"
   },
   {
-   "title": "Refugee card holders barred from Sabah, Sarawak and Labuan, says Home Ministry",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVWdnZDFjcVAwcmJiWGR6N2ZNbXRMRmNpWHI5eWFjeW1vQ1QzRWZwNDZmUlhsdi1DN3p4X0dGbUx6enB1VEtIZ0EtaFl3dXEyZWRiTWxocDZUdVlNX0l3NGYxd2F6c3dnXzUzOXZDOHZtTXZIaUp4aG4xSU9LTjdGS29qNFplV0x5MFUxRjRpVDBGSzBBaElKT2lsR3dsTVZiZkc2T1BPdHp5Sk1VMFBnRTdONHo4SjkwZF9JMF9KUlFsU3Bl?oc=5",
-   "source": "The Star",
-   "date": "2026-11-20T05:05:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah refugee",
-   "id": "370b51439690",
-   "tags": [
-    "難民",
-    "政策・政治"
-   ],
-   "title_ja": "難民カード保持者はサバ州、サラワク州、ラブアン島への入国を禁止されると内務省が発表",
-   "summary_ja": "",
-   "first_seen": "2026-11-20T14:26:38Z"
-  },
-  {
    "title": "Home Ministry: Refugee card holders barred from entering Sabah, Sarawak and Labuan",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1FVanNCOFlCbU81VWxwZjZPRHNJRURaTUxrelo2Ry1zSVBvLVBXaG5VRVZPV0Vra0wtcjgxUVdKUDRjRTJjT1ktX0lPYXFIZEd0cUtwenJ2NXAxY2tVbWdBb3lYenhmYUlucGxLUDFQdjF3UkdBbFplVDVvdnFKYkJ2Nm5CZXhUbmJVN0hFT1VfdzhLMUhaZDRfeERuWjN0SlhxZ1c1NGl2SXp6dWFvYnhIeFV3UGJLaFNpN2V3?oc=5",
@@ -214,23 +232,6 @@
    "id": "b557ae668eb1",
    "tags": [],
    "title_ja": "755人のフィリピン人不法移民がサンダカン経由で本国送還",
-   "summary_ja": "",
-   "first_seen": "2026-11-20T04:44:12Z"
-  },
-  {
-   "title": "755 PATI Filipina diusir pulang melalui Sandakan",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44TUlJZ2lGYXRIUzFVQ2huS1BEV3BkNWZJVWNZcExha2Y5TXE2ZmNtZG9CS05ZY0RtWnRycGFqbE5mYTYzX1Y0eG9FbC1EdmU2T1Y0SjVKcGxObmRRTkpkSVFTS1VRSV96dDlTaUNSWTFfRXZWanJENkxNZmdqQQ?oc=5",
-   "source": "TV Sabah News",
-   "date": "2026-11-20T00:49:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "a490f4662450",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "サンダカン経由でフィリピン国籍755人が国外追放された",
    "summary_ja": "",
    "first_seen": "2026-11-20T04:44:12Z"
   },
@@ -2097,7 +2098,7 @@
   {
    "title": "KL, Manila bincang percepat penghantaran pulang lebih 5,000 PATI Filipina di Sabah - Tok Mat",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGVOanRpRGtGYVNXQmlmT0NVeGNBa0lMQWZ5dHZwa0JmdktuVWVrWl80VmIxWGowcWJ0dkJ5d1Y3ZnVOblREakJ0MEJwSVk1QVNiOExsRWZnWVlkUjJUeWw1YWtqM1BMQjRJazRWVEpQbmJhWFlkVWJleTBLOVktakJac0kwSTVhLXh2MkpBTVpjZGJMTWJxbUJ2Y0hGa1hHcXhkNWs1Q0hEMnM0SzZlM3JHV3RXVG50dTNfdnVB0gHDAUFVX3lxTE5GUVkxamY1TkpyeFhOS3FCQjVqQ2djalZsSC1hM25fVWtKOE1ORUs0eXBBcDFmaVhUb2xMU01hZ1JBMUI1M3V2UTg5eHI4UUotR0h4MEFPMmNjZ3Fmb1pDaFhtRHg5ZEZveEtxMkxKMUNtTlBadjVjckFYa0E5NUdtZjhuQ1VyY3dIeDJfQVU3d1Rhd2dpemdzWFViVmY0dW1JRHFXTUViSjJDVkJ6QVoxZjIzRVJUUnFnZFVJa25GTkxZdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTHZiM1ZwTjVTMm5TcnlZTnpqU25zXzNNblpwczNTNUlRUGYxdVdkZl9melJXUVBYOEJudGxEd1I0bklsMDV1Qnh3MFpUQ3RLNzlCLWJRak10ZTRmUjZwaXFtOWxNWjZCcGxyN3FNSGlHRGNJX05fWXktN1Nadl91VFh4TGl5TzdBcDJWSTVsZ29OV0wyWEFTY1Bwb1B6V3ozR3VTbXIzek1qZXVHQjNpTWl3cmxoYU83Q2VmVUtwZDhYWWZxcE5fRjh0ZzJraFhQ0gHDAUFVX3lxTE5GUVkxamY1TkpyeFhOS3FCQjVqQ2djalZsSC1hM25fVWtKOE1ORUs0eXBBcDFmaVhUb2xMU01hZ1JBMUI1M3V2UTg5eHI4UUotR0h4MEFPMmNjZ3Fmb1pDaFhtRHg5ZEZveEtxMkxKMUNtTlBadjVjckFYa0E5NUdtZjhuQ1VyY3dIeDJfQVU3d1Rhd2dpemdzWFViVmY0dW1JRHFXTUViSjJDVkJ6QVoxZjIzRVJUUnFnZFVJa25GTkxZdw?oc=5",
    "source": "Berita Harian",
    "date": "2026-08-18T07:00:00Z",
    "lang": "ms",
@@ -3625,7 +3626,7 @@
    "date": "2026-06-09T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "pelarian Sabah",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "f9b143804ae2",
    "tags": [
     "市民権"
@@ -3708,6 +3709,23 @@
    "title_ja": "ユニセフの調査によると、不法滞在の子供たちとサバ州の田舎に住む子供たちは健康やデジタルアクセスが遅れている",
    "summary_ja": "",
    "first_seen": "2026-08-09T01:55:15Z"
+  },
+  {
+   "title": "Petition · Demand immediate action IMM13 holders in Sabah. Send them back to Philippines! - Malaysia",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcE1fdVpXeVpnTmhqNU9SUUZncTFZb05ta1FjWkdCelgweFB1R2tmczZhZ2c2M3phUl9mRW1NbHlfa2Vzd0dEMUdDVmVyWDROOUZBYklKWmdkREFSOXNaVnVHSE1EYk1iajNlamMwbm8zS2ZPUUtiamFBM1poU0hGTkY2NWNUWFBDdDYtNWE0S2d1U0FoTlJNYnZJS1B5QS11RlBB?oc=5",
+   "source": "Change.org",
+   "date": "2026-06-05T07:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah IMM13 OR MyKAS",
+   "id": "f42ba8aaaa81",
+   "tags": [
+    "市民権"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-11-30T17:30:43Z"
   },
   {
    "title": "Semakan kehakiman dimohon mengenai pendatang asing tanpa izin di Sabah",
@@ -4153,12 +4171,12 @@
    "date": "2026-05-10T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "f47bcc456512",
    "tags": [
+    "無国籍",
     "市民権",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "政府はサバ州の無国籍者を助けるためにMyKasの条件を緩和するよう求められている - MHO",
    "summary_ja": "",
