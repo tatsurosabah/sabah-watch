@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T07:57:11Z",
- "count": 346,
+ "updated": "2026-12-02T09:33:11Z",
+ "count": 348,
  "tags": {
   "入管・摘発": 233,
-  "市民権": 42,
+  "市民権": 44,
   "無国籍": 33,
   "難民": 24,
   "子ども": 22,
@@ -15,7 +15,7 @@
   "教育": 3
  },
  "sources": {
-  "TV Sabah News": 54,
+  "TV Sabah News": 56,
   "Sabah Media": 49,
   "Daily Express Malaysia": 28,
   "The Star": 19,
@@ -28,10 +28,10 @@
   "Berita Harian": 8,
   "Malay Mail": 7,
   "sabahnewstoday.net": 7,
-  "Bernama": 6,
   "Free Malaysia Today": 6,
   "Malaysiakini": 5,
   "Saluran 122": 5,
+  "Bernama": 5,
   "Sayang Sabah": 5,
   "THE MALAYSIA PRESS": 5,
   "MalaysiaGazette": 5,
@@ -57,6 +57,7 @@
   "Times Kuwait": 1,
   "Borneo Bulletin": 1,
   "Borneo Daily Bulletin": 1,
+  "bernama": 1,
   "pressreader.com": 1,
   "Malaysia-China Insight": 1,
   "Sinar Harian": 1,
@@ -79,6 +80,40 @@
   "Gempak": 1
  },
  "items": [
+  {
+   "title": "Born in Malaysia without valid identity, MHO appeals for MyKAS issuance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVnRKcEVhZzF0RlBLQkpscjNrX3dRc19wU1k2WVpIcmJPUkNwN2NYMERhYUk4bU1nR0ZsRFhWRDQ3clZ4WlpyMWZZenJsQlpCS3Q1LVl3NHBpQWFyRVBXQUJMUE1iMG0wYTBFU3ZDY0N4Wl81UF9NN0Y0T29iRzJYR0NlVXhpMEllTGNMM0w4d1R4REpEUWdiRjdjVQ?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-12-01T12:46:20Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah IMM13 OR MyKAS",
+   "id": "2592610eff2e",
+   "tags": [
+    "市民権"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-02T09:33:04Z"
+  },
+  {
+   "title": "Lahir di Malaysia tanpa identiti sah, MHO rayu pengeluaran MyKAS",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjZMTUk5SmpGVm9KQ3BwVmNyaGh5YVpLdmpadmFOcGxkWHBOdHVJTEF0OWRaN0RiQzZKWUg4c1BzUnJHcFVKandXek9rVG9KNTloQnhqYWllMV9pbDJIY3VQVl9WX202ME5fWEFRUWpMN3dSNUJHV0J5ek5nU202ekI4S3hjZ3Q1Y1duWXNCZzRaQQ?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-12-01T12:44:53Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "MyKAS OR IMM13 Sabah",
+   "id": "375dece61206",
+   "tags": [
+    "市民権"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-02T09:33:04Z"
+  },
   {
    "title": "Immigration raids see 122 undocumented migrants nabbed in Sabah",
    "summary": "",
@@ -465,7 +500,7 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaEdVeGRZRGI2WE1abVR2MWItajMtaXlsZmZ2b0I2Q2pwUEM0anNiUHQyVzJyQkUtZkdNcFFsYTRqWkY5MGRtX0JSckRzMFRFdGxJMVROenR0N1lqVzlrU1dwWGViUmhKc1pvV285bkF4anhPZTQtc3ZZVDMwcTJXdHRGNA?oc=5",
    "source": "TV Sabah News",
-   "date": "2026-11-11T15:11:37Z",
+   "date": "2026-11-11T08:00:00Z",
    "lang": "ms",
    "origin": "news",
    "query": "Sabah PATI",
@@ -1949,8 +1984,8 @@
    "title": "Sabah Immigration Repatriates 4,750 Illegal Immigrants So Far This Year",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kMExDM3BxaXpsTnVhQ0J1cEpId25KbEhwQlh2N3pvWXRadkVHTERqSHlpcThQeUthTkpRTVp5Zkh6MmZQVUZMNUxIcEktMkRMRnpuVXBrZ1E0TTZOLV9KY0ZFZTA?oc=5",
-   "source": "Bernama",
-   "date": "2026-08-20T13:46:00Z",
+   "source": "bernama",
+   "date": "2026-08-20T07:00:00Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah immigration detention OR deportation",
@@ -2097,7 +2132,7 @@
   {
    "title": "KL, Manila bincang percepat penghantaran pulang lebih 5,000 PATI Filipina di Sabah - Tok Mat",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGVOanRpRGtGYVNXQmlmT0NVeGNBa0lMQWZ5dHZwa0JmdktuVWVrWl80VmIxWGowcWJ0dkJ5d1Y3ZnVOblREakJ0MEJwSVk1QVNiOExsRWZnWVlkUjJUeWw1YWtqM1BMQjRJazRWVEpQbmJhWFlkVWJleTBLOVktakJac0kwSTVhLXh2MkpBTVpjZGJMTWJxbUJ2Y0hGa1hHcXhkNWs1Q0hEMnM0SzZlM3JHV3RXVG50dTNfdnVB0gHDAUFVX3lxTE5GUVkxamY1TkpyeFhOS3FCQjVqQ2djalZsSC1hM25fVWtKOE1ORUs0eXBBcDFmaVhUb2xMU01hZ1JBMUI1M3V2UTg5eHI4UUotR0h4MEFPMmNjZ3Fmb1pDaFhtRHg5ZEZveEtxMkxKMUNtTlBadjVjckFYa0E5NUdtZjhuQ1VyY3dIeDJfQVU3d1Rhd2dpemdzWFViVmY0dW1JRHFXTUViSjJDVkJ6QVoxZjIzRVJUUnFnZFVJa25GTkxZdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTHZiM1ZwTjVTMm5TcnlZTnpqU25zXzNNblpwczNTNUlRUGYxdVdkZl9melJXUVBYOEJudGxEd1I0bklsMDV1Qnh3MFpUQ3RLNzlCLWJRak10ZTRmUjZwaXFtOWxNWjZCcGxyN3FNSGlHRGNJX05fWXktN1Nadl91VFh4TGl5TzdBcDJWSTVsZ29OV0wyWEFTY1Bwb1B6V3ozR3VTbXIzek1qZXVHQjNpTWl3cmxoYU83Q2VmVUtwZDhYWWZxcE5fRjh0ZzJraFhQ0gHDAUFVX3lxTE5GUVkxamY1TkpyeFhOS3FCQjVqQ2djalZsSC1hM25fVWtKOE1ORUs0eXBBcDFmaVhUb2xMU01hZ1JBMUI1M3V2UTg5eHI4UUotR0h4MEFPMmNjZ3Fmb1pDaFhtRHg5ZEZveEtxMkxKMUNtTlBadjVjckFYa0E5NUdtZjhuQ1VyY3dIeDJfQVU3d1Rhd2dpemdzWFViVmY0dW1JRHFXTUViSjJDVkJ6QVoxZjIzRVJUUnFnZFVJa25GTkxZdw?oc=5",
    "source": "Berita Harian",
    "date": "2026-08-18T07:00:00Z",
    "lang": "ms",
@@ -3385,7 +3420,7 @@
    "date": "2026-06-19T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
+   "query": "pelarian Sabah",
    "id": "6a10fabbc1df",
    "tags": [
     "ロヒンギャ"
@@ -3625,7 +3660,7 @@
    "date": "2026-06-09T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
+   "query": "pelarian Sabah",
    "id": "f9b143804ae2",
    "tags": [
     "市民権"
@@ -3683,9 +3718,9 @@
    "query": "Sabah stateless",
    "id": "c6a783112977",
    "tags": [
-    "無国籍",
     "子ども",
-    "政策・政治"
+    "政策・政治",
+    "無国籍"
    ],
    "title_ja": "サバ州の無国籍の子供たちにスポットライトを当てる議会シンポジウム",
    "summary_ja": "",
@@ -4707,12 +4742,12 @@
    "date": "2026-04-06T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "\"Bajau Laut\"",
+   "query": "Sabah stateless",
    "id": "2a750d42659b",
    "tags": [
-    "無国籍",
+    "バジャウ",
     "子ども",
-    "バジャウ"
+    "無国籍"
    ],
    "title_ja": "バジャウ族の無国籍少年、サバ州生まれを証明し保釈認められた",
    "summary_ja": "",
@@ -4866,7 +4901,7 @@
    "date": "2026-03-30T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "3da4d889d037",
    "tags": [
     "入管・摘発",
