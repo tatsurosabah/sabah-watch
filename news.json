@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:33:11Z",
+ "updated": "2026-12-03T13:56:01Z",
  "count": 348,
  "tags": {
   "入管・摘発": 233,
@@ -18,24 +18,24 @@
   "TV Sabah News": 56,
   "Sabah Media": 49,
   "Daily Express Malaysia": 28,
-  "The Star": 19,
+  "The Star": 20,
   "NST Online": 18,
   "sabahnews.com.my": 16,
   "Borneo Post": 12,
   "tvsabahnews.com": 11,
-  "Astro Awani": 9,
+  "Berita Harian": 9,
   "Jesselton Times": 8,
-  "Berita Harian": 8,
+  "Astro Awani": 8,
   "Malay Mail": 7,
   "sabahnewstoday.net": 7,
   "Free Malaysia Today": 6,
   "Malaysiakini": 5,
   "Saluran 122": 5,
-  "Bernama": 5,
   "Sayang Sabah": 5,
   "THE MALAYSIA PRESS": 5,
   "MalaysiaGazette": 5,
   "Portal Berita RTM": 5,
+  "Bernama": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
   "Nabalu News": 3,
@@ -139,11 +139,11 @@
    "date": "2026-11-20T08:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah refugee",
+   "query": "Sabah UNHCR OR asylum",
    "id": "fb9b513855b6",
    "tags": [
-    "政策・政治",
-    "難民"
+    "難民",
+    "政策・政治"
    ],
    "title_ja": "難民カード保持者、サバ州、サラワク州、ラブアンへの入国を禁止 — 内務省",
    "summary_ja": "",
@@ -202,6 +202,21 @@
    "first_seen": "2026-11-20T04:44:12Z"
   },
   {
+   "title": "755 Filipino undocumented migrants repatriated via Sandakan",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObEwzbllSWVVwQ3RzdGV2bGlDRHBCWXp5YVJBRVdTSGpZWEJzanhTaWlIUm1fdjVzSVpfRC1feW9qcDVaY3NrRlJUSHhkS1llUWJHMGZJM3ZzaUVsZVFMQjc1THZiNTdHcTNjSWhra0t5N2t3UTNuT3BYYzRseVBIMDVWd0JiUmVLZ1FjVQ?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-11-20T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "b557ae668eb1",
+   "tags": [],
+   "title_ja": "755人のフィリピン人不法移民がサンダカン経由で本国送還",
+   "summary_ja": "",
+   "first_seen": "2026-11-20T04:44:12Z"
+  },
+  {
    "title": "Refugee card holders barred from Sabah, Sarawak, Labuan – KDN",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ib1dQdkZOQy16MVJhRC0taFNKS0MzV1E2b2ZxWlM1LVM4bW14c2pIcWpmQ0VkdGQ1dTBNdThCZ050TTNRc1FYTVdQald5bXQyR3p1Wm1rSDljenkyaHdMM29QLTEyYUxDS0pGcWhjVjgzSml4RndzMjJSVGU?oc=5",
@@ -253,21 +268,6 @@
    "title_ja": "内務省：難民カード保持者はサバ州、サラワク州、ラブアン島への入国を禁止",
    "summary_ja": "",
    "first_seen": "2026-11-20T14:26:38Z"
-  },
-  {
-   "title": "755 Filipino undocumented migrants repatriated via Sandakan",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObEwzbllSWVVwQ3RzdGV2bGlDRHBCWXp5YVJBRVdTSGpZWEJzanhTaWlIUm1fdjVzSVpfRC1feW9qcDVaY3NrRlJUSHhkS1llUWJHMGZJM3ZzaUVsZVFMQjc1THZiNTdHcTNjSWhra0t5N2t3UTNuT3BYYzRseVBIMDVWd0JiUmVLZ1FjVQ?oc=5",
-   "source": "TV Sabah News",
-   "date": "2026-11-20T00:50:22Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "b557ae668eb1",
-   "tags": [],
-   "title_ja": "755人のフィリピン人不法移民がサンダカン経由で本国送還",
-   "summary_ja": "",
-   "first_seen": "2026-11-20T04:44:12Z"
   },
   {
    "title": "RM1.06 juta bil kesihatan PTI di Sabah. Timbul tanggapan pesakit warga asing terima ‘rawatan kelas pertama’: Shahelmey",
@@ -445,23 +445,6 @@
    "first_seen": "2026-11-20T23:25:37Z"
   },
   {
-   "title": "71 undocumented migrants detained in Ranau and Sandakan",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObmsyWHg2ZnZRdkY0MTdDcVU3V2dfeG1oQUU3WkFtTkY3c3U4MGRSWWRISTdyc3M2ZG90Sy1EYW1rMlE2RVEzdC02VWgydTRZR1d0Rk5kaGlLMXhkMjE4M2RwalUyQ0duTGVEMVhnR2E2ZXRqelVEVm9OR29uMFFPV3pIZHlhbkk?oc=5",
-   "source": "TV Sabah News",
-   "date": "2026-11-12T14:24:56Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "b75ba12039b2",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "ラナウとサンダカンで不法移民71人が拘束",
-   "summary_ja": "",
-   "first_seen": "2026-11-13T03:42:38Z"
-  },
-  {
    "title": "71 PATI ditahan di Ranau dan Sandakan",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5XV2VKLThWbjZPaW9WNUxEMHpybDRYdDBJNWkzLWF5LTVacWxVMWpUOUNhWWJod0t5ZmdtMUZUelI4MWFPcU0yRVoyak9JX3ZUYjRQOHBKN2hWT1UzbHRfZ1F3aHlKeU9MZDJCZkZVbw?oc=5",
@@ -477,6 +460,23 @@
    "title_ja": "ラナウとサンダカンで71人のPATIが逮捕された",
    "summary_ja": "",
    "first_seen": "2026-11-12T22:54:21Z"
+  },
+  {
+   "title": "71 undocumented migrants detained in Ranau and Sandakan",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObmsyWHg2ZnZRdkY0MTdDcVU3V2dfeG1oQUU3WkFtTkY3c3U4MGRSWWRISTdyc3M2ZG90Sy1EYW1rMlE2RVEzdC02VWgydTRZR1d0Rk5kaGlLMXhkMjE4M2RwalUyQ0duTGVEMVhnR2E2ZXRqelVEVm9OR29uMFFPV3pIZHlhbkk?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-11-12T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "b75ba12039b2",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "ラナウとサンダカンで不法移民71人が拘束",
+   "summary_ja": "",
+   "first_seen": "2026-11-13T03:42:38Z"
   },
   {
    "title": "JIM Sabah Usir 750 PATI Filipina, Majikan Bersubahat Berdepan Denda RM50,000",
@@ -802,7 +802,7 @@
   {
    "title": "800 undocumented Filipinos deported from Sandakan Port",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzdNbUI3UU9ITGwydlhaMFZDZW9vMVF5QW96THZicnJ3VjhhOVRYOHNNMnQtVFo5T1JVV3cwV2xfRVhzUkV1dWdlMkd3T3VzdmhUSklSWDlQbThQQnR2Q3Jsc2wwLUJVQXNvRkFrOVRpSVY2b3JWWkpseV9PTEpUU3BKQ3VqblZPUFhyd2FxT1hwUGJoZHFYdnYyZG52ckRu?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3NsS1lSRS1FUkxaOXlsVzUxLVVvcEFxN2hELWR4aXV1SGJBdzNla1NRSy00c0hVMEhzTmp6amJua2hiLVYwQVQtZUN4b3l0VjdHUlcwNTF1a0ZYYlhxTFRhcVJncmVlU3F1aG5XelExbVd4OEx4UXdweWQ4UTZ6cDlBZlFzY2JwalJuTHY1RDBWUEszdlk4TEFmQUlBYVhuUHZUZGlZY3paQjFuanROMXRUaGxNc1JZWTl1STF1NlIxdERFZ1IwN3BPVDlCYlZ1c2c?oc=5",
    "source": "Daily Express Malaysia",
    "date": "2026-10-29T07:00:00Z",
    "lang": "en",
@@ -2096,11 +2096,11 @@
    "first_seen": "2026-08-19T18:14:15Z"
   },
   {
-   "title": "KL, Manila Discuss Expediting Repatriation Of Over 5,000 Immigration Detainees In Sabah",
+   "title": "KL, Manila discuss expediting repatriation of over 5,000 immigration detainees in Sabah",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5USkFHdUtiZVdQaHdPUlFLZF9zSzJUUG9wWjRQSDVMSG5DdUNxWXlrRURuRFdhSmxHMk9KR0taVVZkaTJPaTdXSk05X2ZXMXVHY0pkeldTX1N4LWpvTFQ2RDV5eGY?oc=5",
-   "source": "Bernama",
-   "date": "2026-08-18T15:37:38Z",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcWN0TExkRjctRnhvc3dLOUloR2tBejVLN2F3Zi1iT0JmRjNuVzJmUTBhaHJFQ1hhS2tDTG53Z2diS3Q0Y2JJOVdjX0tCLXA1UFpHdWdwNmxFN3I0OFpZVWE0WDlFTnVaTTFJdVpET0IyVF9CTUp6Q3R4TExIU2l5bGdlbWJOcUtRSTFYVi10ZjNsbGhYRngwamhkVXV2eWhuYkVkaHNuUHJYZVR1cXVmSFI2N1N0NVB5bTB1RlF6SkR5Z2hGdDRZWXZodDJKdi1F?oc=5",
+   "source": "The Star",
+   "date": "2026-08-18T07:00:00Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah undocumented",
@@ -2748,8 +2748,8 @@
   {
    "title": "3,640 permohonan kewarganegaraan di Sabah masih dalam pertimbangan - KDN",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPclc3WXBHajlVVzdSel9ELTlrcDd5aXAzNkVmVWR4LTM2RXM2RWwzb1BpczdEQlpjTHN0QmpLRUNUTzNRblRuQXZvT0dTSkd5X19FLXY4Y0hDMW5LZERaSW1wVjdsYkpaYUlKel8yeUJWVm91dHpDQU1UR2tIdmpEZXZlV01ZNXZ5a2xHY1B4Si03bFl2a0xyYnBNc2NSVm93VTJxSUpWdjVlM2NGN1VmaGt3?oc=5",
-   "source": "Astro Awani",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUlE0SUxadmVFRzlvWXMwMjVId21UaF9YQ0tQNUI1enBlNWdfRU1rYVFJbTZfcXJPOHJyN1VUNHYzb1VzTmwzR1o5c05SYUVSd3ZYc3BBdDBzVV9fUEdLQ0hsd3BWbHphX0M1NGMxQmJPMDdFNjBrdWRPRVNwZ0RmYjNGRGVzQXN3NmxWRTBhZEFSeXVua3VaV3g5RF9MWTBDdGtzRTNYT3NYNDctQ3d1V2Y2cmJOZ3pqVlVxWFBtd0lUZ9IBxwFBVV95cUxQMy1QV0FaeXFSR1kwNHVaWjZTWGFqQlRQTVh3bVF6Nkk4WGdFT3BLR29DTHoxNU8xVEs1eWNUTktxeGI5MF9VVzZGanhrNmFlNC1kMnE4Q3F4ZERRZjJEWUh1cXdxdmh0dUtSY1ZHV0s3c3dHSkdwTy15a29GQnkxSU8yMUxqZ1JvR1pQNTEtTFd4dzhXWl9FVVExNEJuM2FHWVRrb2JmZVk2UV9SS0luSDVSUWJsUzRYQ0hldTM0R1ZwbTAwVzJJ?oc=5",
+   "source": "Berita Harian",
    "date": "2026-07-16T07:00:00Z",
    "lang": "ms",
    "origin": "news",
@@ -3273,7 +3273,7 @@
   {
    "title": "351 PATI diusir pulang ke negara asal",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjdyT0lkSjY0eTdfSHVvd3BLRWJqQmxIcDVtdnpLcU9XLVZmNGx2a2ZFTmxaMWpJV2J6WTRJT28zNERYOTlhenhKM09xWkZldW5xREhMaHo5eDZiSkRsLXlxRWlKZ3ZCbDZGZUNsLW5JNU5WcXJ2c182ZXc3cVpBd1djNEJtQUJSVjA2NHM4VGxkZy1XWER1endlSm9rMHlBa0FyVNIBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3NBTTZ1RUlsNVk1bENGWDZISXphZDVMUjBONklzU1R5WFVMWE82Wm5SUVhhNTdVblpXMF91N3VIODk4LVRKOG5hdE5UR2JwRlpMNjBzRjBna05FNUQ1SmJiUmFibWNjZVZVVzVLM1ZkY2hhYzN1ak9XcjF1eEtkRUJweG10NmxRb2wtemF0QjBmd9IBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
    "source": "Harian Metro",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
@@ -3420,7 +3420,7 @@
    "date": "2026-06-19T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "pelarian Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "6a10fabbc1df",
    "tags": [
     "ロヒンギャ"
@@ -3910,8 +3910,8 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "6e262ee6d7be",
    "tags": [
-    "市民権",
-    "無国籍"
+    "無国籍",
+    "市民権"
    ],
    "title_ja": "無国籍問題、MyKAS提案には早急な対応が必要",
    "summary_ja": "",
@@ -4205,7 +4205,7 @@
    "date": "2026-05-10T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "f47bcc456512",
    "tags": [
     "無国籍",
@@ -4310,11 +4310,11 @@
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "917dcdd3c5f6",
    "tags": [
-    "市民権",
-    "無国籍"
+    "無国籍",
+    "市民権"
    ],
    "title_ja": "MHO、サバ州の「無国籍」グループに対するMyKasの条件を緩和し、KDNとJPNが管理するよう要請",
    "summary_ja": "",
@@ -4847,7 +4847,7 @@
    "date": "2026-04-01T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "\"Bajau Laut\"",
+   "query": "Sabah stateless",
    "id": "6c59922f9c78",
    "tags": [
     "バジャウ"
