@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:56:01Z",
+ "updated": "2026-12-04T09:19:44Z",
  "count": 348,
  "tags": {
   "入管・摘発": 233,
@@ -75,7 +75,7 @@
   "Options, The Edge": 1,
   "negrosnowdaily.com": 1,
   "MindaNews": 1,
-  "Majlis Keselamatan Negara": 1,
+  "Majlis Keselamatan Negara (MKN)": 1,
   "Philstar.com": 1,
   "Gempak": 1
  },
@@ -2120,7 +2120,7 @@
    "date": "2026-08-18T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah undocumented",
    "id": "9ff4faf00c93",
    "tags": [
     "入管・摘発"
@@ -3437,7 +3437,7 @@
    "date": "2026-06-18T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah refugee",
    "id": "1b830e9c6293",
    "tags": [
     "ロヒンギャ"
@@ -3660,7 +3660,7 @@
    "date": "2026-06-09T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "pelarian Sabah",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "f9b143804ae2",
    "tags": [
     "市民権"
@@ -3718,9 +3718,9 @@
    "query": "Sabah stateless",
    "id": "c6a783112977",
    "tags": [
+    "無国籍",
     "子ども",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "サバ州の無国籍の子供たちにスポットライトを当てる議会シンポジウム",
    "summary_ja": "",
@@ -3801,11 +3801,11 @@
    "date": "2026-05-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah refugee",
    "id": "235eef1ff0e0",
    "tags": [
-    "入管・摘発",
-    "難民"
+    "難民",
+    "入管・摘発"
    ],
    "title_ja": "「難民と不法移民を混同しないでください」―サバ州には感情的な単純化ではなく、正直な議論が必要です",
    "summary_ja": "",
@@ -3910,8 +3910,8 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "6e262ee6d7be",
    "tags": [
-    "無国籍",
-    "市民権"
+    "市民権",
+    "無国籍"
    ],
    "title_ja": "無国籍問題、MyKAS提案には早急な対応が必要",
    "summary_ja": "",
@@ -3977,11 +3977,11 @@
    "date": "2026-05-22T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "74af7615571b",
    "tags": [
-    "人権・NGO",
-    "市民権"
+    "市民権",
+    "人権・NGO"
    ],
    "title_ja": "NGO、MyKasの資格緩和に警告",
    "summary_ja": "",
@@ -4030,11 +4030,11 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "3bc557de9775",
    "tags": [
-    "市民権",
-    "無国籍"
+    "無国籍",
+    "市民権"
    ],
    "title_ja": "無国籍サバ州人に対するMyKaの規則を緩和、MHOが政府に指示",
    "summary_ja": "",
@@ -4048,7 +4048,7 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "3425ed469cea",
    "tags": [
     "市民権",
@@ -4208,9 +4208,9 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "f47bcc456512",
    "tags": [
-    "無国籍",
     "市民権",
-    "政策・政治"
+    "政策・政治",
+    "無国籍"
    ],
    "title_ja": "政府はサバ州の無国籍者を助けるためにMyKasの条件を緩和するよう求められている - MHO",
    "summary_ja": "",
@@ -4345,7 +4345,7 @@
    "date": "2026-04-30T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "f49d6c29eb15",
    "tags": [
     "市民権"
@@ -4742,12 +4742,12 @@
    "date": "2026-04-06T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "\"Bajau Laut\"",
    "id": "2a750d42659b",
    "tags": [
-    "バジャウ",
+    "無国籍",
     "子ども",
-    "無国籍"
+    "バジャウ"
    ],
    "title_ja": "バジャウ族の無国籍少年、サバ州生まれを証明し保釈認められた",
    "summary_ja": "",
@@ -4761,7 +4761,7 @@
    "date": "2026-04-05T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah undocumented",
    "id": "d614d38a48fc",
    "tags": [
     "人権・NGO"
@@ -4847,7 +4847,7 @@
    "date": "2026-04-01T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "\"Bajau Laut\"",
    "id": "6c59922f9c78",
    "tags": [
     "バジャウ"
@@ -5345,7 +5345,7 @@
    "title": "77 PATI DITAHAN DALAM OPERASI IMIGRESEN DI KOTA KINABALU, KENINGAU",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUNGby1BYThILWw1aV9CLXR4OUZyYkg4MnZuT1ZNRVExNlVZTElSWHFzaW9OOVZlci1NNk9Ga1NGd0RKVG5OZ1VycGl0WEc5SVFnUUkwU1RtLXhwSEVrdnA4THNCTVNUYXpHbjByQU10ZHNLSFF5c1BzQTEyTURQMTVtWjFDWlR6WlU2cFUtVGJFYjh4aFpleGE3OTVHZWxkYndudFdjX3V4aDQ?oc=5",
-   "source": "Majlis Keselamatan Negara",
+   "source": "Majlis Keselamatan Negara (MKN)",
    "date": "2026-01-28T08:00:00Z",
    "lang": "ms",
    "origin": "news",
