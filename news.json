@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:19:44Z",
+ "updated": "2026-12-04T19:56:40Z",
  "count": 348,
  "tags": {
   "入管・摘発": 233,
@@ -31,13 +31,14 @@
   "Free Malaysia Today": 6,
   "Malaysiakini": 5,
   "Saluran 122": 5,
+  "Bernama": 5,
   "Sayang Sabah": 5,
   "THE MALAYSIA PRESS": 5,
   "MalaysiaGazette": 5,
   "Portal Berita RTM": 5,
-  "Bernama": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
+  "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Buletin TV3": 3,
   "The Edge Malaysia": 2,
@@ -45,7 +46,6 @@
   "Sabah News": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
-  "Sabah Kini2": 2,
   "The Vibes": 2,
   "DayakDaily": 1,
   "Head Topics": 1,
@@ -57,7 +57,6 @@
   "Times Kuwait": 1,
   "Borneo Bulletin": 1,
   "Borneo Daily Bulletin": 1,
-  "bernama": 1,
   "pressreader.com": 1,
   "Malaysia-China Insight": 1,
   "Sinar Harian": 1,
@@ -67,7 +66,6 @@
   "AFP Fact Check": 1,
   "facebook.com": 1,
   "Migrant Times": 1,
-  "sabahkini2.org": 1,
   "Facebook": 1,
   "YouTube": 1,
   "Change.org": 1,
@@ -93,7 +91,7 @@
    "tags": [
     "市民権"
    ],
-   "title_ja": "",
+   "title_ja": "有効な身分証明書なしでマレーシアで生まれたMHOがMyKAS発行を訴える",
    "summary_ja": "",
    "first_seen": "2026-12-02T09:33:04Z"
   },
@@ -110,7 +108,7 @@
    "tags": [
     "市民権"
    ],
-   "title_ja": "",
+   "title_ja": "マレーシアで法的身分を持たずに生まれたMHOがMyKASの発行を訴える",
    "summary_ja": "",
    "first_seen": "2026-12-02T09:33:04Z"
   },
@@ -1984,7 +1982,7 @@
    "title": "Sabah Immigration Repatriates 4,750 Illegal Immigrants So Far This Year",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kMExDM3BxaXpsTnVhQ0J1cEpId25KbEhwQlh2N3pvWXRadkVHTERqSHlpcThQeUthTkpRTVp5Zkh6MmZQVUZMNUxIcEktMkRMRnpuVXBrZ1E0TTZOLV9KY0ZFZTA?oc=5",
-   "source": "bernama",
+   "source": "Bernama",
    "date": "2026-08-20T07:00:00Z",
    "lang": "en",
    "origin": "news",
@@ -3156,8 +3154,8 @@
   {
    "title": "JIM Sabah hantar pulang 351 PATI ke Indonesia, Filipina",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjE2TGw5SmhxZDVyd1JsTkdjNVlRbUJZcHZHb05Zbk9YQmtNRGZvWktpd21ZbHdGVG9FRW8tWVFhdHk1UWhCS25mTnkyMXRBTUdFTGJLdjNwMmV0OFUzcFpGanpRUEFITU1NeVFNdlJ3MFlmZU16V1Zzd0VTZ05RSnotMjNvUkNIbjFFd1UyX1hwdms4cW4ya2Nvdw?oc=5",
-   "source": "sabahkini2.org",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOTQ3UjJWX1dUNXR4b0dFa0pPYUY5eGRZVnFyZHU4cXZDR3d4cEJLbGNNaXo4SVpPUktmdnowZmpjQWVHQ2RxUnRPX2NJR1JKWTJSMktIZFlVNl9sZGJDUml1cjJlNm80bURFdmRJUjViNk9mZVBiRWxQYVZVLTcya0RuQnBpTVBTaFFvMkdXVDB4SEZuWFZmUV9PZw?oc=5",
+   "source": "Sabah Kini2",
    "date": "2026-06-26T07:00:00Z",
    "lang": "ms",
    "origin": "news",
@@ -3437,7 +3435,7 @@
    "date": "2026-06-18T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah refugee",
+   "query": "Sabah stateless",
    "id": "1b830e9c6293",
    "tags": [
     "ロヒンギャ"
@@ -3660,7 +3658,7 @@
    "date": "2026-06-09T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
+   "query": "pelarian Sabah",
    "id": "f9b143804ae2",
    "tags": [
     "市民権"
@@ -3718,9 +3716,9 @@
    "query": "Sabah stateless",
    "id": "c6a783112977",
    "tags": [
-    "無国籍",
     "子ども",
-    "政策・政治"
+    "政策・政治",
+    "無国籍"
    ],
    "title_ja": "サバ州の無国籍の子供たちにスポットライトを当てる議会シンポジウム",
    "summary_ja": "",
@@ -3757,7 +3755,7 @@
    "tags": [
     "市民権"
    ],
-   "title_ja": "",
+   "title_ja": "請願 · サバ州の IMM13 保有者に即時行動を要求します。彼らをフィリピンに送り返してください！ - マレーシア",
    "summary_ja": "",
    "first_seen": "2026-11-30T17:30:43Z"
   },
@@ -3801,11 +3799,11 @@
    "date": "2026-05-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah refugee",
+   "query": "Sabah stateless",
    "id": "235eef1ff0e0",
    "tags": [
-    "難民",
-    "入管・摘発"
+    "入管・摘発",
+    "難民"
    ],
    "title_ja": "「難民と不法移民を混同しないでください」―サバ州には感情的な単純化ではなく、正直な議論が必要です",
    "summary_ja": "",
@@ -3910,8 +3908,8 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "6e262ee6d7be",
    "tags": [
-    "市民権",
-    "無国籍"
+    "無国籍",
+    "市民権"
    ],
    "title_ja": "無国籍問題、MyKAS提案には早急な対応が必要",
    "summary_ja": "",
@@ -3977,11 +3975,11 @@
    "date": "2026-05-22T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah IMM13 OR MyKAS",
+   "query": "Sabah stateless",
    "id": "74af7615571b",
    "tags": [
-    "市民権",
-    "人権・NGO"
+    "人権・NGO",
+    "市民権"
    ],
    "title_ja": "NGO、MyKasの資格緩和に警告",
    "summary_ja": "",
@@ -4030,11 +4028,11 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah IMM13 OR MyKAS",
+   "query": "Sabah stateless",
    "id": "3bc557de9775",
    "tags": [
-    "無国籍",
-    "市民権"
+    "市民権",
+    "無国籍"
    ],
    "title_ja": "無国籍サバ州人に対するMyKaの規則を緩和、MHOが政府に指示",
    "summary_ja": "",
@@ -4048,7 +4046,7 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah IMM13 OR MyKAS",
+   "query": "Sabah stateless",
    "id": "3425ed469cea",
    "tags": [
     "市民権",
@@ -4208,9 +4206,9 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "f47bcc456512",
    "tags": [
+    "無国籍",
     "市民権",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "政府はサバ州の無国籍者を助けるためにMyKasの条件を緩和するよう求められている - MHO",
    "summary_ja": "",
@@ -4345,7 +4343,7 @@
    "date": "2026-04-30T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah IMM13 OR MyKAS",
+   "query": "Sabah stateless",
    "id": "f49d6c29eb15",
    "tags": [
     "市民権"
@@ -4365,9 +4363,9 @@
    "query": "Sabah stateless",
    "id": "32fc62f917b2",
    "tags": [
-    "無国籍",
     "子ども",
-    "教育"
+    "教育",
+    "無国籍"
    ],
    "title_ja": "木の下にある教室: 学校も書類もなく学ぶサバ州の無国籍の子供たち",
    "summary_ja": "",
@@ -4742,12 +4740,12 @@
    "date": "2026-04-06T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "\"Bajau Laut\"",
+   "query": "Sabah stateless",
    "id": "2a750d42659b",
    "tags": [
-    "無国籍",
+    "バジャウ",
     "子ども",
-    "バジャウ"
+    "無国籍"
    ],
    "title_ja": "バジャウ族の無国籍少年、サバ州生まれを証明し保釈認められた",
    "summary_ja": "",
@@ -4761,7 +4759,7 @@
    "date": "2026-04-05T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah undocumented",
+   "query": "Sabah stateless",
    "id": "d614d38a48fc",
    "tags": [
     "人権・NGO"
@@ -4847,7 +4845,7 @@
    "date": "2026-04-01T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "\"Bajau Laut\"",
+   "query": "Sabah stateless",
    "id": "6c59922f9c78",
    "tags": [
     "バジャウ"
