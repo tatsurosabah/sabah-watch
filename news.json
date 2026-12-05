@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:45:46Z",
+ "updated": "2026-12-05T23:30:07Z",
  "count": 348,
  "tags": {
   "入管・摘発": 233,
@@ -42,7 +42,7 @@
   "Nabalu News": 3,
   "Buletin TV3": 3,
   "The Edge Malaysia": 2,
-  "The Sun Malaysia": 2,
+  "Newswav": 2,
   "Sabah News": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
@@ -50,12 +50,12 @@
   "DayakDaily": 1,
   "Head Topics": 1,
   "Warta Oriental": 1,
-  "Newswav": 1,
   "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
   "Borneo Bulletin": 1,
+  "The Sun Malaysia": 1,
   "Borneo Daily Bulletin": 1,
   "pressreader.com": 1,
   "Malaysia-China Insight": 1,
@@ -217,12 +217,12 @@
   {
    "title": "Refugee card holders barred from Sabah, Sarawak, Labuan – KDN",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ib1dQdkZOQy16MVJhRC0taFNKS0MzV1E2b2ZxWlM1LVM4bW14c2pIcWpmQ0VkdGQ1dTBNdThCZ050TTNRc1FYTVdQald5bXQyR3p1Wm1rSDljenkyaHdMM29QLTEyYUxDS0pGcWhjVjgzSml4RndzMjJSVGU?oc=5",
-   "source": "The Sun Malaysia",
-   "date": "2026-11-20T07:42:07Z",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkdoMjNEdjRRdUtCOGk5MDdHdWxNN2JVOWF1VVpxWHVNVjc3YnA0UlU2RFJXNFlHRS0wNU9aRTdfMmo3bjJyaTJKd09aOTgwNkt1WEQ1LUkyQXVMQk5nTy1EZDRkMkpqbDN3RGx5VzR2dHVhYUZ0X0lWTGV4WV9ZcGJtMmZFRzlnYXFzcE5UcXN0TVZDODRiUnQ0ZC15aG8?oc=5",
+   "source": "Newswav",
+   "date": "2026-11-20T08:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah UNHCR OR asylum",
+   "query": "Sabah refugee",
    "id": "a2c0c9dc2a91",
    "tags": [
     "難民"
@@ -230,6 +230,24 @@
    "title_ja": "難民カード保持者、サバ州、サラワク州、ラブアンへの入国を禁止 - KDN",
    "summary_ja": "",
    "first_seen": "2026-11-28T14:36:16Z"
+  },
+  {
+   "title": "Home Ministry: Refugee card holders barred from entering Sabah, Sarawak and Labuan",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1FVanNCOFlCbU81VWxwZjZPRHNJRURaTUxrelo2Ry1zSVBvLVBXaG5VRVZPV0Vra0wtcjgxUVdKUDRjRTJjT1ktX0lPYXFIZEd0cUtwenJ2NXAxY2tVbWdBb3lYenhmYUlucGxLUDFQdjF3UkdBbFplVDVvdnFKYkJ2Nm5CZXhUbmJVN0hFT1VfdzhLMUhaZDRfeERuWjN0SlhxZ1c1NGl2SXp6dWFvYnhIeFV3UGJLaFNpN2V3?oc=5",
+   "source": "Malaysiakini",
+   "date": "2026-11-20T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah refugee",
+   "id": "eae22f705a9f",
+   "tags": [
+    "難民",
+    "政策・政治"
+   ],
+   "title_ja": "内務省：難民カード保持者はサバ州、サラワク州、ラブアン島への入国を禁止",
+   "summary_ja": "",
+   "first_seen": "2026-11-20T14:26:38Z"
   },
   {
    "title": "Refugee card holders barred from Sabah, Sarawak and Labuan, says Home Ministry - Parliament | Dewan Rakyat News",
@@ -248,24 +266,6 @@
    "title_ja": "難民カード保持者はサバ州、サラワク州、ラブアン島への入国を禁止、内務省が発表 - 議会デュワン・ラクヤットのニュース",
    "summary_ja": "",
    "first_seen": "2026-11-24T03:29:30Z"
-  },
-  {
-   "title": "Home Ministry: Refugee card holders barred from entering Sabah, Sarawak and Labuan",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1FVanNCOFlCbU81VWxwZjZPRHNJRURaTUxrelo2Ry1zSVBvLVBXaG5VRVZPV0Vra0wtcjgxUVdKUDRjRTJjT1ktX0lPYXFIZEd0cUtwenJ2NXAxY2tVbWdBb3lYenhmYUlucGxLUDFQdjF3UkdBbFplVDVvdnFKYkJ2Nm5CZXhUbmJVN0hFT1VfdzhLMUhaZDRfeERuWjN0SlhxZ1c1NGl2SXp6dWFvYnhIeFV3UGJLaFNpN2V3?oc=5",
-   "source": "Malaysiakini",
-   "date": "2026-11-20T04:45:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah refugee",
-   "id": "eae22f705a9f",
-   "tags": [
-    "難民",
-    "政策・政治"
-   ],
-   "title_ja": "内務省：難民カード保持者はサバ州、サラワク州、ラブアン島への入国を禁止",
-   "summary_ja": "",
-   "first_seen": "2026-11-20T14:26:38Z"
   },
   {
    "title": "RM1.06 juta bil kesihatan PTI di Sabah. Timbul tanggapan pesakit warga asing terima ‘rawatan kelas pertama’: Shahelmey",
