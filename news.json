@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T04:24:12Z",
+ "updated": "2026-12-06T14:44:35Z",
  "count": 348,
  "tags": {
   "入管・摘発": 233,
@@ -800,7 +800,7 @@
   {
    "title": "800 undocumented Filipinos deported from Sandakan Port",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3NsS1lSRS1FUkxaOXlsVzUxLVVvcEFxN2hELWR4aXV1SGJBdzNla1NRSy00c0hVMEhzTmp6amJua2hiLVYwQVQtZUN4b3l0VjdHUlcwNTF1a0ZYYlhxTFRhcVJncmVlU3F1aG5XelExbVd4OEx4UXdweWQ4UTZ6cDlBZlFzY2JwalJuTHY1RDBWUEszdlk4TEFmQUlBYVhuUHZUZGlZY3paQjFuanROMXRUaGxNc1JZWTl1STF1NlIxdERFZ1IwN3BPVDlCYlZ1c2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzdNbUI3UU9ITGwydlhaMFZDZW9vMVF5QW96THZicnJ3VjhhOVRYOHNNMnQtVFo5T1JVV3cwV2xfRVhzUkV1dWdlMkd3T3VzdmhUSklSWDlQbThQQnR2Q3Jsc2wwLUJVQXNvRkFrOVRpSVY2b3JWWkpseV9PTEpUU3BKQ3VqblZPUFhyd2FxT1hwUGJoZHFYdnYyZG52ckRu?oc=5",
    "source": "Daily Express Malaysia",
    "date": "2026-10-29T07:00:00Z",
    "lang": "en",
@@ -1694,7 +1694,7 @@
   {
    "title": "Lima negeri kegemaran geng seludup PATI",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUk1HcE9XUGJYN3R5RW51a2ZNVGFnTjNlVmdDVS1WdVhmX0FZZ2lxREYzQUZpdTVVYnhUVVRoYk5zVUtlVmR2UjY5cEwyUWNockNmVmw0RGY4UmZGNTVoQzVlVG5fR2N0NkFMdXZsOWJXbk1yNW14dlBncGExV1IxVm5qbVlFMDV2VW5DSG85YnPSAZYBQVVfeXFMTVl1MTJaYk1maEplQTg1SUQ4Vk5kb0dCZ2FDVVpoOGNkZ1g1UU5NSUVvYmtXRHFWOWEwbDliaFlNajFUaVJZY1g1djk0b1g3QS1jRXNkaFkybVRPd29lSWdiYWhwUk5rbnhGRmFOWXh5dEhseUN2YXRSdDYtN2dRcURTVkhSUWdjaWVGLU5YRTNVSm9VM0RB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnBpQnRDNFVkM0N1UVVOUXUwVFNtSzJQZTFwVWp1bi0yT1FFMUhLQnpMQ3JiaHVfMXYtX1NnZk56UzlTTXVOd3FYX0ZpRVFSOHpYZ3pmNnN4bXF1RGFheWN2SVBrbFJDMkVleDc2YUUzTTRDWkwwSm8td2VzRVEwU05IOWtmWWlQTlE5YV9PUGdObWx3SW92MWRSMTRvZDBGNGx30gGWAUFVX3lxTE1ZdTEyWmJNZmhKZUE4NUlEOFZOZG9HQmdhQ1VaaDhjZGdYNVFOTUlFb2JrV0RxVjlhMGw5YmhZTWoxVGlSWWNYNXY5NG9YN0EtY0VzZGhZMm1UT3dvZUlnYmFocFJOa254RkZhTll4eXRIbHlDdmF0UnQ2LTdnUXFEU1ZIUlFnY2llRi1OWEUzVUpvVTNEQQ?oc=5",
    "source": "Harian Metro",
    "date": "2026-09-17T07:00:00Z",
    "lang": "ms",
@@ -3520,7 +3520,7 @@
    "date": "2026-06-13T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah undocumented",
    "id": "e48f0a90f072",
    "tags": [
     "市民権"
@@ -3732,11 +3732,11 @@
    "date": "2026-06-05T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah undocumented",
    "id": "109ac503086c",
    "tags": [
-    "医療・福祉",
-    "子ども"
+    "子ども",
+    "医療・福祉"
    ],
    "title_ja": "ユニセフの調査によると、不法滞在の子供たちとサバ州の田舎に住む子供たちは健康やデジタルアクセスが遅れている",
    "summary_ja": "",
