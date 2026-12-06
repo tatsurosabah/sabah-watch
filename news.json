@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T14:44:35Z",
- "count": 348,
+ "updated": "2026-12-06T23:40:06Z",
+ "count": 349,
  "tags": {
-  "入管・摘発": 233,
+  "入管・摘発": 234,
   "市民権": 44,
   "無国籍": 33,
   "難民": 24,
@@ -17,7 +17,7 @@
  "sources": {
   "TV Sabah News": 56,
   "Sabah Media": 49,
-  "Daily Express Malaysia": 28,
+  "Daily Express Malaysia": 29,
   "The Star": 19,
   "NST Online": 18,
   "sabahnews.com.my": 16,
@@ -222,7 +222,7 @@
    "date": "2026-11-20T08:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah refugee",
+   "query": "Sabah UNHCR OR asylum",
    "id": "a2c0c9dc2a91",
    "tags": [
     "難民"
@@ -3520,7 +3520,7 @@
    "date": "2026-06-13T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah undocumented",
+   "query": "Sabah stateless",
    "id": "e48f0a90f072",
    "tags": [
     "市民権"
@@ -3732,11 +3732,11 @@
    "date": "2026-06-05T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah undocumented",
+   "query": "Sabah stateless",
    "id": "109ac503086c",
    "tags": [
-    "子ども",
-    "医療・福祉"
+    "医療・福祉",
+    "子ども"
    ],
    "title_ja": "ユニセフの調査によると、不法滞在の子供たちとサバ州の田舎に住む子供たちは健康やデジタルアクセスが遅れている",
    "summary_ja": "",
@@ -3750,7 +3750,7 @@
    "date": "2026-06-05T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah IMM13 OR MyKAS",
+   "query": "Sabah immigration detention OR deportation",
    "id": "f42ba8aaaa81",
    "tags": [
     "市民権"
@@ -5677,6 +5677,23 @@
    "title_ja": "ラワス経由でサバ州に入ろうとした不法移民が逮捕される",
    "summary_ja": "",
    "first_seen": "2026-08-09T01:55:15Z"
+  },
+  {
+   "title": "Illegals hide in Tawau house ceiling to avoid detention",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMjJORTVfbzR0b1V5aXV5a2UtT3dGV25lQWZ1WDhWQjA4ZTZmakNLVnlyTGRPXzgzbXNjdWhldW9WTTk3bTJiaHR4c3hCZHBzV0gyMEQxMldCVVppdE1zenlWaG93Vl9tMVp1b2R4cVlxejRjYWZlZW9MNGM1d2c4RHc2aFdPMmplWmh3dWhvUTk2T3dmcHJoeHMyVXdYVDU3alE?oc=5",
+   "source": "Daily Express Malaysia",
+   "date": "2025-12-12T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "49522895391a",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "不法滞在者たちは拘束を避けるためにタワウの家の天井に隠れる",
+   "summary_ja": "",
+   "first_seen": "2026-12-06T23:40:04Z"
   },
   {
    "title": "Hak kanak-kanak tanpa dokumen terjamin, permohonan MyKas masih dibuka",
