@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:45:47Z",
+ "updated": "2026-12-07T17:39:11Z",
  "count": 349,
  "tags": {
   "入管・摘発": 234,
@@ -18,20 +18,20 @@
   "TV Sabah News": 56,
   "Sabah Media": 49,
   "Daily Express Malaysia": 29,
-  "The Star": 19,
+  "The Star": 20,
   "NST Online": 18,
   "sabahnews.com.my": 16,
-  "Borneo Post": 12,
+  "Borneo Post": 11,
   "tvsabahnews.com": 11,
   "Berita Harian": 9,
   "Jesselton Times": 8,
   "Astro Awani": 8,
   "Malay Mail": 7,
   "sabahnewstoday.net": 7,
-  "Bernama": 6,
   "Free Malaysia Today": 6,
   "Malaysiakini": 5,
   "Saluran 122": 5,
+  "Bernama": 5,
   "Sayang Sabah": 5,
   "THE MALAYSIA PRESS": 5,
   "MalaysiaGazette": 5,
@@ -41,6 +41,7 @@
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Buletin TV3": 3,
+  "The Sun Malaysia": 2,
   "The Edge Malaysia": 2,
   "Newswav": 2,
   "Sabah News": 2,
@@ -55,7 +56,6 @@
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
   "Borneo Bulletin": 1,
-  "The Sun Malaysia": 1,
   "Borneo Daily Bulletin": 1,
   "pressreader.com": 1,
   "Malaysia-China Insight": 1,
@@ -78,6 +78,21 @@
   "Gempak": 1
  },
  "items": [
+  {
+   "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
+   "source": "The Sun Malaysia",
+   "date": "2026-12-07T05:03:36Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "9ba20a30132e",
+   "tags": [],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-07T17:39:08Z"
+  },
   {
    "title": "Born in Malaysia without valid identity, MHO appeals for MyKAS issuance",
    "summary": "",
@@ -117,7 +132,7 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVNUTmF2ZlJKMnFOdWg5aVRUUGp5dkxhdHVjZUlSTUZJT3gtSWtGLTM4QkxsblhyY29ybFB3VDJ1cmRUNF9nY1NUc3pfT1RCcVRJbm80aHlJT1p0TGtBWmh1eWtmVlZKUmwxZ1ZGV1k5MVhnZkNaRS1NVmo1T3c3YVBTU1ZFUVJ3YUx6Y0ItLUtXSWNDVEk2dVlHZkJ6UTI0NDVveHFBSzJaZUhHTFVCVGhWaw?oc=5",
    "source": "The Star",
-   "date": "2026-11-27T06:33:00Z",
+   "date": "2026-11-27T08:00:00Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah undocumented",
@@ -222,7 +237,7 @@
    "date": "2026-11-20T08:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah UNHCR OR asylum",
+   "query": "Sabah refugee",
    "id": "a2c0c9dc2a91",
    "tags": [
     "難民"
@@ -800,7 +815,7 @@
   {
    "title": "800 undocumented Filipinos deported from Sandakan Port",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3NsS1lSRS1FUkxaOXlsVzUxLVVvcEFxN2hELWR4aXV1SGJBdzNla1NRSy00c0hVMEhzTmp6amJua2hiLVYwQVQtZUN4b3l0VjdHUlcwNTF1a0ZYYlhxTFRhcVJncmVlU3F1aG5XelExbVd4OEx4UXdweWQ4UTZ6cDlBZlFzY2JwalJuTHY1RDBWUEszdlk4TEFmQUlBYVhuUHZUZGlZY3paQjFuanROMXRUaGxNc1JZWTl1STF1NlIxdERFZ1IwN3BPVDlCYlZ1c2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzdNbUI3UU9ITGwydlhaMFZDZW9vMVF5QW96THZicnJ3VjhhOVRYOHNNMnQtVFo5T1JVV3cwV2xfRVhzUkV1dWdlMkd3T3VzdmhUSklSWDlQbThQQnR2Q3Jsc2wwLUJVQXNvRkFrOVRpSVY2b3JWWkpseV9PTEpUU3BKQ3VqblZPUFhyd2FxT1hwUGJoZHFYdnYyZG52ckRu?oc=5",
    "source": "Daily Express Malaysia",
    "date": "2026-10-29T07:00:00Z",
    "lang": "en",
@@ -2094,11 +2109,11 @@
    "first_seen": "2026-08-19T18:14:15Z"
   },
   {
-   "title": "KL, Manila Discuss Expediting Repatriation Of Over 5,000 Immigration Detainees In Sabah",
+   "title": "KL, Manila discuss expediting repatriation of over 5,000 immigration detainees in Sabah",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5USkFHdUtiZVdQaHdPUlFLZF9zSzJUUG9wWjRQSDVMSG5DdUNxWXlrRURuRFdhSmxHMk9KR0taVVZkaTJPaTdXSk05X2ZXMXVHY0pkeldTX1N4LWpvTFQ2RDV5eGY?oc=5",
-   "source": "Bernama",
-   "date": "2026-08-18T15:37:38Z",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcWN0TExkRjctRnhvc3dLOUloR2tBejVLN2F3Zi1iT0JmRjNuVzJmUTBhaHJFQ1hhS2tDTG53Z2diS3Q0Y2JJOVdjX0tCLXA1UFpHdWdwNmxFN3I0OFpZVWE0WDlFTnVaTTFJdVpET0IyVF9CTUp6Q3R4TExIU2l5bGdlbWJOcUtRSTFYVi10ZjNsbGhYRngwamhkVXV2eWhuYkVkaHNuUHJYZVR1cXVmSFI2N1N0NVB5bTB1RlF6SkR5Z2hGdDRZWXZodDJKdi1F?oc=5",
+   "source": "The Star",
+   "date": "2026-08-18T07:00:00Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah undocumented",
@@ -6032,21 +6047,6 @@
     "無国籍"
    ],
    "title_ja": "若い声: 誕生の宝くじ: サバ州の無国籍の若者",
-   "summary_ja": "",
-   "first_seen": "2026-08-09T01:55:15Z"
-  },
-  {
-   "title": "10 illegal immigrants fail to enter Sabah near Kudat",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT1hOMHNiVzlPOE5IejlqejFLeHdwc3RFdy1Ja1YtT2FwVDFDeGNJbklTUVkyTW5pSXFkLUE3V0stdmxqaFVEbndVdkdUY2lyb3FFQ01QLUJUb0t3VTdsMTRMTjZBOWxtbFplUk1wQVBvaV9Gemd6Tm1TekliQzlfN3MtN2ZsLVdEU3o1cFRsZ2Q3d2I2MjVCekJn?oc=5",
-   "source": "Borneo Post",
-   "date": "2025-11-02T07:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "6b923c31130c",
-   "tags": [],
-   "title_ja": "不法移民10人がクダット近郊サバ州への入国に失敗",
    "summary_ja": "",
    "first_seen": "2026-08-09T01:55:15Z"
   }
