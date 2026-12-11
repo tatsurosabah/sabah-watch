@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T11:40:18Z",
- "count": 352,
+ "updated": "2026-12-11T04:50:26Z",
+ "count": 355,
  "tags": {
-  "入管・摘発": 234,
-  "市民権": 44,
-  "無国籍": 36,
+  "入管・摘発": 235,
+  "市民権": 45,
+  "無国籍": 38,
+  "子ども": 24,
   "難民": 24,
-  "子ども": 22,
   "政策・政治": 20,
   "バジャウ": 11,
   "人権・NGO": 8,
@@ -15,7 +15,7 @@
   "教育": 3
  },
  "sources": {
-  "TV Sabah News": 56,
+  "TV Sabah News": 57,
   "Sabah Media": 49,
   "Daily Express Malaysia": 29,
   "The Star": 21,
@@ -42,17 +42,17 @@
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Buletin TV3": 3,
+  "Warta Oriental": 2,
   "The Sun Malaysia": 2,
   "The Edge Malaysia": 2,
+  "BusinessMirror": 2,
   "Sabah News": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "The Vibes": 2,
   "DayakDaily": 1,
   "Head Topics": 1,
-  "Warta Oriental": 1,
   "bernama": 1,
-  "BusinessMirror": 1,
   "Inquirer.net": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
@@ -79,6 +79,42 @@
   "Gempak": 1
  },
  "items": [
+  {
+   "title": "Stateless Children In Sabah: Each Case Must Be Assessed Individually - Roger",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNei1rbnRhVVBZUmZYM1l4c05ad014VHVFTzZZUVR3bThHOHBJQ2ZkNURZYzRiWmdlRm5HUUczSEU1LWVQREZCS3dPQm5jNkJCdlFEQm9SNHFIZWVoLUNRWEdxTFpiUGEydkNGX1VHTzg0ZTdQSEZYWkNiVUFRbldhZ3ZTY0IxRW1DWDdOSXRyb2ZNNUE2Rlp4ZzdzUWtnMnM?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-12-11T02:02:58Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "9d08997f99bf",
+   "tags": [
+    "子ども",
+    "無国籍"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T04:50:18Z"
+  },
+  {
+   "title": "Sabah cadang Jawatankuasa Pilihan Khas DUN isu tanpa kewarganegaraan, dokumen pengenalan",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSkhqUjBpcnFCYUYzTE00Y0drOFF6NTBWM3BCY3E3aXFqdXVrc1ZMd1FaTmtsSjR3OWtObmVEMHRyNnp5akY2N3lKQVNqZllCVENvQmJrdWtBS1hJX0JTNEV1OVpIQmgxa1E2ZnhPTXpMb0RwUzZ6TUY5d2ZPdXZUWHg5QUFvNzM3dTFoWFU1ZHN5T0pCajdFa3pSX3l3elRubG9GZE1rcXpqNWlZVFZ5WEx3clFLdGFUdElGRGZpWi1WVFk?oc=5",
+   "source": "Warta Oriental",
+   "date": "2026-12-10T15:03:02Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "c14511347ee9",
+   "tags": [
+    "市民権",
+    "無国籍"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T04:50:18Z"
+  },
   {
    "title": "Hajiji proposes special assembly panel to tackle Sabah’s statelessness challenge",
    "summary": "",
@@ -816,6 +852,24 @@
    "title_ja": "帰化したフィリピン人1,069人が母国に送還された",
    "summary_ja": "",
    "first_seen": "2026-11-02T02:52:11Z"
+  },
+  {
+   "title": "Over 1,000 Filipinos, including 122 children, deported from Sabah as crackdown intensifies | Malou Talosig-Bartolome",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTUczUDFzTHdkNlFVVGEwMkJZTkpMWWlSWWgxRmVFY3RIc0pGdlVQOFUzVGhfZHFMUG1FU05vTFJJNkxsaU9YV3M3a3FLR1NVOUZfV194Nm03d08zZzRlTWpCNV9TN3gtQnYtdXV6Z25YZEFkaWlpd2VaVjFESldDYkViMjBfS01yM2ZOR3J3eHBjWmhOUXhBeFVOWktQQzd6OTVBc0Rwa2ROd3pjQkljOUxRSEZ5aHBOdGVWQzJDZ09rTFpWVEZ5Tw?oc=5",
+   "source": "BusinessMirror",
+   "date": "2026-11-02T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "789bab0d1cab",
+   "tags": [
+    "入管・摘発",
+    "子ども"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T04:50:18Z"
   },
   {
    "title": "800 deportees arrive in Zamboanga from Sabah",
@@ -3257,7 +3311,7 @@
   {
    "title": "Hampir 4,000 PATI sudah diusir dari Sabah tahun ini",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcmhJZlFvY21IOVU2cGRXekkxdFlILVJFZkJSbjdPZXd0ZllTdXAtWVd1WjQ2TFBiSHEyUlRjaS1SVmF2cm92Y3RDZFRPT2pZaUJfRW95cC14VnAyRHMxR2VHTFZfYWQ3UWg4YUdUUkw1VldrRF9vSG80bWo3RlpnSFZQMWtOWXgzWk9sczJxeGc2RVhwX3JKckRUM2ZIVGxNTWdtVzdYdkVDMFhRQ2QtalBZSVVPQllaR2djdmdZQ3XSAbMBQVVfeXFMUFRLYjliTUJZajJkM0Z2SWxlMWlkLUE3OVhzTFRSQldpV2xoaUFNVjB1Y0xxSTB5YWtKNjlNQTlKTDc4Xy13LUNZUzd1M1VXV3l1NTdWbGZMaFNpOGNORHZVQU5LTWlKbFJCbjZCRThTUVNBTFVmZFlBWmNCSEFjaDlNSzVzRlJDa1JoN2VBbnVCeUJMMVFiT0lXem5ycGRVVVJBNkdZczFsVkRRU2ZfLTdPU1E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWnBrY3J6MGdJS1RLS0dsbnJBYzhfenBFRFBBZE5aWG4yeU8zZlhLV3ZrUXJLdm5UREtNUXdranRQTmxKY3JlaDdSSzhuOW40RkdlemI1RXlxcm1NcjF2ZFkxQVlSd2NmLTZRbkFXRjZlX24wWFdxOHNERVJvOGEyM0V0V3pmV1E2OTdGaTFPcUlBeXNEdWFVZ1JOQVZfbUhJMjlCLThmZ1p5X0RZZ3fSAbMBQVVfeXFMUFRLYjliTUJZajJkM0Z2SWxlMWlkLUE3OVhzTFRSQldpV2xoaUFNVjB1Y0xxSTB5YWtKNjlNQTlKTDc4Xy13LUNZUzd1M1VXV3l1NTdWbGZMaFNpOGNORHZVQU5LTWlKbFJCbjZCRThTUVNBTFVmZFlBWmNCSEFjaDlNSzVzRlJDa1JoN2VBbnVCeUJMMVFiT0lXem5ycGRVVVJBNkdZczFsVkRRU2ZfLTdPU1E?oc=5",
    "source": "Berita Harian",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
