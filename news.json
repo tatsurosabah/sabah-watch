@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-16T08:11:20Z",
- "count": 362,
+ "updated": "2026-12-16T20:27:37Z",
+ "count": 363,
  "tags": {
-  "入管・摘発": 239,
+  "入管・摘発": 240,
   "市民権": 48,
   "無国籍": 41,
   "子ども": 26,
   "難民": 24,
-  "政策・政治": 20,
+  "政策・政治": 21,
   "人権・NGO": 11,
   "バジャウ": 11,
   "医療・福祉": 7,
@@ -17,7 +17,7 @@
  "sources": {
   "TV Sabah News": 58,
   "Sabah Media": 48,
-  "Daily Express Malaysia": 31,
+  "Daily Express Malaysia": 30,
   "The Star": 22,
   "NST Online": 19,
   "sabahnews.com.my": 15,
@@ -38,13 +38,13 @@
   "Buletin TV3": 4,
   "Bernama": 4,
   "Harian Metro": 4,
+  "Nabalu News": 4,
   "Sabah Post": 4,
+  "Newswav": 3,
   "Sabah News": 3,
   "Sabah Kini2": 3,
-  "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "Newswav": 2,
   "The Sun Malaysia": 2,
   "BusinessMirror": 2,
   "Utusan Malaysia": 2,
@@ -99,9 +99,9 @@
   {
    "title": "290 Indonesians deported from Tawau Port",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSnRrYlBuV3NLc1JCWklfUGtNcGlka0ZaTDItZjBDMTU5REoxUFJvby1IbVZBMmV4LVFYZWlyT3Y2emVsMmZCVU11NnNKUkg5NGV5WnZILUM1YVpGYlJqTnBVTnppZ0oxellzOFRfc3AxR3NRQTlnNjJrbk10ajlOSkh1TFItRExRNzlxSXJn?oc=5",
-   "source": "Daily Express Malaysia",
-   "date": "2026-12-16T04:12:30Z",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbDFEQzAtRkkxa1M3NnV6ZF9rcnlOQWwzS0hnRURnd1NOT252engwR1JrQzdnQTdGSFVRWk5ycDNZMnlOQU4zcU5IVUhVYWZlbHZNejVSMGZjNDlUa3N3bzZhbnRHdkZJR3hlc1BWLWVTSFZEUXBndUdHckd0dlBwT1ZsbjNhOUNs?oc=5",
+   "source": "Newswav",
+   "date": "2026-12-16T04:10:30Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah immigration detention OR deportation",
@@ -201,25 +201,6 @@
    "first_seen": "2026-12-14T23:37:04Z"
   },
   {
-   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
-   "source": "Berita Harian",
-   "date": "2026-12-13T16:08:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
-   "id": "3efb0b1e5f23",
-   "tags": [
-    "無国籍",
-    "市民権",
-    "人権・NGO"
-   ],
-   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
-   "summary_ja": "",
-   "first_seen": "2026-12-11T22:30:21Z"
-  },
-  {
    "title": "SUHAKAM sokong jawatankuasa khas tangani isu tanpa kewarganegaraan di Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOS1jY3hPd3ExUWdHVmxySThaems5OGJHTzNYaWhfeXFOMGVnWjJCdnVkQl80VWxMdDludmd5d25PY1dxbndvbHZVbGFBaEE2Z25CcWpsYURseWg2Z201dWZlN2ZRNFZoemJJMnFxcG1wWUx3ZGpkT3cwVnFRSnlZZE95MVlXSmh3N1JqNGFHZ0h6S2ZBN1V0Z2JPODBiMzZOVDZMTjQ2Z29xTllLZkRTbFlUQzdSRk1yZUs1WkVZWjdhNUQ4WGJCVzFGNEg4TEVQVEJF0gFcQVVfeXFMUE5TOUU3UG55VTRSWTFRQWtOTnE0TDFRZElDaG5mWDRaZWgwNzI4VXlVclN2aE0zOWJUb183U0hwWktra2ZkQ3FrY3hTYWNrNkF1QS12VVN5THZfTU8?oc=5",
@@ -254,6 +235,25 @@
     "無国籍"
    ],
    "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T22:30:21Z"
+  },
+  {
+   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1VqcVd3SndiR1JSMklLN3JaVkNEbFJIY2xmN2ZuLVNlM0lfMHVyXzJLV2g1RDZxSmJuSUhXcHVXQV9JMVdNTHFjVUVHXzV4N1l4MWZFV2Y0ZE82V05BSzR0SDkwQjZ6OFoyYzMzYVNQZkNPOEVhMS1fZVlpT2dEeVpRSDVjbUJnWVVZWVVCQ0VHdEhWUE1YX3FXOThDajdKTk5tSC10czh0dUxtcGdhOTdXRVA2UldiM0NtdXhmOW43UTlrR0FySGF6MU9WQUxhSlVMNnVwenTSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "source": "Berita Harian",
+   "date": "2026-12-11T09:55:30Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "3efb0b1e5f23",
+   "tags": [
+    "無国籍",
+    "市民権",
+    "人権・NGO"
+   ],
+   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
    "summary_ja": "",
    "first_seen": "2026-12-11T22:30:21Z"
   },
@@ -4381,7 +4381,7 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "3425ed469cea",
    "tags": [
     "市民権",
@@ -4638,7 +4638,7 @@
   {
    "title": "MHO gesa syarat MyKas untuk kumpulan 'stateless' di Sabah dilonggarkan, diurus KDN dan JPN",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3RXc3lBZnZjY2M5MVEzWmxhbE1iUkZNRDNNUFV5Z2JPOFVnaHNjd3laTng4QWZqZlFxVloxel9DM0RkMVlpMWtLbzNvcVlGS1F2QTdnenZfbDlscGNnbnp5LTVaaE5CeGxteGtNRGVhYTFCd2lyTUZMdmVtTkItb0RiVUg4RnN5cGNCbWdWOTJYSGZ4N3dWVkFObUFNaTZnZXhzT3NZeURSaEFnQmlEUUxUbjhSMDAyLUZ6TUxqeXhzR0I1dE82cGYwZXdmY0J4QzNlcmRmUW_SAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODFscjNUeU5lVjJUZGg5U2VTZFJyRGhTRmJ0elVJTk42WG1TemczdS1Obm5JV2I1ZF82cTBBU1BpX0s5NEFwZjBramw3V3Bqc01JbXk2T2lseERjSmt4a2RpaEtnWjB1dFdmWm1xcWZLb0MwdEJWaVFHWExjTG9NR3htaEhLVmxtNFlReENwTFNfX0c2MFAzbE05QWV6MDVWVzFBRGd3TEFjRkJtQWExUlRtLUNnWUFTbldvN2xuNTMtOTFtT3fSAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
    "source": "Berita Harian",
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
@@ -5283,6 +5283,24 @@
    "title_ja": "NGO、サバ州の困窮者向けラヤプログラム中の無国籍児童逮捕を非難",
    "summary_ja": "",
    "first_seen": "2026-08-13T18:43:32Z"
+  },
+  {
+   "title": "Kerajaan Tidak Ambil Serius Syor Laporan RCI Mengenai PATI di Sabah, Baru 13 Kali Mesyuarat Dalam Tempoh Lebih Sedekad: Madius",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcmtWWGVwSXdnd1FTY0JONlRzS0pEeUk2Q0JKWmZFZjExRmZlSmFTRXFkNzFGeGVpYmNNRUE2NjZ4V0hLSTZ1UkxKeVNwZFlDVHlsR2hHSF9sSExwYmhmRWZHaVNjQXBaWlJkQ095Q01hYjlhQ2hCQ3dsX0huX1B1YWVlRG96N3dQOUVUMzZsY0RSRGNVMUl0TTlVR1BHazZCQzlHamZ6M3pUZk5CQ2ZRdnJQazdjRWF0MTItWnlqaGRwWU9GOXFVUHk0bjY?oc=5",
+   "source": "Nabalu News",
+   "date": "2026-03-05T08:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "e1c270fa243a",
+   "tags": [
+    "入管・摘発",
+    "政策・政治"
+   ],
+   "title_ja": "政府はサバ州のPATIに関するRCI報告書の勧告を真剣に受け止めておらず、10年間でたった13回の会合のみ：マディウス",
+   "summary_ja": "",
+   "first_seen": "2026-12-16T20:27:35Z"
   },
   {
    "title": "Zan Azlee's newest directorial work offers a glimpse into life within the stateless Bajau Laut community",
