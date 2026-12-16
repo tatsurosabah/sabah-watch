@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T17:09:09Z",
- "count": 359,
+ "updated": "2026-12-16T08:11:20Z",
+ "count": 362,
  "tags": {
-  "入管・摘発": 237,
+  "入管・摘発": 239,
   "市民権": 48,
-  "無国籍": 40,
-  "子ども": 25,
+  "無国籍": 41,
+  "子ども": 26,
   "難民": 24,
   "政策・政治": 20,
   "人権・NGO": 11,
@@ -17,7 +17,7 @@
  "sources": {
   "TV Sabah News": 58,
   "Sabah Media": 48,
-  "Daily Express Malaysia": 29,
+  "Daily Express Malaysia": 31,
   "The Star": 22,
   "NST Online": 19,
   "sabahnews.com.my": 15,
@@ -26,30 +26,31 @@
   "tvsabahnews.com": 10,
   "Jesselton Times": 9,
   "Astro Awani": 8,
-  "Malay Mail": 7,
+  "Malay Mail": 8,
+  "THE MALAYSIA PRESS": 7,
   "MalaysiaGazette": 6,
-  "THE MALAYSIA PRESS": 6,
   "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
   "Malaysiakini": 5,
   "Saluran 122": 5,
-  "Bernama": 5,
   "Sayang Sabah": 5,
   "Portal Berita RTM": 5,
   "Buletin TV3": 4,
+  "Bernama": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
-  "Newswav": 3,
   "Sabah News": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
+  "Newswav": 2,
   "The Sun Malaysia": 2,
   "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "The Vibes": 2,
+  "CILISOS": 1,
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
@@ -79,6 +80,58 @@
  },
  "items": [
   {
+   "title": "Imigresen Sabah pindah 11480 PATI sejak Januari",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOWRUeWFCVkh6cjcweUQ0VkswN2NGb2tOZXNSZEV0bDJMYkd6MGhUd0pHZTUzUWJHZDR1S3l1dVRJMzBmTXU2WGFiWmJTOV9qSC1vdWs1by1VZG1odjdTVUNkZVVlUkRKNkRLZmhxTkI3X0lVZTZ4RHUtT1hGOWsyRWFMOA?oc=5",
+   "source": "THE MALAYSIA PRESS",
+   "date": "2026-12-16T04:50:37Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "b59578698781",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サバ州移民局は1月以来11480 PATIを移転",
+   "summary_ja": "",
+   "first_seen": "2026-12-16T08:11:12Z"
+  },
+  {
+   "title": "290 Indonesians deported from Tawau Port",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSnRrYlBuV3NLc1JCWklfUGtNcGlka0ZaTDItZjBDMTU5REoxUFJvby1IbVZBMmV4LVFYZWlyT3Y2emVsMmZCVU11NnNKUkg5NGV5WnZILUM1YVpGYlJqTnBVTnppZ0oxellzOFRfc3AxR3NRQTlnNjJrbk10ajlOSkh1TFItRExRNzlxSXJn?oc=5",
+   "source": "Daily Express Malaysia",
+   "date": "2026-12-16T04:12:30Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah immigration detention OR deportation",
+   "id": "9910884ad876",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "インドネシア人290人がタワウ港から強制送還",
+   "summary_ja": "",
+   "first_seen": "2026-12-16T08:11:12Z"
+  },
+  {
+   "title": "sabah stateless kids sell plastic bag market. Screenshot from the video",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQXN3TURDb3VnUVZKVG5ZYVBIS2RHWUVHUlptRGVsZ2Fyd19uMXR5clU4WDJHLWpyMDVaWU9IMkFjamRRZ1NxQWowdTJIRTlHUW9TM3RCM05fZk1YdVFrTml0eFVhNDROVWZyZnFscDNhWTBVUkZ5aWJyNmFOU1ZtaGZQeHpmNzJhMDA3VkZONzhSWHFaRF90SWpBTGxHSlZDYXNiUDBzNDBVd2tHZUdXaFNDSnFCcmRPWktHcUkwc0ZGMlVSdFRVbUt2RnZEcTFaaUZ6LWdfWFpjLTl3Y1R0ZnJ3c2pMVlHSAewBQVVfeXFMTW1KX21JZjFrN1ZIbHQ4QXIyakllaW1KdHVUSnJmYzBmWEh6ME1tMW0zcW0wVzhDLTd3eFVBQXNfLVpaaDhsYnZnbzlxWmVuTkVUVk1uRUZDV1VtOVM2WGI5WGNfcnhteTQyaG1qV1dCYkJEMC10Q05TR3doNndpeVREb25XQVRvUHdxMk1NNzZvWkoySEZ6cjR1ZnBSYXpDdW1jWC00cHBod3phT2c5dmRfOWlpQzBNLWw0MFVkUmQtT0g1M21QeGgwb1kxd2dUNDBLWDFXaXgtS2c1TzFZcFlUbjlnUTB6SG5UZ24?oc=5",
+   "source": "CILISOS",
+   "date": "2026-12-15T16:51:02Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "7adacf2270bd",
+   "tags": [
+    "無国籍",
+    "子ども"
+   ],
+   "title_ja": "サバ州の無国籍の子供たちがビニール袋を売る市場。ビデオからのスクリーンショット",
+   "summary_ja": "",
+   "first_seen": "2026-12-16T08:11:12Z"
+  },
+  {
    "title": "Imigresen Sabah Tahan 111 PATI Dalam 15 Operasi Di Empat Daerah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUzZieTJZblFFMldtWTVpZGNvSWkxRV9XV2JWc0N3VlZnSmk3QXNaQTFndGliQjAyQmRsNVdIbkR4TmhiV2tRVXVpSnp3dFZnUlZpREx6Sy1FcGZoSFkwOURVa2VxNVV5TmpuTFV1V1U1RWQzLXV1UnNPcGZKdWdhcUtfdE96RE1UN2VmMldhYlNQUQ?oc=5",
@@ -91,7 +144,7 @@
    "tags": [
     "入管・摘発"
    ],
-   "title_ja": "",
+   "title_ja": "サバ州入国管理局、4地区の15件の作戦で111人のPATIを拘束",
    "summary_ja": "",
    "first_seen": "2026-12-14T23:37:04Z"
   },
@@ -109,7 +162,7 @@
     "入管・摘発",
     "子ども"
    ],
-   "title_ja": "",
+   "title_ja": "サバ州の移民襲撃で子供39人を含む不法移民111人が拘束される",
    "summary_ja": "",
    "first_seen": "2026-12-14T23:37:04Z"
   },
@@ -126,7 +179,7 @@
    "tags": [
     "入管・摘発"
    ],
-   "title_ja": "",
+   "title_ja": "サバ州移民局、不法移民111人のうちアメリカ人を拘束",
    "summary_ja": "",
    "first_seen": "2026-12-14T23:37:04Z"
   },
@@ -143,9 +196,28 @@
    "tags": [
     "入管・摘発"
    ],
-   "title_ja": "",
+   "title_ja": "ジム・サバ州、4つの地域で15の作戦で111人のPATIを拘束",
    "summary_ja": "",
    "first_seen": "2026-12-14T23:37:04Z"
+  },
+  {
+   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "source": "Berita Harian",
+   "date": "2026-12-13T16:08:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "3efb0b1e5f23",
+   "tags": [
+    "無国籍",
+    "市民権",
+    "人権・NGO"
+   ],
+   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T22:30:21Z"
   },
   {
    "title": "SUHAKAM sokong jawatankuasa khas tangani isu tanpa kewarganegaraan di Sabah",
@@ -182,25 +254,6 @@
     "無国籍"
    ],
    "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
-   "summary_ja": "",
-   "first_seen": "2026-12-11T22:30:21Z"
-  },
-  {
-   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
-   "source": "Berita Harian",
-   "date": "2026-12-11T09:55:30Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
-   "id": "3efb0b1e5f23",
-   "tags": [
-    "人権・NGO",
-    "市民権",
-    "無国籍"
-   ],
-   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
    "summary_ja": "",
    "first_seen": "2026-12-11T22:30:21Z"
   },
@@ -658,9 +711,9 @@
   {
    "title": "Ranau folks tip off Sabah Immigration Department on illegals",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdXJWU2txekdBeFYyOG5Tbkk2YUpLeUx0c3djUzZuWFlLaHViUHZoRnZ5S2F4eWRNd3phb1MxSEtYRUxUbnh1RnprWURZUW0tOEliRFM2dnp1Tkx3TEl0RnlWMlBQb0gxREpSZWtPNVNjRXJjVXBuek01ZXU5eWRTRllNVGtNVGx4V0pnQ2VyakFNUTFpWGRGWXJtM3NMazNqQ3dj?oc=5",
-   "source": "Newswav",
-   "date": "2026-11-13T01:30:52Z",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVJxaXRaUWQxYkM5NDlzOUV4ZFBOZ1NsU3J1azVCTkhtRUlTdHpzdm5fQ2VqTFFYTDAwbGxEUEItYkg3VUs4MTlSTnFNTEFwTnU4VVdZc0dOSXNxZ2pzTnlld3RFU3ZoSjBmdzA3Q01PTS1zbTlHWHZoSUNMdVdmTkZ6Z0p4S3Bwek5Vb0s0VGpLNnMzU2dHMVU3RDh4c2FYa1ZtY0pqV2M?oc=5",
+   "source": "Daily Express Malaysia",
+   "date": "2026-11-13T08:00:00Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah undocumented",
@@ -2890,11 +2943,11 @@
    "first_seen": "2026-09-04T10:01:09Z"
   },
   {
-   "title": "Sabah Immigration Denies Viral Claim Of Filipino Detainee Deaths At Depot",
+   "title": "Sabah Immigration denies viral claim of Filipino detainee deaths at depot",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55NDVVQTNpVGlnMHl1WFgxWFA5RG52THJFQUFJTUMyV2ZCZ2pTQWUwTEo1QzNsMGotS0RTcHJaY3JlUFpnSV8wTF9qT01RLWhwa1JjUw?oc=5",
-   "source": "Bernama",
-   "date": "2026-07-26T06:56:01Z",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY2pLX0tOLWNEOFRYWW5hRGZIZnhTNkNOWmpLdDlXdE9uM3pmY25QUVBCTDZnNmktLTRyOThFZzJ4ajRpeHExaEdhcFZ1a1BpT1pHZVJLLVMwN041OGhTV0VBdVpSU3FfOV9LTE9TQ2VDU3ZZZXZia1d0dEVyV1NjanZ6SWRZcUg0LU1ZeEtTZnB2Njc1YzREd0JQX1ZWTlZzaXkyLW96MmZIaHRMNEhWeEZKQzIxMnZBZVcwMW13bDFId3lGMGlNYkxMNNIB0AFBVV95cUxNY1NVdm9WTGJIcDA3VldyX3VDQVk1aWFLOUhreEc0dnVCUG12LXF2RHFaZDg4a1RGQTA1OFlrTGRRSHJlN3RocVZFc0RGeXVuMWJUQ2tIYXE2NWFuNEFxZ3FvOGtvM3JZMExfczNkZGVnTjVJMW90SDNUX294RlFvSE94aV9rUW42Z21RTjdvdWs5cGN2clA1X3Rkb040R1p1T0hmdWpJNE5Pd3FmX0NyWFd4WVRXMF8tWTBaQVE5T3pTUGFUZ1hoQVJna2hkRnpX?oc=5",
+   "source": "Malay Mail",
+   "date": "2026-07-26T07:00:00Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah immigration detention OR deportation",
@@ -5127,7 +5180,7 @@
    "date": "2026-04-01T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "\"Bajau Laut\"",
    "id": "6c59922f9c78",
    "tags": [
     "バジャウ"
