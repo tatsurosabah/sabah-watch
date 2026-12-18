@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T02:50:54Z",
- "count": 366,
+ "updated": "2026-12-18T11:40:18Z",
+ "count": 367,
  "tags": {
-  "入管・摘発": 243,
+  "入管・摘発": 244,
   "市民権": 48,
   "無国籍": 41,
   "子ども": 26,
@@ -25,7 +25,7 @@
   "Jesselton Times": 10,
   "Berita Harian": 10,
   "tvsabahnews.com": 10,
-  "Astro Awani": 8,
+  "Astro Awani": 9,
   "Malay Mail": 8,
   "THE MALAYSIA PRESS": 7,
   "Sayang Sabah": 7,
@@ -1486,6 +1486,23 @@
    "title_ja": "サバ州移民、140人のインドネシア人PATIを出身国に移住させた",
    "summary_ja": "",
    "first_seen": "2026-10-16T10:11:47Z"
+  },
+  {
+   "title": "140 PATI warga Indonesia dipindahkan ke negara asal melalui laut",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0RaMk1SalQyMUlVRjRMOGg4bFd0QmZHdE5EQ2JIcTIxYUp0eVBlMFRQOEZFUDBqV2xndk9ZUjk5elJjSkVSNjRjRHN6QnpGODVLQV8zTUZsMkZoaTdrYTdxM2t0NmJYYV9wVG01WTBqMHRTRzRPazlJaTRKdVJuLW5md2hjb0Q3UGVGRUg1MWdRTE14dFM5d1V4VVBaaW1FbmVHckxDZG1MZTQ?oc=5",
+   "source": "Astro Awani",
+   "date": "2026-10-16T07:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "f9d0cad64a81",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "PATIインドネシア国民140名が海路で出身国へ移送された",
+   "summary_ja": "",
+   "first_seen": "2026-12-18T11:40:16Z"
   },
   {
    "title": "JIM Sabah hantar pulang 5,915 PATI ke negara asal",
@@ -4185,7 +4202,7 @@
    "date": "2026-05-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah refugee",
+   "query": "Sabah stateless",
    "id": "235eef1ff0e0",
    "tags": [
     "入管・摘発",
