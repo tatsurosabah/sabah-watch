@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T21:32:55Z",
- "count": 365,
+ "updated": "2026-12-18T02:50:54Z",
+ "count": 366,
  "tags": {
-  "入管・摘発": 242,
+  "入管・摘発": 243,
   "市民権": 48,
   "無国籍": 41,
   "子ども": 26,
@@ -15,16 +15,16 @@
   "教育": 3
  },
  "sources": {
-  "TV Sabah News": 58,
+  "TV Sabah News": 59,
   "Sabah Media": 48,
   "Daily Express Malaysia": 30,
   "The Star": 22,
   "NST Online": 19,
   "sabahnews.com.my": 15,
   "Borneo Post": 11,
+  "Jesselton Times": 10,
   "Berita Harian": 10,
   "tvsabahnews.com": 10,
-  "Jesselton Times": 9,
   "Astro Awani": 8,
   "Malay Mail": 8,
   "THE MALAYSIA PRESS": 7,
@@ -38,11 +38,11 @@
   "Buletin TV3": 4,
   "Bernama": 4,
   "Harian Metro": 4,
-  "Nabalu News": 4,
   "Sabah Post": 4,
   "The Sun Malaysia": 3,
   "Sabah News": 3,
   "Sabah Kini2": 3,
+  "Nabalu News": 3,
   "Newswav": 2,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
@@ -79,6 +79,23 @@
   "Gempak": 1
  },
  "items": [
+  {
+   "title": "23 PATI Ditahan, Diesel Bersubsidi Dirampas",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pLUxMSklfUnZJRDZUckNLYzBPb3pzUlBMOHZZSjNjeWJiSVdaUDktZ24wQjdqajRHalhJMk1sOElmRGlrb1ZrRGFaLWhsVk1YZFNEWnF5Q09LcHdPYkpBQjVMOS1NdEFwUWRqSHhaNVRqRWRnQWc?oc=5",
+   "source": "TV Sabah News",
+   "date": "2026-12-18T01:11:34Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "9bccef3c0670",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "23 PATI 拘束、補助金付きディーゼルを没収",
+   "summary_ja": "",
+   "first_seen": "2026-12-18T02:50:52Z"
+  },
   {
    "title": "Imigresen Sabah pindah 11480 PATI sejak Januari",
    "summary": "",
@@ -1152,7 +1169,7 @@
   {
    "title": "800 undocumented Filipinos deported from Sandakan Port",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzdNbUI3UU9ITGwydlhaMFZDZW9vMVF5QW96THZicnJ3VjhhOVRYOHNNMnQtVFo5T1JVV3cwV2xfRVhzUkV1dWdlMkd3T3VzdmhUSklSWDlQbThQQnR2Q3Jsc2wwLUJVQXNvRkFrOVRpSVY2b3JWWkpseV9PTEpUU3BKQ3VqblZPUFhyd2FxT1hwUGJoZHFYdnYyZG52ckRu?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOS3NsS1lSRS1FUkxaOXlsVzUxLVVvcEFxN2hELWR4aXV1SGJBdzNla1NRSy00c0hVMEhzTmp6amJua2hiLVYwQVQtZUN4b3l0VjdHUlcwNTF1a0ZYYlhxTFRhcVJncmVlU3F1aG5XelExbVd4OEx4UXdweWQ4UTZ6cDlBZlFzY2JwalJuTHY1RDBWUEszdlk4TEFmQUlBYVhuUHZUZGlZY3paQjFuanROMXRUaGxNc1JZWTl1STF1NlIxdERFZ1IwN3BPVDlCYlZ1c2c?oc=5",
    "source": "Daily Express Malaysia",
    "date": "2026-10-29T07:00:00Z",
    "lang": "en",
@@ -4168,7 +4185,7 @@
    "date": "2026-05-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah refugee",
    "id": "235eef1ff0e0",
    "tags": [
     "入管・摘発",
@@ -5321,8 +5338,8 @@
   {
    "title": "Kerajaan Tidak Ambil Serius Syor Laporan RCI Mengenai PATI di Sabah, Baru 13 Kali Mesyuarat Dalam Tempoh Lebih Sedekad: Madius",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcmtWWGVwSXdnd1FTY0JONlRzS0pEeUk2Q0JKWmZFZjExRmZlSmFTRXFkNzFGeGVpYmNNRUE2NjZ4V0hLSTZ1UkxKeVNwZFlDVHlsR2hHSF9sSExwYmhmRWZHaVNjQXBaWlJkQ095Q01hYjlhQ2hCQ3dsX0huX1B1YWVlRG96N3dQOUVUMzZsY0RSRGNVMUl0TTlVR1BHazZCQzlHamZ6M3pUZk5CQ2ZRdnJQazdjRWF0MTItWnlqaGRwWU9GOXFVUHk0bjY?oc=5",
-   "source": "Nabalu News",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT3ZqTENPbHoyQzVkZmZMN1o0eVpxLVVNZGRzZzh2S1dKWjMySkhITzhjQVgtakRBZ0t6Z3drUHpZbEFxdzFHaTRzS1Q0dnNSLVhHT2RjM3k2cVpjYXpWNEdNRExFOHdBYkhSSzlsLU9leHdlUHlGYWM3bENTWUVzWkhQR1doN1lJT04tOVlYWlhaZWE5WlFLd0QwbTlwaGNRckpNbXByS0lnWm9qUXhaRy1jTHBvekgzNndRWmZzOC1TU01HQXhJQnM5RG4zejVZMm1Xdjk3SG9ILUdBbmJrWlIwTjd2cjlFQjNnLVdhUG80cDJzOFHSAfsBQVVfeXFMTW1LanlmTXczZ0t4TUhtRUxZV2ExeENhMUhBSmFoZTBOTkZtRWxpZHBucjNFMkNpc3Z4dWEwMXBubzJodWUxVVN4bl82ekFuVE95VDYzOUF0ZkpuOGNfekpqTXVuWnZLdmdpajJDREVQdnFweXF4Y1VWVEZjUlA4aXhLQjh0a1V2UWdfaUFpQUpTSFNEc0U1V2t6aHFiUFlkYWdUei1GQllXN0ItOUZzY3NCTUhaQmdrcjIyaVE3aWZld1pYVTFhWVMzR21zaE5xN1gwWkRpVnVhc05NazR5STdybEY1UTB5eHZ3UWJaTkZlVndQVXJhY1YxX1U?oc=5",
+   "source": "Jesselton Times",
    "date": "2026-03-05T08:00:00Z",
    "lang": "ms",
    "origin": "news",
