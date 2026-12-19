@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T11:06:06Z",
- "count": 366,
+ "updated": "2026-12-19T16:05:45Z",
+ "count": 368,
  "tags": {
-  "入管・摘発": 244,
+  "入管・摘発": 246,
   "市民権": 48,
   "無国籍": 40,
   "子ども": 26,
@@ -16,11 +16,11 @@
  },
  "sources": {
   "TV Sabah News": 59,
-  "Sabah Media": 48,
+  "Sabah Media": 49,
   "Daily Express Malaysia": 29,
   "The Star": 22,
   "NST Online": 19,
-  "sabahnews.com.my": 15,
+  "sabahnews.com.my": 16,
   "Borneo Post": 11,
   "Berita Harian": 10,
   "Jesselton Times": 10,
@@ -79,6 +79,23 @@
   "Gempak": 1
  },
  "items": [
+  {
+   "title": "111 PATI Ditahan di Empat Daerah, Majoriti Warga Filipina",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHg3Rk55eHNCVHZPV3JiM1lHTUNhNzRucHd4eFV0c0RDZGhMODZISzRWWkEwYjh2VWgtaVpkZjFhWjEzOFdNa013VGZCWWc4clIxZFNFaHotXzBkMGI2UGFWU0ZUOGwxVHE1N2tHUmdqQmdLSTNqaFlVZXo2QXV5SHFsTUlEZnZrYnc?oc=5",
+   "source": "sabahnews.com.my",
+   "date": "2026-12-19T15:53:50Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "388e46deb6dc",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-19T16:05:40Z"
+  },
   {
    "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
    "summary": "",
@@ -192,7 +209,7 @@
    "date": "2026-12-14T09:46:45Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah undocumented",
+   "query": "Sabah immigration detention OR deportation",
    "id": "80c761a3fe62",
    "tags": [
     "入管・摘発",
@@ -411,6 +428,23 @@
    "title_ja": "サバ州移民局、州全体の一斉捜索で不法移民169人を逮捕",
    "summary_ja": "",
    "first_seen": "2026-10-19T17:48:50Z"
+  },
+  {
+   "title": "Benarkan dua PATI berada di kafe, lelaki didenda RM10,000",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFl6TG9VdmNBdXY3MjExQ09OZmRiZktuejBLcDZxdnJ5ZWM5N2d1OUNESllZN3pHT3FCSTYyWHhxMVFqVnBKaDd0cHlYUWF4S2tRY0dxT1pfSXNuTnpEaEt3SEZ5QWJmQVp6MGUyTGdwYURyVzRjRHRfTHFiNDE2ek15WEpxSjg3aVJzUDU4SDBZRUF2?oc=5",
+   "source": "Sabah Media",
+   "date": "2026-12-03T08:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "ff6921f345a4",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-19T16:05:40Z"
   },
   {
    "title": "Born in Malaysia without valid identity, MHO appeals for MyKAS issuance",
@@ -4470,9 +4504,9 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "32e62c602edb",
    "tags": [
-    "無国籍",
     "市民権",
-    "政策・政治"
+    "政策・政治",
+    "無国籍"
    ],
    "title_ja": "MHO、MyKAS政策の改革を要請、サバ州の「無国籍」問題は懸念を強めている",
    "summary_ja": "",
@@ -4609,9 +4643,9 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "f47bcc456512",
    "tags": [
-    "無国籍",
     "市民権",
-    "政策・政治"
+    "政策・政治",
+    "無国籍"
    ],
    "title_ja": "政府はサバ州の無国籍者を助けるためにMyKasの条件を緩和するよう求められている - MHO",
    "summary_ja": "",
