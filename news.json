@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T02:47:34Z",
- "count": 367,
+ "updated": "2026-12-19T11:06:06Z",
+ "count": 366,
  "tags": {
   "入管・摘発": 244,
   "市民権": 48,
-  "無国籍": 41,
+  "無国籍": 40,
   "子ども": 26,
   "難民": 24,
   "政策・政治": 21,
@@ -17,13 +17,13 @@
  "sources": {
   "TV Sabah News": 59,
   "Sabah Media": 48,
-  "Daily Express Malaysia": 30,
+  "Daily Express Malaysia": 29,
   "The Star": 22,
   "NST Online": 19,
   "sabahnews.com.my": 15,
   "Borneo Post": 11,
-  "Jesselton Times": 10,
   "Berita Harian": 10,
+  "Jesselton Times": 10,
   "tvsabahnews.com": 10,
   "Astro Awani": 9,
   "Malay Mail": 8,
@@ -79,6 +79,25 @@
   "Gempak": 1
  },
  "items": [
+  {
+   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQnFCOTdhaVFVWnExOVQ3dEJrNjBzVUlKbzdJQkNiWkJyR1VDcUF4NUs5NjZUb3JIblB5ZlBraHJkbExUc3JzZzA3MXllQTlBbGRTRWVBbk15OHVpOWZaSThNOVJRanp4d2tuYXl4NHRZS2hRZ0VzUjhhT1ZMaWItWEE1S3FEM0Nu?oc=5",
+   "source": "Berita Harian",
+   "date": "2026-12-18T05:09:39Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "3efb0b1e5f23",
+   "tags": [
+    "人権・NGO",
+    "市民権",
+    "無国籍"
+   ],
+   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T22:30:21Z"
+  },
   {
    "title": "23 PATI Ditahan, Diesel Bersubsidi Dirampas",
    "summary": "",
@@ -256,25 +275,6 @@
    "first_seen": "2026-12-11T22:30:21Z"
   },
   {
-   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1VqcVd3SndiR1JSMklLN3JaVkNEbFJIY2xmN2ZuLVNlM0lfMHVyXzJLV2g1RDZxSmJuSUhXcHVXQV9JMVdNTHFjVUVHXzV4N1l4MWZFV2Y0ZE82V05BSzR0SDkwQjZ6OFoyYzMzYVNQZkNPOEVhMS1fZVlpT2dEeVpRSDVjbUJnWVVZWVVCQ0VHdEhWUE1YX3FXOThDajdKTk5tSC10czh0dUxtcGdhOTdXRVA2UldiM0NtdXhmOW43UTlrR0FySGF6MU9WQUxhSlVMNnVwenTSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
-   "source": "Berita Harian",
-   "date": "2026-12-11T09:55:30Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
-   "id": "3efb0b1e5f23",
-   "tags": [
-    "無国籍",
-    "市民権",
-    "人権・NGO"
-   ],
-   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
-   "summary_ja": "",
-   "first_seen": "2026-12-11T22:30:21Z"
-  },
-  {
    "title": "274 PATI warga Filipina pulang ke negara asal",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZwXzVEenJEQjNCdEd4V0xrckNnUFBpWGd4STBBNUhTV1doNUlHdFhmT2FxSGhmMHBTcUc5VVY3cVU3dHdaVXpVT2NyeUpyQXBLT2VJQ2FvbThNNy16cl9TVmlqazRUcWJwX00xRnZHN1hiMERZVHd3S2YtZjV5cA?oc=5",
@@ -346,23 +346,6 @@
    "first_seen": "2026-12-10T11:40:14Z"
   },
   {
-   "title": "Sabah proposes bipartisan committee to tackle statelessness",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdC1oakJubXFtaTBrYjlXY2o0SlJ4dWxpYWd3dWk2MTk3b3k4ZFY4TXItVkNwSkJoSzhJWDhRalBwc3hZdUxCN2dESDlybUpUZl9fMC1MY0pjLUwyVzVJTDk2aGFITlg4SXZkWWhBSjVKWVY3UGpZUU9DUGkyd0ZLTEw5VXRVSlh3cXkwSU0yLWR1ZDFITUExaXR4MnlfdVl0TzEwd0RNelliUDFmQnfSAbMBQVVfeXFMUGRmamVxYVRwbDRYcm5LOExNUl8tSG9zZUJIXzJJMzFxRmZ1NnZQb21SUllFelRaM3I1SzUxdEY3QnltV2l4MnNMRTZrVmVKbHdZdVNFQm9EeGVvT0Vxdk56eTQtZG8zbTIzdGl2cmgwUV9LRGtGb0FZMGFqeml0UGxzWExiM0lQRkNQQ2dPLWJiUnktaXI4RmRvX1BZVUFWVzg1ZHhsS1RZQTFIdDgtbzR5dFE?oc=5",
-   "source": "NST Online",
-   "date": "2026-12-10T09:57:30Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah stateless",
-   "id": "f1881e83570d",
-   "tags": [
-    "無国籍"
-   ],
-   "title_ja": "サバ州、無国籍問題に取り組む超党派の委員会を提案",
-   "summary_ja": "",
-   "first_seen": "2026-12-10T11:40:14Z"
-  },
-  {
    "title": "State assembly backs bipartisan study on statelessness in Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3BEeW1MSjIxM0pYeVFNdzdtYlduMlFYS3VrWWhVYUJOV2NhbjZGT19EaGl1b3c1a2ZEM3FhZlE4ZjJfcGRwN2ZSZ3RIcDJOSzVUdmN5MlRzREJEZF9HWGwxT292YVhmSVNXLVRGb1hHelN2MV9xVlZUZ0k0akg4VU4tMThWTFZ2WEc3VHVhVmdnbVgtSlZHWFFoRUwtcExRcmhiT2VFZFR2MnNnX0lNRmU5aw?oc=5",
@@ -377,6 +360,23 @@
     "政策・政治"
    ],
    "title_ja": "州議会、サバ州の無国籍に関する超党派の研究を支持",
+   "summary_ja": "",
+   "first_seen": "2026-12-10T11:40:14Z"
+  },
+  {
+   "title": "Sabah proposes bipartisan committee to tackle statelessness",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdC1oakJubXFtaTBrYjlXY2o0SlJ4dWxpYWd3dWk2MTk3b3k4ZFY4TXItVkNwSkJoSzhJWDhRalBwc3hZdUxCN2dESDlybUpUZl9fMC1MY0pjLUwyVzVJTDk2aGFITlg4SXZkWWhBSjVKWVY3UGpZUU9DUGkyd0ZLTEw5VXRVSlh3cXkwSU0yLWR1ZDFITUExaXR4MnlfdVl0TzEwd0RNelliUDFmQnfSAbMBQVVfeXFMUGRmamVxYVRwbDRYcm5LOExNUl8tSG9zZUJIXzJJMzFxRmZ1NnZQb21SUllFelRaM3I1SzUxdEY3QnltV2l4MnNMRTZrVmVKbHdZdVNFQm9EeGVvT0Vxdk56eTQtZG8zbTIzdGl2cmgwUV9LRGtGb0FZMGFqeml0UGxzWExiM0lQRkNQQ2dPLWJiUnktaXI4RmRvX1BZVUFWVzg1ZHhsS1RZQTFIdDgtbzR5dFE?oc=5",
+   "source": "NST Online",
+   "date": "2026-12-10T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "f1881e83570d",
+   "tags": [
+    "無国籍"
+   ],
+   "title_ja": "サバ州、無国籍問題に取り組む超党派の委員会を提案",
    "summary_ja": "",
    "first_seen": "2026-12-10T11:40:14Z"
   },
@@ -4470,9 +4470,9 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "32e62c602edb",
    "tags": [
+    "無国籍",
     "市民権",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "MHO、MyKAS政策の改革を要請、サバ州の「無国籍」問題は懸念を強めている",
    "summary_ja": "",
@@ -4609,9 +4609,9 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "f47bcc456512",
    "tags": [
+    "無国籍",
     "市民権",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "政府はサバ州の無国籍者を助けるためにMyKasの条件を緩和するよう求められている - MHO",
    "summary_ja": "",
@@ -6353,23 +6353,6 @@
    "title_ja": "IMM13 文書保持者にとって、路上での食事は通常の生活です",
    "summary_ja": "",
    "first_seen": "2026-08-09T01:55:15Z"
-  },
-  {
-   "title": "New party Parti Perpaduan Rakyat Sabah to help stateless get documents",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1FoRld5VWs4Tm9Fc1ZDRDF6WnN2MmlNenV6dGxNNy0tS2ZMUlR1WmFxTDZxOXE5WUU4cDUzQ0o0b2VlY0pMVVVnM1BQbGlPQ3g1czhKdGZWOVB6SFA5em1VVzY1ak9qaWltaTFXejNiRmhVSkI1UWNrTUo4TzhPM3VOMjVTX3Q1SURLbHZiYTA3bEljY2gwZHFwc2FHRDBjeDR1bUtBYWt4TWVIVk1tQzg5dlp1dw?oc=5",
-   "source": "Daily Express Malaysia",
-   "date": "2025-11-14T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah stateless",
-   "id": "37af1fa5f321",
-   "tags": [
-    "無国籍"
-   ],
-   "title_ja": "新党ペルパドゥアン・ラクヤット・サバ党、無国籍者の書類入手を支援",
-   "summary_ja": "",
-   "first_seen": "2026-08-29T11:49:32Z"
   }
  ]
 }
