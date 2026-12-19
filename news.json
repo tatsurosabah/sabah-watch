@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:05:45Z",
+ "updated": "2026-12-19T20:37:52Z",
  "count": 368,
  "tags": {
   "入管・摘発": 246,
@@ -20,7 +20,7 @@
   "Daily Express Malaysia": 29,
   "The Star": 22,
   "NST Online": 19,
-  "sabahnews.com.my": 16,
+  "sabahnews.com.my": 15,
   "Borneo Post": 11,
   "Berita Harian": 10,
   "Jesselton Times": 10,
@@ -35,12 +35,12 @@
   "Malaysiakini": 5,
   "Saluran 122": 5,
   "Portal Berita RTM": 5,
+  "Sabah News": 4,
   "Buletin TV3": 4,
   "Bernama": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
   "The Sun Malaysia": 3,
-  "Sabah News": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Newswav": 2,
@@ -83,7 +83,7 @@
    "title": "111 PATI Ditahan di Empat Daerah, Majoriti Warga Filipina",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHg3Rk55eHNCVHZPV3JiM1lHTUNhNzRucHd4eFV0c0RDZGhMODZISzRWWkEwYjh2VWgtaVpkZjFhWjEzOFdNa013VGZCWWc4clIxZFNFaHotXzBkMGI2UGFWU0ZUOGwxVHE1N2tHUmdqQmdLSTNqaFlVZXo2QXV5SHFsTUlEZnZrYnc?oc=5",
-   "source": "sabahnews.com.my",
+   "source": "Sabah News",
    "date": "2026-12-19T15:53:50Z",
    "lang": "ms",
    "origin": "news",
@@ -92,7 +92,7 @@
    "tags": [
     "入管・摘発"
    ],
-   "title_ja": "",
+   "title_ja": "4つの地区で外国人111人を逮捕、大半がフィリピン人",
    "summary_ja": "",
    "first_seen": "2026-12-19T16:05:40Z"
   },
@@ -209,7 +209,7 @@
    "date": "2026-12-14T09:46:45Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah undocumented",
    "id": "80c761a3fe62",
    "tags": [
     "入管・摘発",
@@ -442,7 +442,7 @@
    "tags": [
     "入管・摘発"
    ],
-   "title_ja": "",
+   "title_ja": "カフェに2人のPATIを許可した場合、その男性にはRM10,000の罰金が科せられる",
    "summary_ja": "",
    "first_seen": "2026-12-19T16:05:40Z"
   },
@@ -3708,7 +3708,7 @@
   {
    "title": "351 PATI diusir pulang ke negara asal",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjdyT0lkSjY0eTdfSHVvd3BLRWJqQmxIcDVtdnpLcU9XLVZmNGx2a2ZFTmxaMWpJV2J6WTRJT28zNERYOTlhenhKM09xWkZldW5xREhMaHo5eDZiSkRsLXlxRWlKZ3ZCbDZGZUNsLW5JNU5WcXJ2c182ZXc3cVpBd1djNEJtQUJSVjA2NHM4VGxkZy1XWER1endlSm9rMHlBa0FyVNIBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3NBTTZ1RUlsNVk1bENGWDZISXphZDVMUjBONklzU1R5WFVMWE82Wm5SUVhhNTdVblpXMF91N3VIODk4LVRKOG5hdE5UR2JwRlpMNjBzRjBna05FNUQ1SmJiUmFibWNjZVZVVzVLM1ZkY2hhYzN1ak9XcjF1eEtkRUJweG10NmxRb2wtemF0QjBmd9IBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
    "source": "Harian Metro",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
