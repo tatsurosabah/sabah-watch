@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T02:29:43Z",
- "count": 367,
+ "updated": "2026-12-20T11:15:32Z",
+ "count": 368,
  "tags": {
-  "入管・摘発": 245,
+  "入管・摘発": 246,
   "市民権": 48,
   "無国籍": 40,
   "子ども": 26,
@@ -40,12 +40,12 @@
   "Bernama": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
+  "The Sun Malaysia": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Newswav": 2,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
-  "The Sun Malaysia": 2,
   "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
@@ -84,7 +84,7 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHg3Rk55eHNCVHZPV3JiM1lHTUNhNzRucHd4eFV0c0RDZGhMODZISzRWWkEwYjh2VWgtaVpkZjFhWjEzOFdNa013VGZCWWc4clIxZFNFaHotXzBkMGI2UGFWU0ZUOGwxVHE1N2tHUmdqQmdLSTNqaFlVZXo2QXV5SHFsTUlEZnZrYnc?oc=5",
    "source": "Sabah News",
-   "date": "2026-12-19T21:53:52Z",
+   "date": "2026-12-19T23:48:51Z",
    "lang": "ms",
    "origin": "news",
    "query": "Sabah PATI",
@@ -254,11 +254,28 @@
    "first_seen": "2026-12-14T23:37:04Z"
   },
   {
+   "title": "274 PATI warga Filipina pulang ke negara asal",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZwXzVEenJEQjNCdEd4V0xrckNnUFBpWGd4STBBNUhTV1doNUlHdFhmT2FxSGhmMHBTcUc5VVY3cVU3dHdaVXpVT2NyeUpyQXBLT2VJQ2FvbThNNy16cl9TVmlqazRUcWJwX00xRnZHN1hiMERZVHd3S2YtZjV5cA?oc=5",
+   "source": "THE MALAYSIA PRESS",
+   "date": "2026-12-11T09:04:58Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah PATI",
+   "id": "902296235cc4",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "274人のPATIフィリピン人が母国に帰国",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T22:30:21Z"
+  },
+  {
    "title": "SUHAKAM sokong jawatankuasa khas tangani isu tanpa kewarganegaraan di Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOS1jY3hPd3ExUWdHVmxySThaems5OGJHTzNYaWhfeXFOMGVnWjJCdnVkQl80VWxMdDludmd5d25PY1dxbndvbHZVbGFBaEE2Z25CcWpsYURseWg2Z201dWZlN2ZRNFZoemJJMnFxcG1wWUx3ZGpkT3cwVnFRSnlZZE95MVlXSmh3N1JqNGFHZ0h6S2ZBN1V0Z2JPODBiMzZOVDZMTjQ2Z29xTllLZkRTbFlUQzdSRk1yZUs1WkVZWjdhNUQ4WGJCVzFGNEg4TEVQVEJF0gFcQVVfeXFMUE5TOUU3UG55VTRSWTFRQWtOTnE0TDFRZElDaG5mWDRaZWgwNzI4VXlVclN2aE0zOWJUb183U0hwWktra2ZkQ3FrY3hTYWNrNkF1QS12VVN5THZfTU8?oc=5",
    "source": "Sinar Harian",
-   "date": "2026-12-11T12:35:00Z",
+   "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
    "origin": "news",
    "query": "Sabah tanpa kewarganegaraan",
@@ -277,7 +294,7 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVkQUxkeFVnMlZuSDRIUXF2aU5UazR2ZU1ad3BLZXJZQ1c3S1ZRMDgyVmhUUmNIS2J0MW5BMGVKWVllZ3NxZ0RJaUVoVDhDWjNya28wRk9Ld1pVbFQ0OWRKUG9wc25aQnFQTV9GWkZXN2toZDZ6YXkwZTBhWmZBWG9iTlRHS1RjUGpXb3VPLVZMOWF2WTRzbnJWeThWUQ?oc=5",
    "source": "Buletin TV3",
-   "date": "2026-12-11T10:17:28Z",
+   "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
    "origin": "news",
    "query": "Sabah tanpa kewarganegaraan",
@@ -288,23 +305,6 @@
     "無国籍"
    ],
    "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
-   "summary_ja": "",
-   "first_seen": "2026-12-11T22:30:21Z"
-  },
-  {
-   "title": "274 PATI warga Filipina pulang ke negara asal",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZwXzVEenJEQjNCdEd4V0xrckNnUFBpWGd4STBBNUhTV1doNUlHdFhmT2FxSGhmMHBTcUc5VVY3cVU3dHdaVXpVT2NyeUpyQXBLT2VJQ2FvbThNNy16cl9TVmlqazRUcWJwX00xRnZHN1hiMERZVHd3S2YtZjV5cA?oc=5",
-   "source": "THE MALAYSIA PRESS",
-   "date": "2026-12-11T09:04:58Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "902296235cc4",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "274人のPATIフィリピン人が母国に帰国",
    "summary_ja": "",
    "first_seen": "2026-12-11T22:30:21Z"
   },
@@ -411,6 +411,23 @@
    "title_ja": "サバ州の不法移民問題はGDPの10％近くの経済漏洩と関連している",
    "summary_ja": "",
    "first_seen": "2026-12-07T17:39:08Z"
+  },
+  {
+   "title": "Sabah Immigration arrests 169 illegal immigrants in statewide sweep",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdGx3cmdGZEIxUjdNcFYwdTFxY2xJUlhnYnJkQzhHRDF6ajlPWVBxVVNQNG5rR053QUtqX1V5b1AzNXRzbFluRzdPa2xCekFPby1zR3B6NGd1enlBZnpQSk80LTdpT2xDdjRtUEtiTnY1UUloMlZvclZSaFEteUUzaVI0aklrS2pKN1ljNFJiUHM4OFhlQnZ2d3RpUS0tWnhjTEV3ZS1WdTY?oc=5",
+   "source": "The Sun Malaysia",
+   "date": "2026-12-06T09:34:18Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "d6726ec06f98",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サバ州移民局、州全体の一斉検挙で不法移民169人を逮捕",
+   "summary_ja": "",
+   "first_seen": "2026-12-20T11:15:31Z"
   },
   {
    "title": "Benarkan dua PATI berada di kafe, lelaki didenda RM10,000",
@@ -4723,7 +4740,7 @@
   {
    "title": "MHO gesa syarat MyKas untuk kumpulan 'stateless' di Sabah dilonggarkan, diurus KDN dan JPN",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODFscjNUeU5lVjJUZGg5U2VTZFJyRGhTRmJ0elVJTk42WG1TemczdS1Obm5JV2I1ZF82cTBBU1BpX0s5NEFwZjBramw3V3Bqc01JbXk2T2lseERjSmt4a2RpaEtnWjB1dFdmWm1xcWZLb0MwdEJWaVFHWExjTG9NR3htaEhLVmxtNFlReENwTFNfX0c2MFAzbE05QWV6MDVWVzFBRGd3TEFjRkJtQWExUlRtLUNnWUFTbldvN2xuNTMtOTFtT3fSAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3RXc3lBZnZjY2M5MVEzWmxhbE1iUkZNRDNNUFV5Z2JPOFVnaHNjd3laTng4QWZqZlFxVloxel9DM0RkMVlpMWtLbzNvcVlGS1F2QTdnenZfbDlscGNnbnp5LTVaaE5CeGxteGtNRGVhYTFCd2lyTUZMdmVtTkItb0RiVUg4RnN5cGNCbWdWOTJYSGZ4N3dWVkFObUFNaTZnZXhzT3NZeURSaEFnQmlEUUxUbjhSMDAyLUZ6TUxqeXhzR0I1dE82cGYwZXdmY0J4QzNlcmRmUW_SAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
    "source": "Berita Harian",
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
@@ -5865,7 +5882,7 @@
   {
    "title": "844 Pinoys deported from Sabah",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzNZOFVGSGh3XzZ2aXFla19qVTVBaGZpLWgxRW9WYTNqT24tSmc2REwwZHdOa2NFX2ZjNXV0NGp6cXdKYVk1dkJKbDU5Rzl3UVFUSmNsdklVcDNqS3BzTFJoYlVPazFDN3RZc2NZY1JjQ041MWZxNkVscXBDcjFMZUFn0gGIAUFVX3lxTE9RdVd6SEdYNTlxX2VkaXFfRmQ2LVdSb05DdE1qVFBlZDJtZXY5bWlpUGFfTlgtVmQ4a2tsbzlBYmFZVGRGbFZuVW90RVdBeGNGNFN6Qm5xWjNZVGV5S19tek80MHhGUEtxdzBjUmxnckpld3BHMTAzeGZUS0Q5Z1BZRHByR2w2M1c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzNZOFVGSGh3XzZ2aXFla19qVTVBaGZpLWgxRW9WYTNqT24tSmc2REwwZHdOa2NFX2ZjNXV0NGp6cXdKYVk1dkJKbDU5Rzl3UVFUSmNsdklVcDNqS3BzTFJoYlVPazFDN3RZc2NZY1JjQ041MWZxNkVscXBDcjFMZUFn?oc=5",
    "source": "Philstar.com",
    "date": "2026-01-18T08:00:00Z",
    "lang": "en",
