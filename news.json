@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T20:37:52Z",
- "count": 368,
+ "updated": "2026-12-20T02:29:43Z",
+ "count": 367,
  "tags": {
-  "入管・摘発": 246,
+  "入管・摘発": 245,
   "市民権": 48,
   "無国籍": 40,
   "子ども": 26,
@@ -40,12 +40,12 @@
   "Bernama": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
-  "The Sun Malaysia": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Newswav": 2,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
+  "The Sun Malaysia": 2,
   "BusinessMirror": 2,
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
@@ -84,7 +84,7 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVHg3Rk55eHNCVHZPV3JiM1lHTUNhNzRucHd4eFV0c0RDZGhMODZISzRWWkEwYjh2VWgtaVpkZjFhWjEzOFdNa013VGZCWWc4clIxZFNFaHotXzBkMGI2UGFWU0ZUOGwxVHE1N2tHUmdqQmdLSTNqaFlVZXo2QXV5SHFsTUlEZnZrYnc?oc=5",
    "source": "Sabah News",
-   "date": "2026-12-19T15:53:50Z",
+   "date": "2026-12-19T21:53:52Z",
    "lang": "ms",
    "origin": "news",
    "query": "Sabah PATI",
@@ -209,7 +209,7 @@
    "date": "2026-12-14T09:46:45Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah undocumented",
+   "query": "Sabah immigration detention OR deportation",
    "id": "80c761a3fe62",
    "tags": [
     "入管・摘発",
@@ -413,23 +413,6 @@
    "first_seen": "2026-12-07T17:39:08Z"
   },
   {
-   "title": "Sabah Immigration arrests 169 illegal immigrants in statewide sweep",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdGx3cmdGZEIxUjdNcFYwdTFxY2xJUlhnYnJkQzhHRDF6ajlPWVBxVVNQNG5rR053QUtqX1V5b1AzNXRzbFluRzdPa2xCekFPby1zR3B6NGd1enlBZnpQSk80LTdpT2xDdjRtUEtiTnY1UUloMlZvclZSaFEteUUzaVI0aklrS2pKN1ljNFJiUHM4OFhlQnZ2d3RpUS0tWnhjTEV3ZS1WdTY?oc=5",
-   "source": "The Sun Malaysia",
-   "date": "2026-12-06T09:34:18Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "d6726ec06f98",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "サバ州移民局、州全体の一斉捜索で不法移民169人を逮捕",
-   "summary_ja": "",
-   "first_seen": "2026-10-19T17:48:50Z"
-  },
-  {
    "title": "Benarkan dua PATI berada di kafe, lelaki didenda RM10,000",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFl6TG9VdmNBdXY3MjExQ09OZmRiZktuejBLcDZxdnJ5ZWM5N2d1OUNESllZN3pHT3FCSTYyWHhxMVFqVnBKaDd0cHlYUWF4S2tRY0dxT1pfSXNuTnpEaEt3SEZ5QWJmQVp6MGUyTGdwYURyVzRjRHRfTHFiNDE2ek15WEpxSjg3aVJzUDU4SDBZRUF2?oc=5",
@@ -625,7 +608,7 @@
    "date": "2026-11-20T07:42:07Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah UNHCR OR asylum",
+   "query": "Sabah immigration detention OR deportation",
    "id": "a2c0c9dc2a91",
    "tags": [
     "難民"
@@ -1919,7 +1902,7 @@
    "date": "2026-09-29T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah undocumented",
+   "query": "\"Bajau Laut\"",
    "id": "86f3b3787895",
    "tags": [
     "バジャウ"
@@ -2114,7 +2097,7 @@
   {
    "title": "Lima negeri kegemaran geng seludup PATI",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnBpQnRDNFVkM0N1UVVOUXUwVFNtSzJQZTFwVWp1bi0yT1FFMUhLQnpMQ3JiaHVfMXYtX1NnZk56UzlTTXVOd3FYX0ZpRVFSOHpYZ3pmNnN4bXF1RGFheWN2SVBrbFJDMkVleDc2YUUzTTRDWkwwSm8td2VzRVEwU05IOWtmWWlQTlE5YV9PUGdObWx3SW92MWRSMTRvZDBGNGx30gGWAUFVX3lxTE1ZdTEyWmJNZmhKZUE4NUlEOFZOZG9HQmdhQ1VaaDhjZGdYNVFOTUlFb2JrV0RxVjlhMGw5YmhZTWoxVGlSWWNYNXY5NG9YN0EtY0VzZGhZMm1UT3dvZUlnYmFocFJOa254RkZhTll4eXRIbHlDdmF0UnQ2LTdnUXFEU1ZIUlFnY2llRi1OWEUzVUpvVTNEQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUk1HcE9XUGJYN3R5RW51a2ZNVGFnTjNlVmdDVS1WdVhmX0FZZ2lxREYzQUZpdTVVYnhUVVRoYk5zVUtlVmR2UjY5cEwyUWNockNmVmw0RGY4UmZGNTVoQzVlVG5fR2N0NkFMdXZsOWJXbk1yNW14dlBncGExV1IxVm5qbVlFMDV2VW5DSG85YnPSAZYBQVVfeXFMTVl1MTJaYk1maEplQTg1SUQ4Vk5kb0dCZ2FDVVpoOGNkZ1g1UU5NSUVvYmtXRHFWOWEwbDliaFlNajFUaVJZY1g1djk0b1g3QS1jRXNkaFkybVRPd29lSWdiYWhwUk5rbnhGRmFOWXh5dEhseUN2YXRSdDYtN2dRcURTVkhSUWdjaWVGLU5YRTNVSm9VM0RB?oc=5",
    "source": "Harian Metro",
    "date": "2026-09-17T07:00:00Z",
    "lang": "ms",
@@ -5299,11 +5282,11 @@
    "date": "2026-03-31T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "\"Bajau Laut\"",
    "id": "f97cc4562358",
    "tags": [
-    "バジャウ",
-    "無国籍"
+    "無国籍",
+    "バジャウ"
    ],
    "title_ja": "無国籍バジャウ・ラウト4人が起訴、3人が保釈",
    "summary_ja": "",
