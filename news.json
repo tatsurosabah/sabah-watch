@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T16:22:55Z",
- "count": 369,
+ "updated": "2026-12-20T20:48:58Z",
+ "count": 367,
  "tags": {
-  "入管・摘発": 247,
+  "入管・摘発": 245,
   "市民権": 48,
   "無国籍": 40,
   "子ども": 26,
@@ -16,7 +16,7 @@
  },
  "sources": {
   "TV Sabah News": 60,
-  "Sabah Media": 49,
+  "Sabah Media": 47,
   "Daily Express Malaysia": 29,
   "The Star": 22,
   "NST Online": 19,
@@ -92,7 +92,7 @@
    "tags": [
     "入管・摘発"
    ],
-   "title_ja": "",
+   "title_ja": "テノムでの入国審査で外国人5人が逮捕",
    "summary_ja": "",
    "first_seen": "2026-12-20T16:22:53Z"
   },
@@ -271,25 +271,6 @@
    "first_seen": "2026-12-14T23:37:04Z"
   },
   {
-   "title": "SUHAKAM sokong JPK tangani isu tanpa kewarganegaraan di Sabah",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVkQUxkeFVnMlZuSDRIUXF2aU5UazR2ZU1ad3BLZXJZQ1c3S1ZRMDgyVmhUUmNIS2J0MW5BMGVKWVllZ3NxZ0RJaUVoVDhDWjNya28wRk9Ld1pVbFQ0OWRKUG9wc25aQnFQTV9GWkZXN2toZDZ6YXkwZTBhWmZBWG9iTlRHS1RjUGpXb3VPLVZMOWF2WTRzbnJWeThWUQ?oc=5",
-   "source": "Buletin TV3",
-   "date": "2026-12-11T10:17:28Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
-   "id": "89c8ef51ca86",
-   "tags": [
-    "人権・NGO",
-    "市民権",
-    "無国籍"
-   ],
-   "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
-   "summary_ja": "",
-   "first_seen": "2026-12-11T22:30:21Z"
-  },
-  {
    "title": "274 PATI warga Filipina pulang ke negara asal",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZwXzVEenJEQjNCdEd4V0xrckNnUFBpWGd4STBBNUhTV1doNUlHdFhmT2FxSGhmMHBTcUc5VVY3cVU3dHdaVXpVT2NyeUpyQXBLT2VJQ2FvbThNNy16cl9TVmlqazRUcWJwX00xRnZHN1hiMERZVHd3S2YtZjV5cA?oc=5",
@@ -303,6 +284,25 @@
     "入管・摘発"
    ],
    "title_ja": "274人のPATIフィリピン人が母国に帰国",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T22:30:21Z"
+  },
+  {
+   "title": "SUHAKAM sokong JPK tangani isu tanpa kewarganegaraan di Sabah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVkQUxkeFVnMlZuSDRIUXF2aU5UazR2ZU1ad3BLZXJZQ1c3S1ZRMDgyVmhUUmNIS2J0MW5BMGVKWVllZ3NxZ0RJaUVoVDhDWjNya28wRk9Ld1pVbFQ0OWRKUG9wc25aQnFQTV9GWkZXN2toZDZ6YXkwZTBhWmZBWG9iTlRHS1RjUGpXb3VPLVZMOWF2WTRzbnJWeThWUQ?oc=5",
+   "source": "Buletin TV3",
+   "date": "2026-12-11T08:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "89c8ef51ca86",
+   "tags": [
+    "人権・NGO",
+    "市民権",
+    "無国籍"
+   ],
+   "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
    "summary_ja": "",
    "first_seen": "2026-12-11T22:30:21Z"
   },
@@ -2382,23 +2382,6 @@
    "first_seen": "2026-08-28T17:44:56Z"
   },
   {
-   "title": "144 PATI warga Indonesia dihantar pulang ke negara asal",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRURNYTM0NUIxc3NKWmJmaXdMellFRHRZYWlodFdMUHI4RGFGRzJSVVdIVmY2bWQyMkNpMUNNdWljaFhNanJTOGdUVk15UmdPYnVtOEFRMk5BM1luNE9HWjVEeFpkTC12RE9nQ01wZVoxOHVPbnl5QjMwXzh1dHl2UFVDVW54V3BnYWVZeE1Uek83RGdh?oc=5",
-   "source": "Sabah Media",
-   "date": "2026-08-21T07:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "f025fe2fa5eb",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "PATIインドネシア国民144人が母国に送還された",
-   "summary_ja": "",
-   "first_seen": "2026-08-21T06:21:25Z"
-  },
-  {
    "title": "Sabah Immigration repatriates 4,750 undocumented migrants so far this year",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3ptZmhwWE9uMTNoQ1FKZkZ0LW9YTlhscmUtWUxzSEswZnloUHBrb3J4ZEU0NDJ1b05CR3hwek90N0tTbW1HQmQ3d3VVUHNBVkVvVVFYTjh1S192Tm9ObGhBN0J5UzdLLS1vU3RVcXZqT2VCR2hadmp1UHZxY1FxOEdjRWozOEtjTTFVWG5nUldHVVU1Z0Z0NUZNVElCUVNPSlItTWNmZ1o1dHVfNzFHTG9Vd3RGUTY3eDUyUTFfVEE0MjUyd2l3MEJ4RdIB0AFBVV95cUxPVEktSjQtN2xVNC13UEI0TkNGWHBNZUpiMzVkbTBjeG16TDV0VnpvbnFJVnpPVkxxcThrSzkzRXpDbjl1LXo2bVgxcW1mOVRkN255UHMzeUU2elAzako3WG4tRFgyc1NpSVoxNm15LXBfcWpkZE5tck1EVEQ1UjRNZ05EQlZQaElEVjZDM2lCaW8ySnZjcmlaV3ZiSkQ2aUh0SHgxZnEtMWNRS3RxV2NTYzdYd3YzanZDQTZsQnBlbk9iTFh4anZRT2tEZnpqb0tK?oc=5",
@@ -3213,23 +3196,6 @@
    "title_ja": "サバ州では3,640件の市民権申請がまだ検討中 - KDN",
    "summary_ja": "",
    "first_seen": "2026-08-09T01:55:15Z"
-  },
-  {
-   "title": "260 PATI warga Filipina dihantar pulang",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NT0FHV3psYnpJSXE2U2pjN1pPTTJHd3djcXZCR2h0YzFWb3FYV1RDOEltV1IwTjRuRkE5cUI4OEJIRXByR2RnMFZrX2FkRGNrSk40YmJtcld5YUE3MXFLTWptU205QTYyM2xtTVYxR1p1a3VMbUJFblh5ZUtUTmc?oc=5",
-   "source": "Sabah Media",
-   "date": "2026-07-16T07:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "10c502360b1a",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "帰化したフィリピン人260人が国外追放された",
-   "summary_ja": "",
-   "first_seen": "2026-08-17T18:18:06Z"
   },
   {
    "title": "3,640 permohonan kewarganegaraan di Sabah dalam pertimbangan KDN",
