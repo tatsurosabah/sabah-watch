@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21T23:51:10Z",
- "count": 370,
+ "updated": "2026-12-22T04:28:42Z",
+ "count": 372,
  "tags": {
-  "入管・摘発": 247,
+  "入管・摘発": 248,
   "市民権": 48,
   "無国籍": 41,
   "子ども": 26,
@@ -17,13 +17,13 @@
  "sources": {
   "TV Sabah News": 60,
   "Sabah Media": 49,
-  "Daily Express Malaysia": 29,
+  "Daily Express Malaysia": 30,
   "The Star": 22,
   "NST Online": 19,
   "sabahnews.com.my": 15,
   "Borneo Post": 11,
-  "Jesselton Times": 10,
   "Berita Harian": 10,
+  "Jesselton Times": 10,
   "tvsabahnews.com": 10,
   "Astro Awani": 9,
   "Malay Mail": 8,
@@ -37,10 +37,10 @@
   "Portal Berita RTM": 5,
   "Sabah News": 4,
   "Buletin TV3": 4,
+  "The Sun Malaysia": 4,
   "Bernama": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
-  "The Sun Malaysia": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Newswav": 2,
@@ -93,7 +93,7 @@
    "tags": [
     "無国籍"
    ],
-   "title_ja": "",
+   "title_ja": "サバ州の無国籍に関する勧告を行動に移す",
    "summary_ja": "",
    "first_seen": "2026-12-21T13:37:55Z"
   },
@@ -130,6 +130,25 @@
    "title_ja": "4つの地区で外国人111人を逮捕、大半がフィリピン人",
    "summary_ja": "",
    "first_seen": "2026-12-19T16:05:40Z"
+  },
+  {
+   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQnFCOTdhaVFVWnExOVQ3dEJrNjBzVUlKbzdJQkNiWkJyR1VDcUF4NUs5NjZUb3JIblB5ZlBraHJkbExUc3JzZzA3MXllQTlBbGRTRWVBbk15OHVpOWZaSThNOVJRanp4d2tuYXl4NHRZS2hRZ0VzUjhhT1ZMaWItWEE1S3FEM0Nu?oc=5",
+   "source": "Berita Harian",
+   "date": "2026-12-18T05:09:39Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "3efb0b1e5f23",
+   "tags": [
+    "人権・NGO",
+    "市民権",
+    "無国籍"
+   ],
+   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T22:30:21Z"
   },
   {
    "title": "23 PATI Ditahan, Diesel Bersubsidi Dirampas",
@@ -283,25 +302,6 @@
     "入管・摘発"
    ],
    "title_ja": "274人のPATIフィリピン人が母国に帰国",
-   "summary_ja": "",
-   "first_seen": "2026-12-11T22:30:21Z"
-  },
-  {
-   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
-   "source": "Berita Harian",
-   "date": "2026-12-11T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
-   "id": "3efb0b1e5f23",
-   "tags": [
-    "人権・NGO",
-    "市民権",
-    "無国籍"
-   ],
-   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
    "summary_ja": "",
    "first_seen": "2026-12-11T22:30:21Z"
   },
@@ -776,6 +776,21 @@
    "title_ja": "750人のPATI捕虜がフィリピンに送還された",
    "summary_ja": "",
    "first_seen": "2026-11-22T03:37:56Z"
+  },
+  {
+   "title": "36 illegal migrants nabbed in Kota Kinabalu, Penampang operation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR0NQZE1aM0tJUlk4dEw0ODVha3duOXNfaEM2RGF1RlhZN3VnbW5MWkRjSTRlbk5OTkJvT3FZaTdNT3hZZnp1YnFsdGNqS2tSdkxXRnI5eVBSXzZZbHZ6bFdEenhSdk92Vm95MGlUc0h0Mm1rVHlLSE02b1A2M3RPaEdZX1NOeFc5VTFPX3BMTmh5dzdseWFhT2Z3Zk9qTHRCNkxSU3ptSmJ3cFlJ?oc=5",
+   "source": "Daily Express Malaysia",
+   "date": "2026-11-15T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "7a697cc45532",
+   "tags": [],
+   "title_ja": "コタキナバルで不法移民36人逮捕、ペナンパン作戦",
+   "summary_ja": "",
+   "first_seen": "2026-12-22T04:28:35Z"
   },
   {
    "title": "29 PATI ditahan, JIM tegas mahu kehadiran PATI dimaklumkan",
@@ -2429,7 +2444,7 @@
    "tags": [
     "入管・摘発"
    ],
-   "title_ja": "",
+   "title_ja": "PATIインドネシア国民144人が母国に送還された",
    "summary_ja": "",
    "first_seen": "2026-12-21T02:47:36Z"
   },
@@ -2441,7 +2456,7 @@
    "date": "2026-08-20T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah undocumented",
    "id": "1ae622bf5b3a",
    "tags": [
     "入管・摘発"
@@ -2473,7 +2488,7 @@
    "date": "2026-08-20T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah undocumented",
    "id": "d8c99f87101b",
    "tags": [
     "入管・摘発"
@@ -2847,7 +2862,7 @@
    "date": "2026-08-04T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah undocumented",
    "id": "d27061006894",
    "tags": [
     "入管・摘発"
@@ -3131,6 +3146,23 @@
    "first_seen": "2026-08-30T01:51:10Z"
   },
   {
+   "title": "Sabah immigration nabs 130 illegal immigrants in crackdown",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQmp2enJObk1zamF1YVE5MTFlTUdOQmdsU3hCaktuNk15RXpUYVg5MnhOODFyenRhT2d5TnpMWkRMTlM0NWplcEhjYWQ3bDY3aU5tWkNiU2ZKZTRwZ0NndHh5dm9NTjlVTkhPb1ZPcGJ3eUxndjJUMHgwcVBZUUtoSTUtOHlwdE5Ca1NUaW5FVHFyRG8?oc=5",
+   "source": "The Sun Malaysia",
+   "date": "2026-07-24T08:00:57Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "857785245854",
+   "tags": [
+    "入管・摘発"
+   ],
+   "title_ja": "サバ州移民、取り締まりで不法移民130人を逮捕",
+   "summary_ja": "",
+   "first_seen": "2026-12-22T04:28:35Z"
+  },
+  {
    "title": "130 PATI ditahan dalam operasi penguatkuasaan JIM Sabah di lima daerah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWJBV29EUnFmSGhfSzJiMl9Ya01zb2dURjhsWnRuSkVNa182N3AzeFhxaEttSTkxaW9aaFdtSk1kbENCbzJTMTFzcW1FUlJUVnI2WkZnNnlCOFRHeXVOdmctN0M4cDlCSEV3X1pVcDlZMk9iSFoxYl9ybDNKS2pJX1ZKU1BYeGFfeFI5YkxNMWkwc0pSWEJCMmdJeDNsQ05VWUU3WU83VDU?oc=5",
@@ -3279,7 +3311,7 @@
    "tags": [
     "入管・摘発"
    ],
-   "title_ja": "",
+   "title_ja": "帰化したフィリピン人260人が国外追放された",
    "summary_ja": "",
    "first_seen": "2026-12-21T02:47:36Z"
   },
@@ -3359,7 +3391,7 @@
    "date": "2026-07-11T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah undocumented",
    "id": "e7f80832d4f6",
    "tags": [
     "入管・摘発"
@@ -4775,7 +4807,7 @@
   {
    "title": "MHO gesa syarat MyKas untuk kumpulan 'stateless' di Sabah dilonggarkan, diurus KDN dan JPN",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3RXc3lBZnZjY2M5MVEzWmxhbE1iUkZNRDNNUFV5Z2JPOFVnaHNjd3laTng4QWZqZlFxVloxel9DM0RkMVlpMWtLbzNvcVlGS1F2QTdnenZfbDlscGNnbnp5LTVaaE5CeGxteGtNRGVhYTFCd2lyTUZMdmVtTkItb0RiVUg4RnN5cGNCbWdWOTJYSGZ4N3dWVkFObUFNaTZnZXhzT3NZeURSaEFnQmlEUUxUbjhSMDAyLUZ6TUxqeXhzR0I1dE82cGYwZXdmY0J4QzNlcmRmUW_SAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODFscjNUeU5lVjJUZGg5U2VTZFJyRGhTRmJ0elVJTk42WG1TemczdS1Obm5JV2I1ZF82cTBBU1BpX0s5NEFwZjBramw3V3Bqc01JbXk2T2lseERjSmt4a2RpaEtnWjB1dFdmWm1xcWZLb0MwdEJWaVFHWExjTG9NR3htaEhLVmxtNFlReENwTFNfX0c2MFAzbE05QWV6MDVWVzFBRGd3TEFjRkJtQWExUlRtLUNnWUFTbldvN2xuNTMtOTFtT3fSAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
    "source": "Berita Harian",
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
@@ -5384,7 +5416,7 @@
   {
    "title": "Arrest of stateless teen in Malaysia highlights Sabah’s citizenship crisis",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTRGNFVDUTlLVnVzcHAxZXlsRU5sSWZzcXllUFNXeWc3Rmt2bmdHaXdlMkxQbXV1aHItZUdpcW8wazhNM2Ftc2lZd053bk14eTVqOU5tRktLQWl2WEE1T1g0QVltRzRaOXRWQlUtbjhMMTZTM2RxOEgwWVIzM285bjNiVXhONzU3RnNnYV8wdE9jRUN1a3JOVmVhT25jN0RRUWtXaEJOSEozak4zWDlud0x6aTh5SDZqOFpudlBxRkFHVHo4Nkp1T0ZfVF_SAcwBQVVfeXFMT2NpTmZ0eGpDdEtULTU4UC1MZS1wd2VtekNZdjNfZmFIVFI0QzdTTV9jbklxV2NpOFVKUkpXZi0tWnNtdDZzbE9YZGxWUTZWQndsRUY2aDBJME5uTjJqRTgwRmVDN0YwWHVTZENHYzRWT0ZaZE5BMEQ4SW5wWVI1ZkpyMmstY2dSMmxXdkQzc0U0MHRkSVh0bW1PRFB3SHk4NXkyM0w2cDg4QVhaOFNRMmlZV2RFYzZPQVJzb3pmTm01MWI1TDNpSDV1T2Fq?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTRGNFVDUTlLVnVzcHAxZXlsRU5sSWZzcXllUFNXeWc3Rmt2bmdHaXdlMkxQbXV1aHItZUdpcW8wazhNM2Ftc2lZd053bk14eTVqOU5tRktLQWl2WEE1T1g0QVltRzRaOXRWQlUtbjhMMTZTM2RxOEgwWVIzM285bjNiVXhONzU3RnNnYV8wdE9jRUN1a3JOVmVhT25jN0RRUWtXaEJOSEozak4zWDlud0x6aTh5SDZqOFpudlBxRkFHVHo4Nkp1T0ZfVF8?oc=5",
    "source": "South China Morning Post",
    "date": "2026-03-16T07:00:00Z",
    "lang": "en",
