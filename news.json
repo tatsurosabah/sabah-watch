@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:01:29Z",
+ "updated": "2026-12-22T22:32:41Z",
  "count": 372,
  "tags": {
   "入管・摘発": 248,
@@ -22,8 +22,8 @@
   "NST Online": 19,
   "sabahnews.com.my": 15,
   "Borneo Post": 11,
-  "Berita Harian": 10,
   "Jesselton Times": 10,
+  "Berita Harian": 10,
   "tvsabahnews.com": 10,
   "Astro Awani": 9,
   "Malay Mail": 8,
@@ -131,25 +131,6 @@
    "title_ja": "4つの地区で外国人111人を逮捕、大半がフィリピン人",
    "summary_ja": "",
    "first_seen": "2026-12-19T16:05:40Z"
-  },
-  {
-   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQnFCOTdhaVFVWnExOVQ3dEJrNjBzVUlKbzdJQkNiWkJyR1VDcUF4NUs5NjZUb3JIblB5ZlBraHJkbExUc3JzZzA3MXllQTlBbGRTRWVBbk15OHVpOWZaSThNOVJRanp4d2tuYXl4NHRZS2hRZ0VzUjhhT1ZMaWItWEE1S3FEM0Nu?oc=5",
-   "source": "Berita Harian",
-   "date": "2026-12-18T05:09:39Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
-   "id": "3efb0b1e5f23",
-   "tags": [
-    "人権・NGO",
-    "市民権",
-    "無国籍"
-   ],
-   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
-   "summary_ja": "",
-   "first_seen": "2026-12-11T22:30:21Z"
   },
   {
    "title": "23 PATI Ditahan, Diesel Bersubsidi Dirampas",
@@ -307,6 +288,25 @@
    "first_seen": "2026-12-11T22:30:21Z"
   },
   {
+   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "source": "Berita Harian",
+   "date": "2026-12-11T08:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "3efb0b1e5f23",
+   "tags": [
+    "人権・NGO",
+    "市民権",
+    "無国籍"
+   ],
+   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T22:30:21Z"
+  },
+  {
    "title": "SUHAKAM sokong JPK tangani isu tanpa kewarganegaraan di Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVkQUxkeFVnMlZuSDRIUXF2aU5UazR2ZU1ad3BLZXJZQ1c3S1ZRMDgyVmhUUmNIS2J0MW5BMGVKWVllZ3NxZ0RJaUVoVDhDWjNya28wRk9Ld1pVbFQ0OWRKUG9wc25aQnFQTV9GWkZXN2toZDZ6YXkwZTBhWmZBWG9iTlRHS1RjUGpXb3VPLVZMOWF2WTRzbnJWeThWUQ?oc=5",
@@ -314,12 +314,12 @@
    "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "89c8ef51ca86",
    "tags": [
-    "無国籍",
+    "人権・NGO",
     "市民権",
-    "人権・NGO"
+    "無国籍"
    ],
    "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
    "summary_ja": "",
@@ -333,12 +333,12 @@
    "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "d2bd05fe02b1",
    "tags": [
-    "無国籍",
+    "人権・NGO",
     "市民権",
-    "人権・NGO"
+    "無国籍"
    ],
    "title_ja": "スハカムはサバ州の無国籍問題に対処する特別委員会を支持",
    "summary_ja": "",
@@ -1392,7 +1392,7 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUhLNm5NMTRxVHFxZXFwWWxDZFhZVjJHV0ZyUjhfOFBsYmYwSFdtM3NFSWYtM3hXTkNUZnpMamdRWHhkNXFEdU5UaXpWNEVBS0tRWnNhdC1HZkwwSWlteHVhYTVpVWNYY2h0bGx2eDJyMnlERXVJWmtrcHJ0Qmt6ZTFzSnlQaVhTcGYwaFh4bndjZmViTnpnaDdTZnhGMkVP?oc=5",
    "source": "Utusan Malaysia",
-   "date": "2026-10-22T03:28:00Z",
+   "date": "2026-10-22T07:00:00Z",
    "lang": "ms",
    "origin": "news",
    "query": "Sabah tanpa kewarganegaraan",
@@ -2457,7 +2457,7 @@
    "date": "2026-08-20T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah undocumented",
+   "query": "Sabah immigration detention OR deportation",
    "id": "1ae622bf5b3a",
    "tags": [
     "入管・摘発"
@@ -2489,7 +2489,7 @@
    "date": "2026-08-20T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah undocumented",
+   "query": "Sabah immigration detention OR deportation",
    "id": "d8c99f87101b",
    "tags": [
     "入管・摘発"
@@ -2863,7 +2863,7 @@
    "date": "2026-08-04T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah undocumented",
+   "query": "Sabah immigration detention OR deportation",
    "id": "d27061006894",
    "tags": [
     "入管・摘発"
@@ -3923,7 +3923,7 @@
    "date": "2026-06-19T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "6a10fabbc1df",
    "tags": [
     "ロヒンギャ"
@@ -4483,8 +4483,8 @@
    "query": "Sabah stateless",
    "id": "74af7615571b",
    "tags": [
-    "市民権",
-    "人権・NGO"
+    "人権・NGO",
+    "市民権"
    ],
    "title_ja": "NGO、MyKasの資格緩和に警告",
    "summary_ja": "",
@@ -4536,8 +4536,8 @@
    "query": "Sabah stateless",
    "id": "3bc557de9775",
    "tags": [
-    "無国籍",
-    "市民権"
+    "市民権",
+    "無国籍"
    ],
    "title_ja": "無国籍サバ州人に対するMyKaの規則を緩和、MHOが政府に指示",
    "summary_ja": "",
@@ -4569,12 +4569,12 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "32e62c602edb",
    "tags": [
-    "無国籍",
     "市民権",
-    "政策・政治"
+    "政策・政治",
+    "無国籍"
    ],
    "title_ja": "MHO、MyKAS政策の改革を要請、サバ州の「無国籍」問題は懸念を強めている",
    "summary_ja": "",
@@ -4708,12 +4708,12 @@
    "date": "2026-05-10T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "f47bcc456512",
    "tags": [
-    "無国籍",
     "市民権",
-    "政策・政治"
+    "政策・政治",
+    "無国籍"
    ],
    "title_ja": "政府はサバ州の無国籍者を助けるためにMyKasの条件を緩和するよう求められている - MHO",
    "summary_ja": "",
@@ -5404,7 +5404,7 @@
    "date": "2026-03-30T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "3da4d889d037",
    "tags": [
     "入管・摘発",
