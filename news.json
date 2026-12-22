@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:28:42Z",
+ "updated": "2026-12-22T13:01:29Z",
  "count": 372,
  "tags": {
   "入管・摘発": 248,
@@ -43,7 +43,6 @@
   "Sabah Post": 4,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
-  "Newswav": 2,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
   "BusinessMirror": 2,
@@ -51,7 +50,9 @@
   "Utusan Borneo": 2,
   "The Vibes": 2,
   "Aliran": 1,
+  "Newswav": 1,
   "CILISOS": 1,
+  "Yahoo": 1,
   "The Edge Malaysia": 1,
   "DayakDaily": 1,
   "Head Topics": 1,
@@ -313,12 +314,12 @@
    "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
    "id": "89c8ef51ca86",
    "tags": [
-    "人権・NGO",
+    "無国籍",
     "市民権",
-    "無国籍"
+    "人権・NGO"
    ],
    "title_ja": "スハカムはサバ州の無国籍問題に対処するJPKを支援",
    "summary_ja": "",
@@ -332,12 +333,12 @@
    "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
    "id": "d2bd05fe02b1",
    "tags": [
-    "人権・NGO",
+    "無国籍",
     "市民権",
-    "無国籍"
+    "人権・NGO"
    ],
    "title_ja": "スハカムはサバ州の無国籍問題に対処する特別委員会を支持",
    "summary_ja": "",
@@ -380,24 +381,6 @@
    "first_seen": "2026-12-11T04:50:18Z"
   },
   {
-   "title": "Hajiji proposes special assembly panel to tackle Sabah’s statelessness challenge",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbjB1UW9RdGZubWh4OVNpYkNROVpDcDlIZDJKMXRPM0R2LWxvX29KNklscF8yUVZkRUw1cG95Tm9PckpsSlRqbVZINElxU3k3eXJHNHYzS2dKUjgxYkZWUlU2RkJmb25tZHgxc3J3Vnd2QjhFMmJJd2ZzTnlZSTR5c3lkY0RIOGtHc3BZNm00d1pzdERyS2NvUTJzMTdMOFZKeFVxTFBGQm5tazBmQ0lMbnNScW9DSlE?oc=5",
-   "source": "Newswav",
-   "date": "2026-12-10T10:20:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah citizenship children",
-   "id": "f060fe83663c",
-   "tags": [
-    "無国籍",
-    "政策・政治"
-   ],
-   "title_ja": "ハジジ氏、サバ州の無国籍問題に取り組む特別議会委員会を提案",
-   "summary_ja": "",
-   "first_seen": "2026-12-10T11:40:14Z"
-  },
-  {
    "title": "State assembly backs bipartisan study on statelessness in Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3BEeW1MSjIxM0pYeVFNdzdtYlduMlFYS3VrWWhVYUJOV2NhbjZGT19EaGl1b3c1a2ZEM3FhZlE4ZjJfcGRwN2ZSZ3RIcDJOSzVUdmN5MlRzREJEZF9HWGwxT292YVhmSVNXLVRGb1hHelN2MV9xVlZUZ0k0akg4VU4tMThWTFZ2WEc3VHVhVmdnbVgtSlZHWFFoRUwtcExRcmhiT2VFZFR2MnNnX0lNRmU5aw?oc=5",
@@ -412,6 +395,24 @@
     "政策・政治"
    ],
    "title_ja": "州議会、サバ州の無国籍に関する超党派の研究を支持",
+   "summary_ja": "",
+   "first_seen": "2026-12-10T11:40:14Z"
+  },
+  {
+   "title": "Hajiji proposes special assembly panel to tackle Sabah’s statelessness challenge",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkRJYzEtTzVtUDh0UnRnV3FadVBIb0R2T0JnR0xEOElVa3REa0pQeWEtMjlOZlZyVkh6SjVxWUh5VTh6NVBuVTVPWGMtZnVoci1GMU1IdU9yb0lWV1EtRFBzWG5vLWpuSUFVRE1uN1FVakhab05DcThfMExXMEJ2d1RWbDJCTXl0YVZSWXRB?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-10T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "f060fe83663c",
+   "tags": [
+    "無国籍",
+    "政策・政治"
+   ],
+   "title_ja": "ハジジ氏、サバ州の無国籍問題に取り組む特別議会委員会を提案",
    "summary_ja": "",
    "first_seen": "2026-12-10T11:40:14Z"
   },
@@ -3922,7 +3923,7 @@
    "date": "2026-06-19T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
    "id": "6a10fabbc1df",
    "tags": [
     "ロヒンギャ"
@@ -4482,8 +4483,8 @@
    "query": "Sabah stateless",
    "id": "74af7615571b",
    "tags": [
-    "人権・NGO",
-    "市民権"
+    "市民権",
+    "人権・NGO"
    ],
    "title_ja": "NGO、MyKasの資格緩和に警告",
    "summary_ja": "",
@@ -4535,8 +4536,8 @@
    "query": "Sabah stateless",
    "id": "3bc557de9775",
    "tags": [
-    "市民権",
-    "無国籍"
+    "無国籍",
+    "市民権"
    ],
    "title_ja": "無国籍サバ州人に対するMyKaの規則を緩和、MHOが政府に指示",
    "summary_ja": "",
@@ -4568,12 +4569,12 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "32e62c602edb",
    "tags": [
+    "無国籍",
     "市民権",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "MHO、MyKAS政策の改革を要請、サバ州の「無国籍」問題は懸念を強めている",
    "summary_ja": "",
@@ -4707,12 +4708,12 @@
    "date": "2026-05-10T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "f47bcc456512",
    "tags": [
+    "無国籍",
     "市民権",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "政府はサバ州の無国籍者を助けるためにMyKasの条件を緩和するよう求められている - MHO",
    "summary_ja": "",
@@ -5403,7 +5404,7 @@
    "date": "2026-03-30T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "kanak-kanak tanpa kewarganegaraan Sabah",
    "id": "3da4d889d037",
    "tags": [
     "入管・摘発",
