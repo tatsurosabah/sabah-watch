@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T22:32:41Z",
- "count": 372,
+ "updated": "2026-12-23T03:44:09Z",
+ "count": 373,
  "tags": {
   "入管・摘発": 248,
   "市民権": 48,
-  "無国籍": 41,
+  "無国籍": 42,
   "子ども": 26,
   "難民": 24,
   "政策・政治": 21,
@@ -21,8 +21,8 @@
   "The Star": 22,
   "NST Online": 19,
   "sabahnews.com.my": 15,
+  "Jesselton Times": 11,
   "Borneo Post": 11,
-  "Jesselton Times": 10,
   "Berita Harian": 10,
   "tvsabahnews.com": 10,
   "Astro Awani": 9,
@@ -148,6 +148,25 @@
    "title_ja": "23 PATI 拘束、補助金付きディーゼルを没収",
    "summary_ja": "",
    "first_seen": "2026-12-18T02:50:52Z"
+  },
+  {
+   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "source": "Berita Harian",
+   "date": "2026-12-16T17:01:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "3efb0b1e5f23",
+   "tags": [
+    "人権・NGO",
+    "市民権",
+    "無国籍"
+   ],
+   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T22:30:21Z"
   },
   {
    "title": "Imigresen Sabah pindah 11480 PATI sejak Januari",
@@ -288,25 +307,6 @@
    "first_seen": "2026-12-11T22:30:21Z"
   },
   {
-   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
-   "source": "Berita Harian",
-   "date": "2026-12-11T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
-   "id": "3efb0b1e5f23",
-   "tags": [
-    "人権・NGO",
-    "市民権",
-    "無国籍"
-   ],
-   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
-   "summary_ja": "",
-   "first_seen": "2026-12-11T22:30:21Z"
-  },
-  {
    "title": "SUHAKAM sokong JPK tangani isu tanpa kewarganegaraan di Sabah",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTnVkQUxkeFVnMlZuSDRIUXF2aU5UazR2ZU1ad3BLZXJZQ1c3S1ZRMDgyVmhUUmNIS2J0MW5BMGVKWVllZ3NxZ0RJaUVoVDhDWjNya28wRk9Ld1pVbFQ0OWRKUG9wc25aQnFQTV9GWkZXN2toZDZ6YXkwZTBhWmZBWG9iTlRHS1RjUGpXb3VPLVZMOWF2WTRzbnJWeThWUQ?oc=5",
@@ -385,7 +385,7 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3BEeW1MSjIxM0pYeVFNdzdtYlduMlFYS3VrWWhVYUJOV2NhbjZGT19EaGl1b3c1a2ZEM3FhZlE4ZjJfcGRwN2ZSZ3RIcDJOSzVUdmN5MlRzREJEZF9HWGwxT292YVhmSVNXLVRGb1hHelN2MV9xVlZUZ0k0akg4VU4tMThWTFZ2WEc3VHVhVmdnbVgtSlZHWFFoRUwtcExRcmhiT2VFZFR2MnNnX0lNRmU5aw?oc=5",
    "source": "The Star",
-   "date": "2026-12-10T09:22:00Z",
+   "date": "2026-12-10T08:00:00Z",
    "lang": "en",
    "origin": "news",
    "query": "Sabah stateless",
@@ -4841,6 +4841,23 @@
    "first_seen": "2026-08-09T01:55:15Z"
   },
   {
+   "title": "STATELESSNESS IS THE EXCUSE — SABAH IS THE COST",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHdiM29Bd20tZUF4Uk1xU2U1SHpNeU1SdW5LZnRqUmR1Ulk2Sms5akRENmo5d3E4d1pKenl6eW9OQUVmU1dxa0lCTXJGTHphQ2dHLTlvdXR2RXR4Ry1SaHl4TVlmVGdlU0xIcEZDYmc2RXp3enZGYUctSW42NzltOHpEUmRQdktJNHBMVtIBkgFBVV95cUxNdDUzeGVZcEk2bXhPbHBZR2NxTEtPSGdic1hDcEZzMGxlemhBemdMSXFjWTVqZzl2TVFrZEFIYWpsWlRmUEEwOXp5NlFiZmZuaFlXcE9kZC0yLUUxUDlEVThoNk1BZlNhNWR5bXd3TGhVM21HMmp3ZGRGeVRBZGpxOVdTLV9NbG5aSVJobUhRTHgwZw?oc=5",
+   "source": "Jesselton Times",
+   "date": "2026-05-03T07:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "5831bea04218",
+   "tags": [
+    "無国籍"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-23T03:44:07Z"
+  },
+  {
    "title": "Prioritize the future of Sabah's youth and TVET graduates rather than MyKas holders, says Warisan",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeW9Ld1ZxMzFPdXNNMkl2VHk5MWs4TVdINlhka3N1cUZLeEc5akdLV05lTEpmVWw4eTk0SGVJMFk0Nk1YVWxBejJsZFJJS24tSUgwUkJDLUsyN0VLT2JIazVYdjVGcHg1dDU3aTlVMUU0bDdLZDg5YXFsTU8xMXN2Z0RUQXZpdHFrVGFDam5KNUZjTE9mbkh4SUZmOFFFVW5MOEQ4UF9XMEgzdkZYQjdCRXhwYjZDWkVCOG1WZG1JRHg5Z3NiOEVEbzRGcVczZjJicm9r?oc=5",
@@ -5950,7 +5967,7 @@
   {
    "title": "844 Pinoys deported from Sabah",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzNZOFVGSGh3XzZ2aXFla19qVTVBaGZpLWgxRW9WYTNqT24tSmc2REwwZHdOa2NFX2ZjNXV0NGp6cXdKYVk1dkJKbDU5Rzl3UVFUSmNsdklVcDNqS3BzTFJoYlVPazFDN3RZc2NZY1JjQ041MWZxNkVscXBDcjFMZUFn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZzNZOFVGSGh3XzZ2aXFla19qVTVBaGZpLWgxRW9WYTNqT24tSmc2REwwZHdOa2NFX2ZjNXV0NGp6cXdKYVk1dkJKbDU5Rzl3UVFUSmNsdklVcDNqS3BzTFJoYlVPazFDN3RZc2NZY1JjQ041MWZxNkVscXBDcjFMZUFn0gGIAUFVX3lxTE9RdVd6SEdYNTlxX2VkaXFfRmQ2LVdSb05DdE1qVFBlZDJtZXY5bWlpUGFfTlgtVmQ4a2tsbzlBYmFZVGRGbFZuVW90RVdBeGNGNFN6Qm5xWjNZVGV5S19tek80MHhGUEtxdzBjUmxnckpld3BHMTAzeGZUS0Q5Z1BZRHByR2w2M1c?oc=5",
    "source": "Philstar.com",
    "date": "2026-01-18T08:00:00Z",
    "lang": "en",
