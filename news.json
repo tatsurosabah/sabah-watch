@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T03:47:36Z",
- "count": 373,
+ "updated": "2026-12-24T12:51:28Z",
+ "count": 370,
  "tags": {
-  "入管・摘発": 248,
-  "市民権": 48,
+  "入管・摘発": 246,
+  "市民権": 47,
   "無国籍": 42,
   "子ども": 26,
   "難民": 24,
@@ -20,7 +20,7 @@
   "Daily Express Malaysia": 30,
   "The Star": 22,
   "NST Online": 19,
-  "sabahnews.com.my": 15,
+  "sabahnews.com.my": 16,
   "Jesselton Times": 11,
   "Borneo Post": 11,
   "Berita Harian": 10,
@@ -33,20 +33,19 @@
   "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
   "Malaysiakini": 5,
-  "Saluran 122": 5,
   "Portal Berita RTM": 5,
-  "Sabah News": 4,
-  "Buletin TV3": 4,
   "The Sun Malaysia": 4,
+  "Buletin TV3": 4,
+  "Saluran 122": 4,
   "Bernama": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
+  "Sabah News": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
   "BusinessMirror": 2,
-  "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "The Vibes": 2,
   "aliran.com": 1,
@@ -57,6 +56,7 @@
   "DayakDaily": 1,
   "Head Topics": 1,
   "Inquirer.net": 1,
+  "Utusan Malaysia": 1,
   "UNHCR - The UN Refugee Agency": 1,
   "Times Kuwait": 1,
   "Borneo Bulletin": 1,
@@ -77,10 +77,24 @@
   "negrosnowdaily.com": 1,
   "MindaNews": 1,
   "Majlis Keselamatan Negara (MKN)": 1,
-  "Philstar.com": 1,
-  "Gempak": 1
+  "Philstar.com": 1
  },
  "items": [
+  {
+   "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
+   "source": "The Sun Malaysia",
+   "date": "2026-12-24T04:00:57Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "9ba20a30132e",
+   "tags": [],
+   "title_ja": "サバ州の不法移民問題はGDPの10％近くの経済漏洩と関連している",
+   "summary_ja": "",
+   "first_seen": "2026-12-07T17:39:08Z"
+  },
   {
    "title": "Turning Sabah’s statelessness recommendations into action",
    "summary": "",
@@ -432,21 +446,6 @@
    "title_ja": "サバ州、無国籍問題に取り組む超党派の委員会を提案",
    "summary_ja": "",
    "first_seen": "2026-12-10T11:40:14Z"
-  },
-  {
-   "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
-   "source": "The Sun Malaysia",
-   "date": "2026-12-07T05:11:30Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "9ba20a30132e",
-   "tags": [],
-   "title_ja": "サバ州の不法移民問題はGDPの10％近くの経済漏洩と関連している",
-   "summary_ja": "",
-   "first_seen": "2026-12-07T17:39:08Z"
   },
   {
    "title": "Benarkan dua PATI berada di kafe, lelaki didenda RM10,000",
@@ -1965,7 +1964,7 @@
   {
    "title": "Undocumented Bajau Laut youths face exploitation in Sabah",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT2duOWJuLW91VUtXRklaWlY3VVctWXpXc3psdEZLZXo5eWM2cVRLcU43MG42QmRlaGY2VHdPdmtsbG9iVUVNQ3RNSjJ6TEhERDNXWTJzcHY4bnlBRFBBdk1OYjhhWVBkTjZ3VERKQXpSeGZRdE1zSnYtM2lGdVo5N0FPeU1aWmgtanJTdU00NHJMQmdnb3AwZ3IzdnA2dGhsTzZyM3gwOXRvSHdZM3lpaF91bUR6WTNNcDh3dklR0gGwAUFVX3lxTE04Ynlvb2RtZXZBWDg1TXRJY05hcEY3UFVwSEFvS0lnRGtDNHYyRHEyUy1ENE9EQ0JxeDNWQzB1Zk1DVTBsczUyRTlOSXFSRHd4WGg3TzdjdkpKNEswVGtWY3VaWkp1WkN5ZHF2MVpZRzM1UjFvakNjeWdZdjMwMEJhOGdlajdvR24zRVkyRHBVcTl3NTFGVEY0MzBfV3l6RU9oWjhybXRpQTV4Wmc3V1BW?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFV0U3NpMnpfR1FxSXRQZnozSGI4M3UxaGxoRlJqT09vQnZRd3hxNTU4RmNYN3R5Mk4wQzM3VExFYmd3UFluQkRTMWExcjhhdDNWYS1hdEQ0NldkREg4TEpERWRxYm9QQUR1T1dUSE9aVHJoNHQycmItUTBOY3hlLWptNjJOakkxSDNHUEYzMm1kUFhwaHZsZUUtUElyNXY4T1N6NFU0UTJKRWPSAbABQVVfeXFMTThieW9vZG1ldkFYODVNdEljTmFwRjdQVXBIQW9LSWdEa0M0djJEcTJTLUQ0T0RDQnF4M1ZDMHVmTUNVMGxzNTJFOU5JcVJEd3hYaDdPN2N2Sko0SzBUa1ZjdVpaSnVaQ3lkcXYxWllHMzVSMW9qQ2N5Z1l2MzAwQmE4Z2VqN29HbjNFWTJEcFVxOXc1MUZURjQzMF9XeXpFT2haOHJtdGlBNXhaZzdXUFY?oc=5",
    "source": "NST Online",
    "date": "2026-09-29T07:00:00Z",
    "lang": "en",
@@ -4410,11 +4409,11 @@
    "date": "2026-05-26T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "6e262ee6d7be",
    "tags": [
-    "無国籍",
-    "市民権"
+    "市民権",
+    "無国籍"
    ],
    "title_ja": "無国籍問題、MyKAS提案には早急な対応が必要",
    "summary_ja": "",
@@ -4565,16 +4564,16 @@
    "title": "MHO Gesa Pembaharuan Dasar MyKAS, Isu ‘Stateless’ Sabah Semakin Membimbangkan",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcE9kbkFoMkpobzhVdExfby1uZjBMdXpmd1lNLWVEc3RUM1NHdkk2dllvNElPQXNuZEltRE96bHp5QXFsZ0VjcEdnUFBJNERUR05lcTljc2JVSG81U21JZ25WNkxRS1ZHa21ZazE0VGl0eDJmRzdiUmdjdE9GNVc3RGhQSDRWb3hPOVZTRVhxRUJpZEltOHh0bjU2T0xhQ1NtUGc?oc=5",
-   "source": "Sabah News",
+   "source": "sabahnews.com.my",
    "date": "2026-05-21T07:00:00Z",
    "lang": "ms",
    "origin": "news",
    "query": "Sabah tanpa kewarganegaraan",
    "id": "32e62c602edb",
    "tags": [
+    "無国籍",
     "市民権",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "MHO、MyKAS政策の改革を要請、サバ州の「無国籍」問題は懸念を強めている",
    "summary_ja": "",
@@ -4790,7 +4789,7 @@
   {
    "title": "MHO backs MyKAS card for stateless people to address documentation crisis",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1E1bGZlZmlwRmd0dmdXVHdVSnUyaVRRanljYXJJRkJ4dE1lcUQyREZEZkJSNTN6eXFnUHlxSE1FdTNQLWdybk9ROEFKOFBIYnF0dFZUc1Z6Z3Radlh5ODRtVkNobXFNWkM5Y1BhVkdrX3VsaGVvbFJPZlFyaEFFbDhiZVpXSzk1OWlzb2Q4aW1GUmF4S2RIelJZT3BldDNRZksxWFRrVV9BTXhrMHJWZ0J3dVVaRnJNZGRBaGJKeWd5WEdXR2xUUmlmd9IBvgFBVV95cUxQT2pXTm5PZlI1Z0FTaUZiRmVCaVUyLUNHUHFaS0tIclRaLWk4WXlMNkJWQkRjS01NZVEyblZETmFzUmE4RFozNnFaeUFtY05TeGZES0dZTDFLR2lJLVZEWHdtWFFjTlB4eGpYdkRsV0ZrS2xGNFdHQ25LOTJZMEJhRDhGdTZ1X1U1Rmdxa1BubmNwd1dLcHB0M0c3aXNUVUpJZzU4cGh6Vk43eW8tOXZEU2NDcmNoZHFabUFXMktn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1ZZZnRRZzBzbGFyOWliLUxoZUZUb0JFOGhrcW45TFhHS094MENGUmd1aGFGRHA5UENMbjcwQlp2NUN4czdidzc0RFpFRzQ1SmhsSENHdUdYTVZ0TDdWNnl0NllfZjNTUUNOcVFyNkJfdnhoaG16aE1rNkhqQ3h5YUFEVkpxYVpGYWJRTjFwY2YxdDBlWVhCR290WXIyZTZpSmtCTGliMElRcVFyT2h5ZEhMeXJRU09N0gG-AUFVX3lxTFBPaldObk9mUjVnQVNpRmJGZUJpVTItQ0dQcVpLS0hyVFotaThZeUw2QlZCRGNLTU1lUTJuVkROYXNSYThEWjM2cVp5QW1jTlN4ZkRLR1lMMUtHaUktVkRYd21YUWNOUHh4alh2RGxXRmtLbEY0V0dDbks5MlkwQmFEOEZ1NnVfVTVGZ3FrUG5uY3B3V0twcHQzRzdpc1RVSklnNThwaHpWTjd5by05dkRTY0NyY2hkcVptQVcyS2c?oc=5",
    "source": "NST Online",
    "date": "2026-05-06T07:00:00Z",
    "lang": "en",
@@ -5384,11 +5383,11 @@
    "date": "2026-03-31T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "\"Bajau Laut\"",
+   "query": "Sabah stateless",
    "id": "f97cc4562358",
    "tags": [
-    "無国籍",
-    "バジャウ"
+    "バジャウ",
+    "無国籍"
    ],
    "title_ja": "無国籍バジャウ・ラウト4人が起訴、3人が保釈",
    "summary_ja": "",
@@ -6419,57 +6418,6 @@
     "政策・政治"
    ],
    "title_ja": "サイフディン・ナスティオン氏は、書類のないサバ州の子供たちは内務省と州の共同委員会の下で市民権を申請できると述べた",
-   "summary_ja": "",
-   "first_seen": "2026-08-09T01:55:15Z"
-  },
-  {
-   "title": "Calon PRN kena tahu tanggungjawab, tanggani isu PATI di Sabah – Azharina",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1gwdzlXUTl3RXJUVjgzQldlRVBEdzFUOXo2M0hEX1YyZXp6b2trakJpUnlLRFpuUzZKVzNiaG9WbEc5RTlPLXI5azFaSE0xMjR2SW1QQWRrWHpkZ2k2d1hzdFViUDNndnBaZzJHQkYwb1ltbloteXdGNU0zeEhLSm00MW5nME1XV2EwVjBhazRzYlNqd05iQ0I4MTYyM1k5NTRCWnlLbTFZLU5neWFYbWktRTh5c1VR?oc=5",
-   "source": "Utusan Malaysia",
-   "date": "2025-11-19T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "abefa049d769",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "PRN候補者は自らの責任を理解し、サバ州のPATI問題に対処しなければならない - アズハリナ",
-   "summary_ja": "",
-   "first_seen": "2026-08-09T01:55:15Z"
-  },
-  {
-   "title": "\"It's A Bad Image Untuk Sabah\" - Azharina Harap PRN Sabah Bawa Perubahan, Minta Basmi Masalah PATI, Dadah & Kebersihan",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObENVSXlQUVJPWDRKM2JMRUxocXpDbmxUQWY2RmdlZ0dwWkNwdXItUi1PZEd1X1FYMTRJZk1MTEdXV2hkTHpuUk1lOEQwbGhqbEdyLWhYWTM2MG44VUdZX3ppYktBM3hCazJOeHhZLXlVaE95NmF3SW9YOF84TVlrYnZRMlUtRXNQM2xRUHdOcFYxN29JaHdDMzY3MlB3T0ZkSmdZMWp1NzJyQVl2N05nSGJnTzY1Zw?oc=5",
-   "source": "Gempak",
-   "date": "2025-11-19T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "d11891ca641e",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "「サバ州にとって悪いイメージだ」 - アズハリナさんはサバ州PRNが変化をもたらすことを望み、PATI、薬物、衛生問題の根絶を求める",
-   "summary_ja": "",
-   "first_seen": "2026-08-09T01:55:15Z"
-  },
-  {
-   "title": "Rezeki di kaki lima, lumrah hidup pemegang dokumen IMM13",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUxWOG9LS1I1QTR2SHFxSTQ5WEpFWU0tUE1IOGp3OERUSnNENkV3VzhNaW5OemdjWGZSSnJ4dU5zcG4wLVQzdjZ1ajJ4bUwxLUVHeVNEaDl6ZE9NUDJHU3lWaFVVTTZ5ZjB4NXhkcU1CWDBNYTJHZHdmYlpoVGF3dFdkbUJFNzZoTmZwN3Z4dkoyRHpmV05v?oc=5",
-   "source": "Saluran 122",
-   "date": "2025-11-19T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
-   "id": "ae36b6884d66",
-   "tags": [
-    "市民権"
-   ],
-   "title_ja": "IMM13 文書保持者にとって、路上での食事は通常の生活です",
    "summary_ja": "",
    "first_seen": "2026-08-09T01:55:15Z"
   }
