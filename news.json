@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:19:33Z",
+ "updated": "2026-12-24T03:47:36Z",
  "count": 373,
  "tags": {
   "入管・摘発": 248,
@@ -49,7 +49,7 @@
   "Utusan Malaysia": 2,
   "Utusan Borneo": 2,
   "The Vibes": 2,
-  "Aliran": 1,
+  "aliran.com": 1,
   "Newswav": 1,
   "CILISOS": 1,
   "Yahoo": 1,
@@ -85,7 +85,7 @@
    "title": "Turning Sabah’s statelessness recommendations into action",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdWFwYjhFVzRxRDYyWWFpLW5PQlIwT2wzdGdwX0hDNi1KLWhZOVZXZ1pQTzlieTFudURLSjVGcFoxQkZLUXFPcVNPc1lUYUhsXy0zZGU4OGtTakVTYy1tX1ZrdEpUTmV1Y3liRkNfQUpzVG95S3Q2TS1FNjFJUm5zZDA2RW80cnVLZzBTRDh4dk9ERzJXTlZXQ0FReFM?oc=5",
-   "source": "Aliran",
+   "source": "aliran.com",
    "date": "2026-12-21T04:00:53Z",
    "lang": "en",
    "origin": "news",
@@ -4127,11 +4127,11 @@
    "date": "2026-06-11T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah IMM13 OR MyKAS",
+   "query": "Sabah immigration detention OR deportation",
    "id": "d9cf307b9450",
    "tags": [
-    "市民権",
     "入管・摘発",
+    "市民権",
     "政策・政治"
    ],
    "title_ja": "大臣、IMM13国外追放請願の慎重な検討を求める",
@@ -4410,11 +4410,11 @@
    "date": "2026-05-26T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "6e262ee6d7be",
    "tags": [
-    "市民権",
-    "無国籍"
+    "無国籍",
+    "市民権"
    ],
    "title_ja": "無国籍問題、MyKAS提案には早急な対応が必要",
    "summary_ja": "",
@@ -4546,7 +4546,7 @@
   {
    "title": "MHO urges Putrajaya to revise MyKas policy",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWld1ZXFTcVdHLXBDZGduWmRqQUpqUHhOemFoNzl0SnV6UGt6RHcyVWRmanF4N3Q2bDIwRWRvQUhlczNuR21iY0VnWmxFeHRyOU9LelRKdWtkNUxuQ0JtU2Z1Q2dMaERtZVVhdTBQU0VxSXNyWUNta1B4R0c0bGdwTWhzRFhPN09YaHpYOVlmUDU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdWI1OEtlVVlHUVh4M3JmUklnbGpFamRNWUVreDc3ZG0yN1RJWm84SkRpeGs2X3lEQ3doZkVBNG05VWdiU2NRblg0QlpPQzRvYzk3RFdKaXpfc01sQ2RvWW4wLVNRQUhDOVhLVVhBc2JrVDBBRFJuOHhYOFN6M1M4ck9wWDRvZU4wX2FITExQTWJUSi15WWJoRzl1bTRIT1lyXzY0UVJURm1DTXhDZnlvRFJTMUFxcXNHZHlWNQ?oc=5",
    "source": "Daily Express Malaysia",
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
@@ -4808,7 +4808,7 @@
   {
    "title": "MHO gesa syarat MyKas untuk kumpulan 'stateless' di Sabah dilonggarkan, diurus KDN dan JPN",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODFscjNUeU5lVjJUZGg5U2VTZFJyRGhTRmJ0elVJTk42WG1TemczdS1Obm5JV2I1ZF82cTBBU1BpX0s5NEFwZjBramw3V3Bqc01JbXk2T2lseERjSmt4a2RpaEtnWjB1dFdmWm1xcWZLb0MwdEJWaVFHWExjTG9NR3htaEhLVmxtNFlReENwTFNfX0c2MFAzbE05QWV6MDVWVzFBRGd3TEFjRkJtQWExUlRtLUNnWUFTbldvN2xuNTMtOTFtT3fSAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc3RXc3lBZnZjY2M5MVEzWmxhbE1iUkZNRDNNUFV5Z2JPOFVnaHNjd3laTng4QWZqZlFxVloxel9DM0RkMVlpMWtLbzNvcVlGS1F2QTdnenZfbDlscGNnbnp5LTVaaE5CeGxteGtNRGVhYTFCd2lyTUZMdmVtTkItb0RiVUg4RnN5cGNCbWdWOTJYSGZ4N3dWVkFObUFNaTZnZXhzT3NZeURSaEFnQmlEUUxUbjhSMDAyLUZ6TUxqeXhzR0I1dE82cGYwZXdmY0J4QzNlcmRmUW_SAcsBQVVfeXFMTlhNdDZ1UzRYc3JZLUZUTVBwTW9XX2J1Y1c4RDBTZ0pKTm93TEJncVNaMUxQdG9yR2tCVEtULVV6TVg4ZFZnQUpfbm5xVHp5bTNITGFZVWE4Rk1KNm5WYl8yVnBlRHRzMTM5cW5OZGJDQVdqMTlYQmE4ZzBHc1ZYNGpJU1ZEYXBWeE9ZdlM5XzMyOGM5cWNSZExkNGlUcm9CZEJueHBkWkQ3ZVVfY3dtSUpJWHlYUGlRWkxJdDh5eDVwUmpsamxOT3Y3aVk?oc=5",
    "source": "Berita Harian",
    "date": "2026-05-05T07:00:00Z",
    "lang": "ms",
