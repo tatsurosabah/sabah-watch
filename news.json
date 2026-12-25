@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T03:31:36Z",
- "count": 370,
+ "updated": "2026-12-25T12:42:23Z",
+ "count": 369,
  "tags": {
   "入管・摘発": 246,
-  "市民権": 47,
+  "市民権": 46,
   "無国籍": 42,
-  "子ども": 26,
+  "子ども": 25,
   "難民": 24,
-  "政策・政治": 21,
+  "政策・政治": 20,
   "人権・NGO": 11,
   "バジャウ": 11,
   "医療・福祉": 7,
@@ -26,9 +26,9 @@
   "Berita Harian": 10,
   "tvsabahnews.com": 10,
   "Astro Awani": 9,
-  "Malay Mail": 8,
   "THE MALAYSIA PRESS": 7,
   "Sayang Sabah": 7,
+  "Malay Mail": 7,
   "MalaysiaGazette": 6,
   "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
@@ -304,7 +304,7 @@
   {
    "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1VqcVd3SndiR1JSMklLN3JaVkNEbFJIY2xmN2ZuLVNlM0lfMHVyXzJLV2g1RDZxSmJuSUhXcHVXQV9JMVdNTHFjVUVHXzV4N1l4MWZFV2Y0ZE82V05BSzR0SDkwQjZ6OFoyYzMzYVNQZkNPOEVhMS1fZVlpT2dEeVpRSDVjbUJnWVVZWVVCQ0VHdEhWUE1YX3FXOThDajdKTk5tSC10czh0dUxtcGdhOTdXRVA2UldiM0NtdXhmOW43UTlrR0FySGF6MU9WQUxhSlVMNnVwenTSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
    "source": "Berita Harian",
    "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
@@ -312,9 +312,9 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "3efb0b1e5f23",
    "tags": [
-    "人権・NGO",
+    "無国籍",
     "市民権",
-    "無国籍"
+    "人権・NGO"
    ],
    "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
    "summary_ja": "",
@@ -4571,9 +4571,9 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "32e62c602edb",
    "tags": [
-    "無国籍",
     "市民権",
-    "政策・政治"
+    "政策・政治",
+    "無国籍"
    ],
    "title_ja": "MHO、MyKAS政策の改革を要請、サバ州の「無国籍」問題は懸念を強めている",
    "summary_ja": "",
@@ -5366,7 +5366,7 @@
    "date": "2026-04-01T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "\"Bajau Laut\"",
+   "query": "Sabah stateless",
    "id": "6c59922f9c78",
    "tags": [
     "バジャウ"
@@ -6401,25 +6401,6 @@
    "title_ja": "サバ州ＰＲＮ：パティの問題、基本的な施設は依然として有権者にとっての主要な問題である",
    "summary_ja": "",
    "first_seen": "2026-08-25T12:19:58Z"
-  },
-  {
-   "title": "Sabah children without documentation can apply for citizenship under joint Home Ministry-state panel, says Saifuddin Nasution",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNeW9BTjZ6Tkw4ZkZqcGVpNVhtTUY1VHdFSzV5ckFMTmFKTjZ2a2xsZ21HWVFHbE1XVzdGSWNVdDRaZzdTdk1LXzNhREdHTi04QjBPZlM3bXRZUzd1UFUxVHh4a1Q4cDM5YV9RUmZYeXpkXzA4dHBVTnRuczlOQzczZnVIMWs0ODFoZjBiMWRnWno5OVR2Y0VyWk8wNXF2ekFDbXhTVnFYek5aU0NxRGl2LU5ZcmNOSmJPbWttem82Z0N5REN2UmhQSDdNV3pNTHFMUHl1S1Y4dEZqTC1XQl9XME5peG1TUVlJcTNoMHRpTjZDTFFLUlZHVVd2QndrV2hrMlJTQ25DYmlMcUppUVFv0gGUAkFVX3lxTE4wRlgzWWVWUmlpZ2VCUHprVGxVVmVtVjBXWmVtR2JIalJiX3dVOTRJU0l4NWRUay1Uc2xvZ1J0dm9jVHZMWjZ2YnFxSkdmU19LRW1HOGY1TEM2MUR3dVk5TGxBMTBKcUFBWUxaYnAydVhhOTdySXBWLUlHVkt0OE10VGhXaldpdUlQaWMzb0FqWGVpZHRNQXQxNl9oNFV6TEFQVUdSSHFqclpzTDJNbjNIalZIZkQ0UWVSNjEzTEZiRFM2Ti1PMnFwb0NWZ3p2ME1XVE0ySVA5OV9uc3FwZFNENXlJOHJWMUd5V1pKYzJLVXJTRXZWb2t0aDBrMUY3elZoUHphU3pkbzBCZk5aRkFFVG45SA?oc=5",
-   "source": "Malay Mail",
-   "date": "2025-11-20T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah citizenship children",
-   "id": "7490b235134f",
-   "tags": [
-    "市民権",
-    "子ども",
-    "政策・政治"
-   ],
-   "title_ja": "サイフディン・ナスティオン氏は、書類のないサバ州の子供たちは内務省と州の共同委員会の下で市民権を申請できると述べた",
-   "summary_ja": "",
-   "first_seen": "2026-08-09T01:55:15Z"
   }
  ]
 }
