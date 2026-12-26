@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T11:59:27Z",
- "count": 370,
+ "updated": "2026-12-26T17:18:35Z",
+ "count": 371,
  "tags": {
   "入管・摘発": 246,
-  "市民権": 46,
-  "無国籍": 43,
+  "市民権": 47,
+  "無国籍": 44,
   "子ども": 25,
   "難民": 24,
   "政策・政治": 20,
@@ -28,11 +28,11 @@
   "Astro Awani": 9,
   "THE MALAYSIA PRESS": 7,
   "Sayang Sabah": 7,
-  "Malay Mail": 7,
   "MalaysiaGazette": 6,
+  "Bernama": 6,
+  "Malay Mail": 6,
   "Free Malaysia Today": 6,
   "sabahnewstoday.net": 6,
-  "Bernama": 5,
   "Malaysiakini": 5,
   "Portal Berita RTM": 5,
   "The Sun Malaysia": 4,
@@ -48,6 +48,7 @@
   "BusinessMirror": 2,
   "Utusan Borneo": 2,
   "The Vibes": 2,
+  "Change.org": 2,
   "aliran.com": 1,
   "Newswav": 1,
   "CILISOS": 1,
@@ -71,7 +72,6 @@
   "Migrant Times": 1,
   "Facebook": 1,
   "YouTube": 1,
-  "Change.org": 1,
   "South China Morning Post": 1,
   "Options, The Edge": 1,
   "negrosnowdaily.com": 1,
@@ -312,9 +312,9 @@
    "query": "Sabah tanpa kewarganegaraan",
    "id": "3efb0b1e5f23",
    "tags": [
-    "無国籍",
+    "人権・NGO",
     "市民権",
-    "人権・NGO"
+    "無国籍"
    ],
    "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
    "summary_ja": "",
@@ -3113,10 +3113,10 @@
    "first_seen": "2026-09-04T10:01:09Z"
   },
   {
-   "title": "Sabah Immigration denies viral claim of Filipino detainee deaths at depot",
+   "title": "Sabah Immigration Denies Viral Claim Of Filipino Detainee Deaths At Depot",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY2pLX0tOLWNEOFRYWW5hRGZIZnhTNkNOWmpLdDlXdE9uM3pmY25QUVBCTDZnNmktLTRyOThFZzJ4ajRpeHExaEdhcFZ1a1BpT1pHZVJLLVMwN041OGhTV0VBdVpSU3FfOV9LTE9TQ2VDU3ZZZXZia1d0dEVyV1NjanZ6SWRZcUg0LU1ZeEtTZnB2Njc1YzREd0JQX1ZWTlZzaXkyLW96MmZIaHRMNEhWeEZKQzIxMnZBZVcwMW13bDFId3lGMGlNYkxMNNIB0AFBVV95cUxNY1NVdm9WTGJIcDA3VldyX3VDQVk1aWFLOUhreEc0dnVCUG12LXF2RHFaZDg4a1RGQTA1OFlrTGRRSHJlN3RocVZFc0RGeXVuMWJUQ2tIYXE2NWFuNEFxZ3FvOGtvM3JZMExfczNkZGVnTjVJMW90SDNUX294RlFvSE94aV9rUW42Z21RTjdvdWs5cGN2clA1X3Rkb040R1p1T0hmdWpJNE5Pd3FmX0NyWFd4WVRXMF8tWTBaQVE5T3pTUGFUZ1hoQVJna2hkRnpX?oc=5",
-   "source": "Malay Mail",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55NDVVQTNpVGlnMHl1WFgxWFA5RG52THJFQUFJTUMyV2ZCZ2pTQWUwTEo1QzNsMGotS0RTcHJaY3JlUFpnSV8wTF9qT01RLWhwa1JjUw?oc=5",
+   "source": "Bernama",
    "date": "2026-07-26T07:00:00Z",
    "lang": "en",
    "origin": "news",
@@ -3793,7 +3793,7 @@
   {
    "title": "351 PATI diusir pulang ke negara asal",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjdyT0lkSjY0eTdfSHVvd3BLRWJqQmxIcDVtdnpLcU9XLVZmNGx2a2ZFTmxaMWpJV2J6WTRJT28zNERYOTlhenhKM09xWkZldW5xREhMaHo5eDZiSkRsLXlxRWlKZ3ZCbDZGZUNsLW5JNU5WcXJ2c182ZXc3cVpBd1djNEJtQUJSVjA2NHM4VGxkZy1XWER1endlSm9rMHlBa0FyVNIBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3NBTTZ1RUlsNVk1bENGWDZISXphZDVMUjBONklzU1R5WFVMWE82Wm5SUVhhNTdVblpXMF91N3VIODk4LVRKOG5hdE5UR2JwRlpMNjBzRjBna05FNUQ1SmJiUmFibWNjZVZVVzVLM1ZkY2hhYzN1ak9XcjF1eEtkRUJweG10NmxRb2wtemF0QjBmd9IBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
    "source": "Harian Metro",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
@@ -4280,6 +4280,24 @@
    "title_ja": "請願 · サバ州の IMM13 保有者に即時行動を要求します。彼らをフィリピンに送り返してください！ - マレーシア",
    "summary_ja": "",
    "first_seen": "2026-11-30T17:30:43Z"
+  },
+  {
+   "title": "Mohon Penyelesaian Isu IMM13 & Golongan Stateless Secara Teratur Demi Kedaulatan Sabah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVN3RGtwOG5pWHdCaU1HVjU0U05sZGlwXzhEVjhIcV9CUklfaG9rSVF0Nm80eEpoZ2otUW0ta0ZuUld3UTBuNWo5cnNiZlltU1dhSW5sUkkzSEVWWWVaUzlhaXNtRl9Pc1IyMUh1U3R6U0hNMTVPaGVNNjc0eEhqdGlLM2ozczNaUFpHV2EtbEY4dUJnMDRHaHp5TjZlSm05NVlvOHZJYnh5X3ZpNnc?oc=5",
+   "source": "Change.org",
+   "date": "2026-06-05T07:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "MyKAS OR IMM13 Sabah",
+   "id": "37d6e9035400",
+   "tags": [
+    "無国籍",
+    "市民権"
+   ],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2026-12-26T17:18:32Z"
   },
   {
    "title": "Semakan kehakiman dimohon mengenai pendatang asing tanpa izin di Sabah",
