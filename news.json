@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T02:57:43Z",
- "count": 371,
+ "updated": "2026-12-27T12:11:46Z",
+ "count": 369,
  "tags": {
-  "入管・摘発": 246,
+  "入管・摘発": 245,
   "市民権": 47,
   "無国籍": 44,
   "子ども": 25,
@@ -28,16 +28,16 @@
   "Astro Awani": 9,
   "THE MALAYSIA PRESS": 7,
   "Sayang Sabah": 7,
-  "Malay Mail": 7,
   "MalaysiaGazette": 6,
-  "Free Malaysia Today": 6,
+  "Bernama": 6,
+  "Malay Mail": 6,
   "sabahnewstoday.net": 6,
-  "Bernama": 5,
   "Malaysiakini": 5,
   "Portal Berita RTM": 5,
-  "Buletin TV3": 4,
   "The Sun Malaysia": 4,
+  "Buletin TV3": 4,
   "Saluran 122": 4,
+  "Free Malaysia Today": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
   "Sabah News": 3,
@@ -80,6 +80,21 @@
   "Philstar.com": 1
  },
  "items": [
+  {
+   "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
+   "source": "The Sun Malaysia",
+   "date": "2026-12-24T04:00:57Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "9ba20a30132e",
+   "tags": [],
+   "title_ja": "サバ州の不法移民問題はGDPの10％近くの経済漏洩と関連している",
+   "summary_ja": "",
+   "first_seen": "2026-12-07T17:39:08Z"
+  },
   {
    "title": "Turning Sabah’s statelessness recommendations into action",
    "summary": "",
@@ -449,21 +464,6 @@
    "title_ja": "サバ州、無国籍問題に取り組む超党派の委員会を提案",
    "summary_ja": "",
    "first_seen": "2026-12-10T11:40:14Z"
-  },
-  {
-   "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
-   "source": "The Sun Malaysia",
-   "date": "2026-12-07T05:11:30Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "9ba20a30132e",
-   "tags": [],
-   "title_ja": "サバ州の不法移民問題はGDPの10％近くの経済漏洩と関連している",
-   "summary_ja": "",
-   "first_seen": "2026-12-07T17:39:08Z"
   },
   {
    "title": "Benarkan dua PATI berada di kafe, lelaki didenda RM10,000",
@@ -2182,7 +2182,7 @@
   {
    "title": "Lima negeri kegemaran geng seludup PATI",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUk1HcE9XUGJYN3R5RW51a2ZNVGFnTjNlVmdDVS1WdVhmX0FZZ2lxREYzQUZpdTVVYnhUVVRoYk5zVUtlVmR2UjY5cEwyUWNockNmVmw0RGY4UmZGNTVoQzVlVG5fR2N0NkFMdXZsOWJXbk1yNW14dlBncGExV1IxVm5qbVlFMDV2VW5DSG85YnPSAZYBQVVfeXFMTVl1MTJaYk1maEplQTg1SUQ4Vk5kb0dCZ2FDVVpoOGNkZ1g1UU5NSUVvYmtXRHFWOWEwbDliaFlNajFUaVJZY1g1djk0b1g3QS1jRXNkaFkybVRPd29lSWdiYWhwUk5rbnhGRmFOWXh5dEhseUN2YXRSdDYtN2dRcURTVkhSUWdjaWVGLU5YRTNVSm9VM0RB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnBpQnRDNFVkM0N1UVVOUXUwVFNtSzJQZTFwVWp1bi0yT1FFMUhLQnpMQ3JiaHVfMXYtX1NnZk56UzlTTXVOd3FYX0ZpRVFSOHpYZ3pmNnN4bXF1RGFheWN2SVBrbFJDMkVleDc2YUUzTTRDWkwwSm8td2VzRVEwU05IOWtmWWlQTlE5YV9PUGdObWx3SW92MWRSMTRvZDBGNGx30gGWAUFVX3lxTE1ZdTEyWmJNZmhKZUE4NUlEOFZOZG9HQmdhQ1VaaDhjZGdYNVFOTUlFb2JrV0RxVjlhMGw5YmhZTWoxVGlSWWNYNXY5NG9YN0EtY0VzZGhZMm1UT3dvZUlnYmFocFJOa254RkZhTll4eXRIbHlDdmF0UnQ2LTdnUXFEU1ZIUlFnY2llRi1OWEUzVUpvVTNEQQ?oc=5",
    "source": "Harian Metro",
    "date": "2026-09-17T07:00:00Z",
    "lang": "ms",
@@ -3113,10 +3113,10 @@
    "first_seen": "2026-09-04T10:01:09Z"
   },
   {
-   "title": "Sabah Immigration denies viral claim of Filipino detainee deaths at depot",
+   "title": "Sabah Immigration Denies Viral Claim Of Filipino Detainee Deaths At Depot",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY2pLX0tOLWNEOFRYWW5hRGZIZnhTNkNOWmpLdDlXdE9uM3pmY25QUVBCTDZnNmktLTRyOThFZzJ4ajRpeHExaEdhcFZ1a1BpT1pHZVJLLVMwN041OGhTV0VBdVpSU3FfOV9LTE9TQ2VDU3ZZZXZia1d0dEVyV1NjanZ6SWRZcUg0LU1ZeEtTZnB2Njc1YzREd0JQX1ZWTlZzaXkyLW96MmZIaHRMNEhWeEZKQzIxMnZBZVcwMW13bDFId3lGMGlNYkxMNNIB0AFBVV95cUxNY1NVdm9WTGJIcDA3VldyX3VDQVk1aWFLOUhreEc0dnVCUG12LXF2RHFaZDg4a1RGQTA1OFlrTGRRSHJlN3RocVZFc0RGeXVuMWJUQ2tIYXE2NWFuNEFxZ3FvOGtvM3JZMExfczNkZGVnTjVJMW90SDNUX294RlFvSE94aV9rUW42Z21RTjdvdWs5cGN2clA1X3Rkb040R1p1T0hmdWpJNE5Pd3FmX0NyWFd4WVRXMF8tWTBaQVE5T3pTUGFUZ1hoQVJna2hkRnpX?oc=5",
-   "source": "Malay Mail",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55NDVVQTNpVGlnMHl1WFgxWFA5RG52THJFQUFJTUMyV2ZCZ2pTQWUwTEo1QzNsMGotS0RTcHJaY3JlUFpnSV8wTF9qT01RLWhwa1JjUw?oc=5",
+   "source": "Bernama",
    "date": "2026-07-26T07:00:00Z",
    "lang": "en",
    "origin": "news",
@@ -3793,7 +3793,7 @@
   {
    "title": "351 PATI diusir pulang ke negara asal",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjdyT0lkSjY0eTdfSHVvd3BLRWJqQmxIcDVtdnpLcU9XLVZmNGx2a2ZFTmxaMWpJV2J6WTRJT28zNERYOTlhenhKM09xWkZldW5xREhMaHo5eDZiSkRsLXlxRWlKZ3ZCbDZGZUNsLW5JNU5WcXJ2c182ZXc3cVpBd1djNEJtQUJSVjA2NHM4VGxkZy1XWER1endlSm9rMHlBa0FyVNIBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3NBTTZ1RUlsNVk1bENGWDZISXphZDVMUjBONklzU1R5WFVMWE82Wm5SUVhhNTdVblpXMF91N3VIODk4LVRKOG5hdE5UR2JwRlpMNjBzRjBna05FNUQ1SmJiUmFibWNjZVZVVzVLM1ZkY2hhYzN1ak9XcjF1eEtkRUJweG10NmxRb2wtemF0QjBmd9IBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
    "source": "Harian Metro",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
@@ -4042,7 +4042,7 @@
    "date": "2026-06-13T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah undocumented",
    "id": "e48f0a90f072",
    "tags": [
     "市民権"
@@ -5469,7 +5469,7 @@
   {
    "title": "Arrest of stateless teen in Malaysia highlights Sabah’s citizenship crisis",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTRGNFVDUTlLVnVzcHAxZXlsRU5sSWZzcXllUFNXeWc3Rmt2bmdHaXdlMkxQbXV1aHItZUdpcW8wazhNM2Ftc2lZd053bk14eTVqOU5tRktLQWl2WEE1T1g0QVltRzRaOXRWQlUtbjhMMTZTM2RxOEgwWVIzM285bjNiVXhONzU3RnNnYV8wdE9jRUN1a3JOVmVhT25jN0RRUWtXaEJOSEozak4zWDlud0x6aTh5SDZqOFpudlBxRkFHVHo4Nkp1T0ZfVF8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSTRGNFVDUTlLVnVzcHAxZXlsRU5sSWZzcXllUFNXeWc3Rmt2bmdHaXdlMkxQbXV1aHItZUdpcW8wazhNM2Ftc2lZd053bk14eTVqOU5tRktLQWl2WEE1T1g0QVltRzRaOXRWQlUtbjhMMTZTM2RxOEgwWVIzM285bjNiVXhONzU3RnNnYV8wdE9jRUN1a3JOVmVhT25jN0RRUWtXaEJOSEozak4zWDlud0x6aTh5SDZqOFpudlBxRkFHVHo4Nkp1T0ZfVF_SAcwBQVVfeXFMT2NpTmZ0eGpDdEtULTU4UC1MZS1wd2VtekNZdjNfZmFIVFI0QzdTTV9jbklxV2NpOFVKUkpXZi0tWnNtdDZzbE9YZGxWUTZWQndsRUY2aDBJME5uTjJqRTgwRmVDN0YwWHVTZENHYzRWT0ZaZE5BMEQ4SW5wWVI1ZkpyMmstY2dSMmxXdkQzc0U0MHRkSVh0bW1PRFB3SHk4NXkyM0w2cDg4QVhaOFNRMmlZV2RFYzZPQVJzb3pmTm01MWI1TDNpSDV1T2Fq?oc=5",
    "source": "South China Morning Post",
    "date": "2026-03-16T07:00:00Z",
    "lang": "en",
@@ -6405,38 +6405,6 @@
    "title_ja": "修正案は何千人ものサバ州の無国籍者に利益をもたらすものでなければならない",
    "summary_ja": "",
    "first_seen": "2026-08-31T01:46:12Z"
-  },
-  {
-   "title": "Migrants, roads, power supply among top issues for Sabah voters",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeDFkblVOWWJOMmYtaTM2Vy01cFV2dzlYVEhIaUlaS0VmNjBXc2R4cVBGWmtMemtxcVhfVFJzcnBmaVhzZVR2THEtYVRURmxTcHVUSDlTTTVxVUFXU3R2US1xb090cV9OWmltVVFqeExNazA1bHZGMk5mS2M0bEVyQVN1QmFnQm1QcEVjLS13Z05sbzFEeXQ1Vzk0cF9IZHZOMjhTZXBIaTRIMGw0YnhnSk51eUwwN1EtNmVyaXlVSDQ?oc=5",
-   "source": "Free Malaysia Today",
-   "date": "2025-11-22T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "bbbdd8f3f8ef",
-   "tags": [],
-   "title_ja": "サバ州の有権者にとって移民、道路、電力供給が最重要課題となっている",
-   "summary_ja": "",
-   "first_seen": "2026-08-10T18:38:09Z"
-  },
-  {
-   "title": "PRN Sabah: Masalah Pati, kemudahan asas kekal isu utama pengundi",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQXctLXhBRWFqQ0xXeE0xVzJDSWhTWUFoUWU3bFQtT0Q3S0NNOG5NY0J6THQxY2NOa0lEUnQwWDJKMVZ1YUpkdkZiOEVRN181a3p1UThic21vWHlpMzJLVFJ0Tm4yRm1EMjY4TGsyMWUwbW1RaXFSNGpqZlZCVTZXTTNvS2p6dnFoWmh1eXp1ZXpjUkVDV09DYmJiRHhiaXJ3dE9kQWF4WG9jMVVQV3pBUHk2WWZFZkQtRFJyZHlJSzh3U19RNWZWdVJNem8?oc=5",
-   "source": "Free Malaysia Today",
-   "date": "2025-11-22T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "7e2da3d661d7",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "サバ州ＰＲＮ：パティの問題、基本的な施設は依然として有権者にとっての主要な問題である",
-   "summary_ja": "",
-   "first_seen": "2026-08-25T12:19:58Z"
   }
  ]
 }
