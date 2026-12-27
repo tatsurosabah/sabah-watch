@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:07:14Z",
+ "updated": "2026-12-27T02:57:43Z",
  "count": 371,
  "tags": {
   "入管・摘発": 246,
@@ -35,8 +35,8 @@
   "Bernama": 5,
   "Malaysiakini": 5,
   "Portal Berita RTM": 5,
-  "The Sun Malaysia": 4,
   "Buletin TV3": 4,
+  "The Sun Malaysia": 4,
   "Saluran 122": 4,
   "Harian Metro": 4,
   "Sabah Post": 4,
@@ -80,21 +80,6 @@
   "Philstar.com": 1
  },
  "items": [
-  {
-   "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
-   "source": "The Sun Malaysia",
-   "date": "2026-12-24T04:00:57Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "9ba20a30132e",
-   "tags": [],
-   "title_ja": "サバ州の不法移民問題はGDPの10％近くの経済漏洩と関連している",
-   "summary_ja": "",
-   "first_seen": "2026-12-07T17:39:08Z"
-  },
   {
    "title": "Turning Sabah’s statelessness recommendations into action",
    "summary": "",
@@ -464,6 +449,21 @@
    "title_ja": "サバ州、無国籍問題に取り組む超党派の委員会を提案",
    "summary_ja": "",
    "first_seen": "2026-12-10T11:40:14Z"
+  },
+  {
+   "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVUhrNjlOTVZNOHUzcUhQOUp4WmtDNE1jRnNuZnlLOFFkWFU1OUoteWMzazBDY01QY1Mtc1ZXeFJwdzZidVFlNjJuWjFfSWNZNEJob0RMamNadWh1N1RsUkFuZ0pnOEpJZWhiQ1dvZXdTN1dvRkt4SWotM0luVjhRbFZnMkhCU0c2bERMNksxV19sRGRsT1hSeVpHcHpiSTRPblZzc1hsc2U?oc=5",
+   "source": "The Sun Malaysia",
+   "date": "2026-12-07T05:11:30Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "9ba20a30132e",
+   "tags": [],
+   "title_ja": "サバ州の不法移民問題はGDPの10％近くの経済漏洩と関連している",
+   "summary_ja": "",
+   "first_seen": "2026-12-07T17:39:08Z"
   },
   {
    "title": "Benarkan dua PATI berada di kafe, lelaki didenda RM10,000",
@@ -4144,11 +4144,11 @@
    "date": "2026-06-11T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah immigration detention OR deportation",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "d9cf307b9450",
    "tags": [
-    "入管・摘発",
     "市民権",
+    "入管・摘発",
     "政策・政治"
    ],
    "title_ja": "大臣、IMM13国外追放請願の慎重な検討を求める",
@@ -4920,9 +4920,9 @@
    "query": "Sabah stateless",
    "id": "32fc62f917b2",
    "tags": [
+    "無国籍",
     "子ども",
-    "教育",
-    "無国籍"
+    "教育"
    ],
    "title_ja": "木の下にある教室: 学校も書類もなく学ぶサバ州の無国籍の子供たち",
    "summary_ja": "",
