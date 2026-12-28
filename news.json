@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T03:30:42Z",
- "count": 370,
+ "updated": "2026-12-28T14:55:10Z",
+ "count": 368,
  "tags": {
-  "入管・摘発": 246,
+  "入管・摘発": 245,
   "市民権": 47,
-  "無国籍": 44,
+  "無国籍": 43,
   "子ども": 25,
   "難民": 24,
   "政策・政治": 20,
@@ -17,7 +17,7 @@
  "sources": {
   "TV Sabah News": 60,
   "Sabah Media": 49,
-  "Daily Express Malaysia": 30,
+  "Daily Express Malaysia": 29,
   "The Star": 22,
   "NST Online": 19,
   "sabahnews.com.my": 16,
@@ -39,10 +39,10 @@
   "Saluran 122": 4,
   "Free Malaysia Today": 4,
   "Harian Metro": 4,
-  "Sabah Post": 4,
   "Sabah News": 3,
   "Sabah Kini2": 3,
   "Nabalu News": 3,
+  "Sabah Post": 3,
   "Sinar Harian": 2,
   "Warta Oriental": 2,
   "BusinessMirror": 2,
@@ -321,7 +321,7 @@
   {
    "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT1VqcVd3SndiR1JSMklLN3JaVkNEbFJIY2xmN2ZuLVNlM0lfMHVyXzJLV2g1RDZxSmJuSUhXcHVXQV9JMVdNTHFjVUVHXzV4N1l4MWZFV2Y0ZE82V05BSzR0SDkwQjZ6OFoyYzMzYVNQZkNPOEVhMS1fZVlpT2dEeVpRSDVjbUJnWVVZWVVCQ0VHdEhWUE1YX3FXOThDajdKTk5tSC10czh0dUxtcGdhOTdXRVA2UldiM0NtdXhmOW43UTlrR0FySGF6MU9WQUxhSlVMNnVwenTSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
    "source": "Berita Harian",
    "date": "2026-12-11T08:00:00Z",
    "lang": "ms",
@@ -561,8 +561,8 @@
    "query": "Sabah UNHCR OR asylum",
    "id": "fb9b513855b6",
    "tags": [
-    "難民",
-    "政策・政治"
+    "政策・政治",
+    "難民"
    ],
    "title_ja": "難民カード保持者、サバ州、サラワク州、ラブアンへの入国を禁止 — 内務省",
    "summary_ja": "",
@@ -3426,7 +3426,7 @@
    "date": "2026-07-11T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah undocumented",
+   "query": "Sabah immigration detention OR deportation",
    "id": "e7f80832d4f6",
    "tags": [
     "入管・摘発"
@@ -3810,7 +3810,7 @@
   {
    "title": "351 PATI diusir pulang ke negara asal",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbjdyT0lkSjY0eTdfSHVvd3BLRWJqQmxIcDVtdnpLcU9XLVZmNGx2a2ZFTmxaMWpJV2J6WTRJT28zNERYOTlhenhKM09xWkZldW5xREhMaHo5eDZiSkRsLXlxRWlKZ3ZCbDZGZUNsLW5JNU5WcXJ2c182ZXc3cVpBd1djNEJtQUJSVjA2NHM4VGxkZy1XWER1endlSm9rMHlBa0FyVNIBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3NBTTZ1RUlsNVk1bENGWDZISXphZDVMUjBONklzU1R5WFVMWE82Wm5SUVhhNTdVblpXMF91N3VIODk4LVRKOG5hdE5UR2JwRlpMNjBzRjBna05FNUQ1SmJiUmFibWNjZVZVVzVLM1ZkY2hhYzN1ak9XcjF1eEtkRUJweG10NmxRb2wtemF0QjBmd9IBlwFBVV95cUxQNzIyMlJRQ1NvdHhDVTVOVGVnZXNleElnTkdJcXRlaHoxWWhBaW1QRmIwUUM3bEZncG5FMm1OdmNxVHFPQklOT1RTQlZJNUpZZ1JxeThiMjdhcWRRTDNHakhIRi0xdU1IcF9NMFBxRzNBWE1qN3kzc0dqd1NlbE15bGFtbGwxTkNnNGtoWkFDTDBab1dSTzVr?oc=5",
    "source": "Harian Metro",
    "date": "2026-06-25T07:00:00Z",
    "lang": "ms",
@@ -4842,7 +4842,7 @@
   {
    "title": "MHO backs MyKAS card for stateless people to address documentation crisis",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1E1bGZlZmlwRmd0dmdXVHdVSnUyaVRRanljYXJJRkJ4dE1lcUQyREZEZkJSNTN6eXFnUHlxSE1FdTNQLWdybk9ROEFKOFBIYnF0dFZUc1Z6Z3Radlh5ODRtVkNobXFNWkM5Y1BhVkdrX3VsaGVvbFJPZlFyaEFFbDhiZVpXSzk1OWlzb2Q4aW1GUmF4S2RIelJZT3BldDNRZksxWFRrVV9BTXhrMHJWZ0J3dVVaRnJNZGRBaGJKeWd5WEdXR2xUUmlmd9IBvgFBVV95cUxQT2pXTm5PZlI1Z0FTaUZiRmVCaVUyLUNHUHFaS0tIclRaLWk4WXlMNkJWQkRjS01NZVEyblZETmFzUmE4RFozNnFaeUFtY05TeGZES0dZTDFLR2lJLVZEWHdtWFFjTlB4eGpYdkRsV0ZrS2xGNFdHQ25LOTJZMEJhRDhGdTZ1X1U1Rmdxa1BubmNwd1dLcHB0M0c3aXNUVUpJZzU4cGh6Vk43eW8tOXZEU2NDcmNoZHFabUFXMktn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV1ZZZnRRZzBzbGFyOWliLUxoZUZUb0JFOGhrcW45TFhHS094MENGUmd1aGFGRHA5UENMbjcwQlp2NUN4czdidzc0RFpFRzQ1SmhsSENHdUdYTVZ0TDdWNnl0NllfZjNTUUNOcVFyNkJfdnhoaG16aE1rNkhqQ3h5YUFEVkpxYVpGYWJRTjFwY2YxdDBlWVhCR290WXIyZTZpSmtCTGliMElRcVFyT2h5ZEhMeXJRU09N0gG-AUFVX3lxTFBPaldObk9mUjVnQVNpRmJGZUJpVTItQ0dQcVpLS0hyVFotaThZeUw2QlZCRGNLTU1lUTJuVkROYXNSYThEWjM2cVp5QW1jTlN4ZkRLR1lMMUtHaUktVkRYd21YUWNOUHh4alh2RGxXRmtLbEY0V0dDbks5MlkwQmFEOEZ1NnVfVTVGZ3FrUG5uY3B3V0twcHQzRzdpc1RVSklnNThwaHpWTjd5by05dkRTY0NyY2hkcVptQVcyS2c?oc=5",
    "source": "NST Online",
    "date": "2026-05-06T07:00:00Z",
    "lang": "en",
@@ -6388,40 +6388,6 @@
    "title_ja": "コメント |サバ州の世論調査で不法移民が静かに埋もれている様子",
    "summary_ja": "",
    "first_seen": "2026-08-30T10:46:06Z"
-  },
-  {
-   "title": "JIM Sabah Hantar Pulang 699 PTI Filipina Ke Negara Asal",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQUVfWW5fVlVMMEppb3pLVUhfRU9qZWZoaFFGMjlWcXlpT194WmlKNm93OFZFb3FyWnEzd1JhMGVmazRiRXA4M2dlQXlHbTI3YVlQRW10b0RuVW1aWHQzRlI1MnJhelY3eVM5ZElQRXBFTFpFdmw0N0R3aTl1QkZuNnZoQTZYRkdYZnF5QzlFdEw4aE9yaU13?oc=5",
-   "source": "Sabah Post",
-   "date": "2025-11-23T08:00:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah PATI",
-   "id": "27688e032784",
-   "tags": [
-    "入管・摘発"
-   ],
-   "title_ja": "ジム・サバ州、フィリピンのPTI699人を母国に送り返す",
-   "summary_ja": "",
-   "first_seen": "2026-08-09T01:55:15Z"
-  },
-  {
-   "title": "Amendments must benefit thousands Sabah stateless",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV1EzWXFjVF9JZ0lQalBjWEJwZWtJTnk4LUNhbXJhcWtwTExGdzRXUlJlWU5CWDZvUGV2R3B6bnJhMXh1T0xpbWZHT3hLVzRUMmtFNGRJN1dHaUh2UDNvSFhMX09UUnFBR2x1QzhJOGc5MnJXVDk4cFFucXJuUGRJZGZDSURQSUZGRjJIdjkyV09QNmY5WEow?oc=5",
-   "source": "Daily Express Malaysia",
-   "date": "2025-11-23T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah stateless",
-   "id": "f65a7a212818",
-   "tags": [
-    "無国籍"
-   ],
-   "title_ja": "修正案は何千人ものサバ州の無国籍者に利益をもたらすものでなければならない",
-   "summary_ja": "",
-   "first_seen": "2026-08-31T01:46:12Z"
   }
  ]
 }
