@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:14:38Z",
+ "updated": "2026-12-30T22:59:58Z",
  "count": 368,
  "tags": {
   "入管・摘発": 245,
@@ -4584,7 +4584,7 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "3bc557de9775",
    "tags": [
     "無国籍",
@@ -4620,12 +4620,12 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
+   "query": "MyKAS OR IMM13 Sabah",
    "id": "32e62c602edb",
    "tags": [
+    "無国籍",
     "市民権",
-    "政策・政治",
-    "無国籍"
+    "政策・政治"
    ],
    "title_ja": "MHO、MyKAS政策の改革を要請、サバ州の「無国籍」問題は懸念を強めている",
    "summary_ja": "",
@@ -5223,7 +5223,7 @@
   {
    "title": "Isu pelarian di Malaysia mencecah tahap kritikal, di Sabah sahaja lebih sejuta",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalI2VUpkcnBGS2dUZ1dUNmNCX3NoMEozZGV3N3VVZllmcEhFYjJaV3NseWhLSWk2SUlJMmxHTFVQcmc2czM2X0lqZDBCTEZMVUZrY1hNQnBxVDZCbTN0Z1ItVC1oeUw1b2x2Sjg2dWFjOGZWbjhfYVBSWHlvNTVhT0JHbzZQSHA0UzVXZGJoN2FqRGxkZ2doeWIwNUJBUWVQd0NiS0w1Q3ZSLVBHM1R0VHR4T25PTUtWb1JESDVWUEjSAcYBQVVfeXFMTlNER1ozSWZaeEp3b0ZBVktrQjl6WjM4bVdkek5nNEhsNjB2RDFUWUJPU3p4LXE3LWVLX0hVanpzd3ZPQWJnSGtSWnNyWGJjcFpLY3BzZ0tqSENSQjVSOFNBUE0tOE5rcmZNQnVEeTZieV9oTXpsQ0VhVl90MkZmMWJlek1uSDBsaHItQWhLZUt1UnZlUW9ZU18wLXhHSkRRVFJFZnJ4S2JKRFV0azY3OFByeHYxano2R2VLbmVkenBHeHgzWEp3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalI2VUpkcnBGS2dUZ1dUNmNCX3NoMEozZGV3N3VVZllmcEhFYjJaV3NseWhLSWk2SUlJMmxHTFVQcmc2czM2X0lqZDBCTEZMVUZrY1hNQnBxVDZCbTN0Z1ItVC1oeUw1b2x2Sjg2dWFjOGZWbjhfYVBSWHlvNTVhT0JHbzZQSHA0UzVXZGJoN2FqRGxkZ2doeWIwNUJBUWVQd0NiS0w1Q3ZSLVBHM1R0VHR4T25PTUtWb1JESDVWUEg?oc=5",
    "source": "Berita Harian",
    "date": "2026-04-21T07:00:00Z",
    "lang": "ms",
