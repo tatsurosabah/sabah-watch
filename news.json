@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:32:27Z",
+ "updated": "2026-12-31T22:53:02Z",
  "count": 368,
  "tags": {
   "入管・摘発": 245,
@@ -219,7 +219,7 @@
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOWRUeWFCVkh6cjcweUQ0VkswN2NGb2tOZXNSZEV0bDJMYkd6MGhUd0pHZTUzUWJHZDR1S3l1dVRJMzBmTXU2WGFiWmJTOV9qSC1vdWs1by1VZG1odjdTVUNkZVVlUkRKNkRLZmhxTkI3X0lVZTZ4RHUtT1hGOWsyRWFMOA?oc=5",
    "source": "THE MALAYSIA PRESS",
-   "date": "2026-12-16T04:50:37Z",
+   "date": "2026-12-16T08:00:00Z",
    "lang": "ms",
    "origin": "news",
    "query": "Sabah PATI",
@@ -5435,11 +5435,11 @@
    "date": "2026-03-31T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "\"Bajau Laut\"",
    "id": "f97cc4562358",
    "tags": [
-    "バジャウ",
-    "無国籍"
+    "無国籍",
+    "バジャウ"
    ],
    "title_ja": "無国籍バジャウ・ラウト4人が起訴、3人が保釈",
    "summary_ja": "",
