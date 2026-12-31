@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:57:37Z",
+ "updated": "2026-12-31T13:32:27Z",
  "count": 368,
  "tags": {
   "入管・摘発": 245,
@@ -113,25 +113,6 @@
    "title_ja": "サバ州の主権は交渉の余地がない：マニラへのハジジの確固たるメッセージには、より強力な入国管理が必要である",
    "summary_ja": "",
    "first_seen": "2026-12-27T21:36:54Z"
-  },
-  {
-   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
-   "source": "Berita Harian",
-   "date": "2026-12-27T07:37:00Z",
-   "lang": "ms",
-   "origin": "news",
-   "query": "Sabah tanpa kewarganegaraan",
-   "id": "3efb0b1e5f23",
-   "tags": [
-    "無国籍",
-    "市民権",
-    "人権・NGO"
-   ],
-   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
-   "summary_ja": "",
-   "first_seen": "2026-12-11T22:30:21Z"
   },
   {
    "title": "Sabah’s undocumented immigrant issue linked to economic leakages nearing 10% of GDP",
@@ -351,6 +332,25 @@
     "入管・摘発"
    ],
    "title_ja": "274人のPATIフィリピン人が母国に帰国",
+   "summary_ja": "",
+   "first_seen": "2026-12-11T22:30:21Z"
+  },
+  {
+   "title": "SUHAKAM sokong penubuhan Jawatankuasa Khas Pilihan tangani isu orang tanpa kewarganegaraan, dokumentasi di Sabah",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXdaOXJjMUM2NEk1YWc1eEN1bk1EYzJLNk1CWld3SGY3MjFpWnJwOVBPTGFWTVVFa0p4dnlpczlaZ2ZPVEM2czJxcTBDM2xOeGxkWjVQNUlmb052OU16SHFNYmlmcWgwOU5aVzhQNW9uNnFVdUVwV0VpZDlXd0FtNXo5VVNJYTVCWmFiWEdyeElMVUdwYUEtRThvdnVIdVU4aU5PbjhpNDgzUElzS3AxSmNrUExrc1F3N25sZktsWFRxRVJtSVHSAcsBQVVfeXFMTlVIN0lrbTg2NnUyVk1lRWt1WGItVDg4dkltNUVyWkFranoyRXBjUF90YWdNX0VNWVpYdE9mSmw5WW8wVTNkRF9kLVF1YTNqcGx0RDdLdmdKV0JzZEx6bndSTkMxbjhxSW9zWjhQRnlla1oyQkpaZzVtV1BqNTBZLWNpOWtmaXdFWGNyMmZrdlpJWHIwamZpZkdvYjd6YnJIVU9XemYxajJmMVB3VndQMmJ3dXlOQzB4WnRaQ2syLWxVTGh5MHQ1NnF4RWM?oc=5",
+   "source": "Berita Harian",
+   "date": "2026-12-11T08:00:00Z",
+   "lang": "ms",
+   "origin": "news",
+   "query": "Sabah tanpa kewarganegaraan",
+   "id": "3efb0b1e5f23",
+   "tags": [
+    "無国籍",
+    "市民権",
+    "人権・NGO"
+   ],
+   "title_ja": "スハカムはサバ州での無国籍者問題や文書化問題に対処するための特別特別委員会の設立を支持する",
    "summary_ja": "",
    "first_seen": "2026-12-11T22:30:21Z"
   },
@@ -4605,8 +4605,8 @@
    "query": "Sabah stateless",
    "id": "3bc557de9775",
    "tags": [
-    "無国籍",
-    "市民権"
+    "市民権",
+    "無国籍"
    ],
    "title_ja": "無国籍サバ州人に対するMyKaの規則を緩和、MHOが政府に指示",
    "summary_ja": "",
@@ -5223,7 +5223,7 @@
   {
    "title": "Isu pelarian di Malaysia mencecah tahap kritikal, di Sabah sahaja lebih sejuta",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalI2VUpkcnBGS2dUZ1dUNmNCX3NoMEozZGV3N3VVZllmcEhFYjJaV3NseWhLSWk2SUlJMmxHTFVQcmc2czM2X0lqZDBCTEZMVUZrY1hNQnBxVDZCbTN0Z1ItVC1oeUw1b2x2Sjg2dWFjOGZWbjhfYVBSWHlvNTVhT0JHbzZQSHA0UzVXZGJoN2FqRGxkZ2doeWIwNUJBUWVQd0NiS0w1Q3ZSLVBHM1R0VHR4T25PTUtWb1JESDVWUEjSAcYBQVVfeXFMTlNER1ozSWZaeEp3b0ZBVktrQjl6WjM4bVdkek5nNEhsNjB2RDFUWUJPU3p4LXE3LWVLX0hVanpzd3ZPQWJnSGtSWnNyWGJjcFpLY3BzZ0tqSENSQjVSOFNBUE0tOE5rcmZNQnVEeTZieV9oTXpsQ0VhVl90MkZmMWJlek1uSDBsaHItQWhLZUt1UnZlUW9ZU18wLXhHSkRRVFJFZnJ4S2JKRFV0azY3OFByeHYxano2R2VLbmVkenBHeHgzWEp3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalI2VUpkcnBGS2dUZ1dUNmNCX3NoMEozZGV3N3VVZllmcEhFYjJaV3NseWhLSWk2SUlJMmxHTFVQcmc2czM2X0lqZDBCTEZMVUZrY1hNQnBxVDZCbTN0Z1ItVC1oeUw1b2x2Sjg2dWFjOGZWbjhfYVBSWHlvNTVhT0JHbzZQSHA0UzVXZGJoN2FqRGxkZ2doeWIwNUJBUWVQd0NiS0w1Q3ZSLVBHM1R0VHR4T25PTUtWb1JESDVWUEg?oc=5",
    "source": "Berita Harian",
    "date": "2026-04-21T07:00:00Z",
    "lang": "ms",
