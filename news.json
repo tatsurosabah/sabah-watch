@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:59:58Z",
+ "updated": "2026-12-31T03:57:37Z",
  "count": 368,
  "tags": {
   "入管・摘発": 245,
@@ -79,6 +79,24 @@
   "Philstar.com": 1
  },
  "items": [
+  {
+   "title": "MHO urges Putrajaya to revise MyKas policy",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MUlNPdGloZ181VEpuWmZtc252RnRCbXJVaGlKOXhrVnNIcGdiVlpBeDYwbFR4cjlWMXNhOGJGck9iVnQxSm9kOWM2RVpMOW5CallHS0NHYTdac3hj?oc=5",
+   "source": "Daily Express Malaysia",
+   "date": "2026-12-30T09:52:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah stateless",
+   "id": "3425ed469cea",
+   "tags": [
+    "市民権",
+    "政策・政治"
+   ],
+   "title_ja": "MHO、プトラジャヤにMyKas政策の改訂を要請",
+   "summary_ja": "",
+   "first_seen": "2026-08-09T01:55:15Z"
+  },
   {
    "title": "SABAH'S SOVEREIGNTY IS NOT NEGOTIABLE: HAJIJI'S FIRM MESSAGE TO MANILA MUST BE MATCHED BY STRONGER IMMIGRATION CONTROLS",
    "summary": "",
@@ -4584,31 +4602,13 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah IMM13 OR MyKAS",
+   "query": "Sabah stateless",
    "id": "3bc557de9775",
    "tags": [
     "無国籍",
     "市民権"
    ],
    "title_ja": "無国籍サバ州人に対するMyKaの規則を緩和、MHOが政府に指示",
-   "summary_ja": "",
-   "first_seen": "2026-08-09T01:55:15Z"
-  },
-  {
-   "title": "MHO urges Putrajaya to revise MyKas policy",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWld1ZXFTcVdHLXBDZGduWmRqQUpqUHhOemFoNzl0SnV6UGt6RHcyVWRmanF4N3Q2bDIwRWRvQUhlczNuR21iY0VnWmxFeHRyOU9LelRKdWtkNUxuQ0JtU2Z1Q2dMaERtZVVhdTBQU0VxSXNyWUNta1B4R0c0bGdwTWhzRFhPN09YaHpYOVlmUDU?oc=5",
-   "source": "Daily Express Malaysia",
-   "date": "2026-05-21T07:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah stateless",
-   "id": "3425ed469cea",
-   "tags": [
-    "市民権",
-    "政策・政治"
-   ],
-   "title_ja": "MHO、プトラジャヤにMyKas政策の改訂を要請",
    "summary_ja": "",
    "first_seen": "2026-08-09T01:55:15Z"
   },
@@ -4620,12 +4620,12 @@
    "date": "2026-05-21T07:00:00Z",
    "lang": "ms",
    "origin": "news",
-   "query": "MyKAS OR IMM13 Sabah",
+   "query": "Sabah tanpa kewarganegaraan",
    "id": "32e62c602edb",
    "tags": [
-    "無国籍",
     "市民権",
-    "政策・政治"
+    "政策・政治",
+    "無国籍"
    ],
    "title_ja": "MHO、MyKAS政策の改革を要請、サバ州の「無国籍」問題は懸念を強めている",
    "summary_ja": "",
@@ -5223,7 +5223,7 @@
   {
    "title": "Isu pelarian di Malaysia mencecah tahap kritikal, di Sabah sahaja lebih sejuta",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalI2VUpkcnBGS2dUZ1dUNmNCX3NoMEozZGV3N3VVZllmcEhFYjJaV3NseWhLSWk2SUlJMmxHTFVQcmc2czM2X0lqZDBCTEZMVUZrY1hNQnBxVDZCbTN0Z1ItVC1oeUw1b2x2Sjg2dWFjOGZWbjhfYVBSWHlvNTVhT0JHbzZQSHA0UzVXZGJoN2FqRGxkZ2doeWIwNUJBUWVQd0NiS0w1Q3ZSLVBHM1R0VHR4T25PTUtWb1JESDVWUEg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNalI2VUpkcnBGS2dUZ1dUNmNCX3NoMEozZGV3N3VVZllmcEhFYjJaV3NseWhLSWk2SUlJMmxHTFVQcmc2czM2X0lqZDBCTEZMVUZrY1hNQnBxVDZCbTN0Z1ItVC1oeUw1b2x2Sjg2dWFjOGZWbjhfYVBSWHlvNTVhT0JHbzZQSHA0UzVXZGJoN2FqRGxkZ2doeWIwNUJBUWVQd0NiS0w1Q3ZSLVBHM1R0VHR4T25PTUtWb1JESDVWUEjSAcYBQVVfeXFMTlNER1ozSWZaeEp3b0ZBVktrQjl6WjM4bVdkek5nNEhsNjB2RDFUWUJPU3p4LXE3LWVLX0hVanpzd3ZPQWJnSGtSWnNyWGJjcFpLY3BzZ0tqSENSQjVSOFNBUE0tOE5rcmZNQnVEeTZieV9oTXpsQ0VhVl90MkZmMWJlek1uSDBsaHItQWhLZUt1UnZlUW9ZU18wLXhHSkRRVFJFZnJ4S2JKRFV0azY3OFByeHYxano2R2VLbmVkenBHeHgzWEp3?oc=5",
    "source": "Berita Harian",
    "date": "2026-04-21T07:00:00Z",
    "lang": "ms",
