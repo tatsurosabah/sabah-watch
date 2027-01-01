@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T14:00:06Z",
- "count": 368,
+ "updated": "2027-01-01T22:57:02Z",
+ "count": 369,
  "tags": {
   "入管・摘発": 245,
   "市民権": 47,
@@ -19,7 +19,7 @@
   "Sabah Media": 49,
   "Daily Express Malaysia": 30,
   "The Star": 22,
-  "NST Online": 19,
+  "NST Online": 20,
   "sabahnews.com.my": 16,
   "Jesselton Times": 12,
   "Borneo Post": 11,
@@ -757,6 +757,21 @@
    "title_ja": "保健省はサバ州の移民医療費未払いRM106万について説明を求めた",
    "summary_ja": "",
    "first_seen": "2026-11-24T16:32:08Z"
+  },
+  {
+   "title": "Undocumented man charged with murdering elderly man in Papar",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaDNJbDRWeHVHWElJdW9vZTN1UWc3R2pGQnlIYXlFZlVzNGUzMTNleVhzM1dSeVhLdU1rMDVKYi01M1d4SFJMemJLMXVhREZ4TWVSSWdqZ0Q3LTRhdFZpbHlqUU9RaFpzYU1Kb29ibXI1TUpKbWVfd0NDVnJybGs4NDVjVDFQcFFxSGhUdkRLUGo2LW1ZZW84MERhUmdhUUctaEFvaU5uamLSAa4BQVVfeXFMUEdGTmpZd3JQZ01KRFA3bFVjclFnVkhFaGlQX2pLTkJtRUM2TERjV2kzeVpYYm5wU1dxNzA0dlZnclRfQXNLUFB3RHZqSlZmekpweHhFQXZhQ3ZwRUVkZlFoLS1sMzg5Y3ZfcHhGem5iUVUxTFpRSUZFQmFwM0ctMUhCaWx0WmhxWUtXMzBhSDJqb3AxNUFlLU0zZEdSMGFsN1ZoZUNISWdteC1qbmln?oc=5",
+   "source": "NST Online",
+   "date": "2026-11-18T08:00:00Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah undocumented",
+   "id": "e61f040b24b4",
+   "tags": [],
+   "title_ja": "",
+   "summary_ja": "",
+   "first_seen": "2027-01-01T22:56:59Z"
   },
   {
    "title": "MP Sabah: Sediakan pelan tindakan isu tunggakan bil hospital pelarian",
@@ -4549,7 +4564,7 @@
    "date": "2026-05-22T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah IMM13 OR MyKAS",
+   "query": "Sabah stateless",
    "id": "74af7615571b",
    "tags": [
     "市民権",
