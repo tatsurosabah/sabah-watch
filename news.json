@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:11:57Z",
+ "updated": "2027-01-01T14:00:06Z",
  "count": 368,
  "tags": {
   "入管・摘発": 245,
@@ -32,10 +32,10 @@
   "Bernama": 6,
   "Malay Mail": 6,
   "sabahnewstoday.net": 6,
-  "Malaysiakini": 5,
+  "The Sun Malaysia": 5,
   "Portal Berita RTM": 5,
-  "The Sun Malaysia": 4,
   "Buletin TV3": 4,
+  "Malaysiakini": 4,
   "Saluran 122": 4,
   "Free Malaysia Today": 4,
   "Harian Metro": 4,
@@ -4549,11 +4549,11 @@
    "date": "2026-05-22T07:00:00Z",
    "lang": "en",
    "origin": "news",
-   "query": "Sabah stateless",
+   "query": "Sabah IMM13 OR MyKAS",
    "id": "74af7615571b",
    "tags": [
-    "人権・NGO",
-    "市民権"
+    "市民権",
+    "人権・NGO"
    ],
    "title_ja": "NGO、MyKasの資格緩和に警告",
    "summary_ja": "",
@@ -5523,6 +5523,21 @@
    "first_seen": "2026-08-13T18:43:32Z"
   },
   {
+   "title": "Sabah to establish special committee and task force to address undocumented residents",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTEZicHVpeWg2THJieGRneDNYOEp3a0RTV0RCMlF2Y1g5UXF3ZTMxd1hkUmI2NDN2clZfeWZKLUpTTnV2R1JKTlAxc1lPdFVuYy05QmJJMWYwM1ExSjl0aWJFWHVDenpTeVZCelFsYklzUng1WG55Wkx5ck00ai03VEdENGtPMGVoNVIzWDRxYXVJb1B1QjVvTGJEal94U1ZoemxXLWVwcmJPa1ZYWjNWRm0taFFsUjh3MWtOalREV25NclUtVVJwR1VoVDhxaDA?oc=5",
+   "source": "The Sun Malaysia",
+   "date": "2026-03-13T02:43:25Z",
+   "lang": "en",
+   "origin": "news",
+   "query": "Sabah citizenship children",
+   "id": "fdeec512fe36",
+   "tags": [],
+   "title_ja": "サバ州、不法滞在者に対処する特別委員会と対策本部を設置へ",
+   "summary_ja": "",
+   "first_seen": "2027-01-01T14:00:05Z"
+  },
+  {
    "title": "Kerajaan Tidak Ambil Serius Syor Laporan RCI Mengenai PATI di Sabah, Baru 13 Kali Mesyuarat Dalam Tempoh Lebih Sedekad: Madius",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQT3ZqTENPbHoyQzVkZmZMN1o0eVpxLVVNZGRzZzh2S1dKWjMySkhITzhjQVgtakRBZ0t6Z3drUHpZbEFxdzFHaTRzS1Q0dnNSLVhHT2RjM3k2cVpjYXpWNEdNRExFOHdBYkhSSzlsLU9leHdlUHlGYWM3bENTWUVzWkhQR1doN1lJT04tOVlYWlhaZWE5WlFLd0QwbTlwaGNRckpNbXByS0lnWm9qUXhaRy1jTHBvekgzNndRWmZzOC1TU01HQXhJQnM5RG4zejVZMm1Xdjk3SG9ILUdBbmJrWlIwTjd2cjlFQjNnLVdhUG80cDJzOFHSAfsBQVVfeXFMTW1LanlmTXczZ0t4TUhtRUxZV2ExeENhMUhBSmFoZTBOTkZtRWxpZHBucjNFMkNpc3Z4dWEwMXBubzJodWUxVVN4bl82ekFuVE95VDYzOUF0ZkpuOGNfekpqTXVuWnZLdmdpajJDREVQdnFweXF4Y1VWVEZjUlA4aXhLQjh0a1V2UWdfaUFpQUpTSFNEc0U1V2t6aHFiUFlkYWdUei1GQllXN0ItOUZzY3NCTUhaQmdrcjIyaVE3aWZld1pYVTFhWVMzR21zaE5xN1gwWkRpVnVhc05NazR5STdybEY1UTB5eHZ3UWJaTkZlVndQVXJhY1YxX1U?oc=5",
@@ -6372,21 +6387,6 @@
    "title_ja": "17 サンダカンでの特別作戦でPATIが拘束される",
    "summary_ja": "",
    "first_seen": "2026-09-01T20:12:00Z"
-  },
-  {
-   "title": "COMMENT | How undocumented migration sits quietly beneath Sabah polls",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sVGhFYzFQUGQxTDZDZG9DSWJMUEpTc1R2VldpcG1keVMzWHgtRUZ1OWk5M2E4dlF2QUhJZmtDNE41Skl4ZndfVDVHUmFTazJLLWdsWkln?oc=5",
-   "source": "Malaysiakini",
-   "date": "2025-11-27T08:00:00Z",
-   "lang": "en",
-   "origin": "news",
-   "query": "Sabah undocumented",
-   "id": "3fac51ca6ed1",
-   "tags": [],
-   "title_ja": "コメント |サバ州の世論調査で不法移民が静かに埋もれている様子",
-   "summary_ja": "",
-   "first_seen": "2026-08-30T10:46:06Z"
   }
  ]
 }
